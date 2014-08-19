@@ -1,0 +1,13 @@
+Dictionaries
+============
+
+WordNet 3.0
+-----------
+size
+  22068278
+sha1
+  5c7d363fe13260647639f3da9970eb780575422f
+url
+  http://dl.aarddict.org/1n3rGNn
+
+

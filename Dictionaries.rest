@@ -1,13 +1,20 @@
-Dictionaries
-============
-
 WordNet 3.0
 -----------
-size
-  22068278
-sha1
-  5c7d363fe13260647639f3da9970eb780575422f
-url
-  http://dl.aarddict.org/1n3rGNn
 
+:size: 22068278
+:sha1: 5c7d363fe13260647639f3da9970eb780575422f
+:url: http://dl.aarddict.org/1n3rGNn
 
+Simple Wikipedia
+----------------
+
+:file: simplewiki-20140209.slob
+:size: 105479491
+:sha1: ec912c5da78a8c486961eb401f6319509b1274a9  
+:url: http://dl.aarddict.org/1n3uOZR
+..
+
+:file: simplewiki-20131030.slob
+:size: 87031871
+:sha1: b08155df5f940864b1f7a0b349bcf26f8b1893c7
+:url: http://dl.aarddict.org/1n3uc6r

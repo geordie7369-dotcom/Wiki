@@ -1,6 +1,5 @@
 WordNet 3.0
 ===========
-
 :file: wordnet-3.0.slob
 :size: 22068278
 :sha1: 5c7d363fe13260647639f3da9970eb780575422f
@@ -9,19 +8,33 @@ WordNet 3.0
 Wikipedia
 =========
 
-Simple
-------
-
+Simple English
+--------------
 :file: simplewiki-20140209.slob
 :size: 105479491
-:sha1: ec912c5da78a8c486961eb401f6319509b1274a9  
+:sha1: ec912c5da78a8c486961eb401f6319509b1274a9
 :url: http://dl.aarddict.org/1n3uOZR
+
 ..
 
 :file: simplewiki-20131030.slob
 :size: 87031871
 :sha1: b08155df5f940864b1f7a0b349bcf26f8b1893c7
 :url: http://dl.aarddict.org/1n3uc6r
+
+English
+-------
+:file: enwiki-compact-20140406.slob
+:size: 7609880444
+:sha1: 0656af67508c2b1dd405236bf5218fc36ea20521
+:url: https://copy.com/HSuuTSIWBOMZ
+
+German
+------
+:file: dewiki-20140802.slob
+:size: 3621996420
+:sha1: 8217e623566a7747dc22e4bc20a5d0594300b60d
+:url: http://dl.aarddict.org/XwljN3
 
 Russian
 -------
@@ -32,20 +45,34 @@ Russian
 
 Wiktionary
 ==========
+
 English
 --------
+:file: enwiktionary-20140221.slob
+:size: 589253305
+:sha1: ee42bb1c8394939bf797516f05d4c64a9b3f42de
+:url: http://dl.aarddict.org/XwmoEH
+
+..
+
 :file: enwiktionary-20110604.slob
 :size: 333974124
 :sha1: 7889973ccdbb2e917148516b5be2ca5cd376810a
 :url: http://dl.aarddict.org/1n3vOwO
 
-..
+German
+------
+:file: dewiktionary-20140708.slob
+:size: 124208718
+:sha1sum: 91db2dfbc43ffc22da486fa80c2805853a803423
+:url: http://dl.aarddict.org/XwmDQ7
 
 Wikiquote
 =========
+
 English
 -------
 :file: enwikiquote-20140320.slob
 :size: 80114545
-:sha1: e99eee33eec20644c9daaee51367ddc5e23bfc7c  
+:sha1: e99eee33eec20644c9daaee51367ddc5e23bfc7c
 :url: http://dl.aarddict.org/1n3voGO

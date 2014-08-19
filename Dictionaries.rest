@@ -23,6 +23,24 @@ Simple
 :sha1: b08155df5f940864b1f7a0b349bcf26f8b1893c7
 :url: http://dl.aarddict.org/1n3uc6r
 
+Russian
+-------
+:file: ruwiki-20130206.slob
+:size: 1833923084
+:sha1: aee78f4f64097b092cee8ffc7e625d685358e851
+:url: http://dl.aarddict.org/1n3wdiO
+
+Wiktionary
+==========
+English
+--------
+:file: enwiktionary-20110604.slob
+:size: 333974124
+:sha1: 7889973ccdbb2e917148516b5be2ca5cd376810a
+:url: http://dl.aarddict.org/1n3vOwO
+
+..
+
 Wikiquote
 =========
 English

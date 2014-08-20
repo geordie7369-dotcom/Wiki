@@ -27,7 +27,8 @@ English
 :file: enwiki-compact-20140406.slob
 :size: 7609880444
 :sha1: 0656af67508c2b1dd405236bf5218fc36ea20521
-:url: https://copy.com/HSuuTSIWBOMZ
+:url: magnet:?xt=urn:btih:fcf388011d40821a4aac947385be63504fcb16e9&dn=enwiki-compact-20140406.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
 
 German
 ------

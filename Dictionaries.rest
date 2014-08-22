@@ -35,7 +35,7 @@ German
 :file: dewiki-20140802.slob
 :size: 3621996420
 :sha1: 8217e623566a7747dc22e4bc20a5d0594300b60d
-:url: http://dl.aarddict.org/XwljN3
+:url: magnet:?xt=urn:btih:9c4ea6fffeeb6498fe4015f879888de75a86ef07&dn=dewiki-20140802.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 Russian
 -------

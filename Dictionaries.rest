@@ -39,10 +39,10 @@ German
 
 Russian
 -------
-:file: ruwiki-20130206.slob
-:size: 1833923084
-:sha1: aee78f4f64097b092cee8ffc7e625d685358e851
-:url: http://dl.aarddict.org/1n3wdiO
+:file: ruwiki-20140215.slob
+:size: 2637205296
+:sha1: becac9c61bd359131ab8a4f34499216492ab035a
+:url: magnet:?xt=urn:btih:abaf1ace45507308596b3e02597598a91934029e&dn=ruwiki-20140215.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 Wiktionary
 ==========

@@ -44,6 +44,13 @@ Russian
 :sha1: becac9c61bd359131ab8a4f34499216492ab035a
 :url: magnet:?xt=urn:btih:abaf1ace45507308596b3e02597598a91934029e&dn=ruwiki-20140215.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
+French
+------
+:file: frwiki-20131023.lzma2.slob
+:size: 2453490948
+:sha1: 9dca996e313f9d2591850ae27db688d848c1c886
+:url: magnet:?xt=urn:btih:c15483d4aa6085dfd4ca718cd3e07837bb1b4dcb&dn=frwiki-20131023.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
 Wiktionary
 ==========
 

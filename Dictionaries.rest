@@ -75,6 +75,14 @@ German
 :sha1sum: 91db2dfbc43ffc22da486fa80c2805853a803423
 :url: http://dl.aarddict.org/XwmDQ7
 
+French
+------
+:file: frwiktionary-20140216.zlib.slob
+:size: 507968571
+:sha1: 69fbca24a79ea154ccc11097c775d42f615284a5
+:url: magnet:?xt=urn:btih:373bad745eceeac47d480dce7deb08173c780d52&dn=frwiktionary-20140216.zlib.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+
 Wikiquote
 =========
 

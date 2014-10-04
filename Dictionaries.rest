@@ -10,6 +10,14 @@ Wikipedia
 
 Simple English
 --------------
+
+:file: simplewiki-20141001.ext_img.zlib.slob
+:size: 150562580
+:sha1: 01166c930697c32e65c924d4b7daf55a15fe0c55
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8OXN6M0tZei1zS0k/view?usp=sharing
+
+..
+
 :file: simplewiki-20140209.slob
 :size: 105479491
 :sha1: ec912c5da78a8c486961eb401f6319509b1274a9
@@ -56,10 +64,11 @@ Wiktionary
 
 English
 --------
-:file: enwiktionary-20140221.slob
-:size: 589253305
-:sha1: ee42bb1c8394939bf797516f05d4c64a9b3f42de
-:url: http://dl.aarddict.org/XwmoEH
+
+:file: enwiktionary-20141003.ext_img.zlib.slob
+:size: 854560978
+:sha1: 953200b99e8a9a1b6892d996ef8ebfbb5fc993d0
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8RnItVERQYmlMeTg/view?usp=sharing
 
 ..
 

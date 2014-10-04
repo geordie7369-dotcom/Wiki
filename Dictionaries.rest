@@ -40,6 +40,13 @@ English
 
 German
 ------
+:file: dewiki-20140303.ext_img.lzma2.slob
+:size: 3562340763
+:sha1: 066fd68f2ffd6794b97cd03c03b9588e4d7c0ef6
+:url: magnet:?xt=urn:btih:121a681046062e694efa3462ff7fcfa0a465649f&dn=dewiki-20140303.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+..
+
 :file: dewiki-20140802.slob
 :size: 3621996420
 :sha1: 8217e623566a7747dc22e4bc20a5d0594300b60d
@@ -47,6 +54,14 @@ German
 
 Russian
 -------
+
+:file: ruwiki-20140215.ext_img.lzma2.slob
+:size: 2825384531
+:sha1: 7002cf6125215e74e659b7c1f73b337013087842
+:url: magnet:?xt=urn:btih:f355f627c5832039c42cdaa0ddff6ce654ba6fbf&dn=ruwiki-20140215.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+..
+
 :file: ruwiki-20140215.slob
 :size: 2637205296
 :sha1: becac9c61bd359131ab8a4f34499216492ab035a

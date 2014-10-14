@@ -1,4 +1,4 @@
-Changeset itkach/slob@c77527325b1e742b2a29739bef5ae2e54d84601b
+Changeset https://github.com/itkach/slob/commit/c77527325b1e742b2a29739bef5ae2e54d84601b
 introduced a backward incompatible change in slob file format. These
 dictionaries can only be used with
 `Aard 2 for Android 0.3`/`Aard 2 for Web 0.2` and don't work with

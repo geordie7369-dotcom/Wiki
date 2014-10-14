@@ -1,3 +1,22 @@
+How To Download?
+================
+Some of the download links below are BitTorrent_ magnet_ resource
+identifiers. Use a BitTorrent_ client with magnet link support, such
+as
+
+- μTorrent_
+- Deluge_
+- QBittorrent_
+- Transmission_
+
+.. _BitTorrent: https://en.wikipedia.org/wiki/BitTorrent
+.. _magnet: https://en.wikipedia.org/wiki/Magnet_URI_scheme
+.. _μTorrent: https://www.utorrent.com
+.. _Deluge: http://deluge-torrent.org/
+.. _QBittorrent: http://qbittorrent.org/
+.. _Transmission: http://www.transmissionbt.com/
+
+
 WordNet 3.0
 ===========
 :file: wordnet-3.0.lzma2.slob
@@ -15,6 +34,13 @@ Simple English
 :size: 120953657
 :sha1: 17dbb3e8294bc861d683fa45b97e0529b465b544
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8amZTY1A3cEw2Zmc/view?usp=sharing
+
+German
+------
+:file: dewiki-20140303.ext_img.lzma2.slob
+:size: 3569540077
+:sha1: a5c099425349db8cd12b299f9fabffd29891820a
+:url: magnet:?xt=urn:btih:9c21618ee0f56ef3b7164b35c2f464bdc41b1b85&dn=dewiki-20140303.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 Ukrainian
 ---------

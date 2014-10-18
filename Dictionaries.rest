@@ -35,12 +35,29 @@ Simple English
 :sha1: 17dbb3e8294bc861d683fa45b97e0529b465b544
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8amZTY1A3cEw2Zmc/view?usp=sharing
 
+English
+-------
+:file: enwiki-20141004.slob
+:size: 11.507.998.811 Bytes
+:sha1: md5 file provided
+:url: bit.ly/AardWikiEN
+:note LZMA2 compression, including external pictures, for Aard 2 0.3
+
+
 German
 ------
 :file: dewiki-20140303.ext_img.lzma2.slob
 :size: 3569540077
 :sha1: a5c099425349db8cd12b299f9fabffd29891820a
 :url: magnet:?xt=urn:btih:9c21618ee0f56ef3b7164b35c2f464bdc41b1b85&dn=dewiki-20140303.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+German
+------
+:file: dewiki-20141013.img.v4.slob
+:size: 3.841.334.312 Bytes
+:sha1: md5 file provided
+:url: bit.ly/AardWikiDe
+:note LZMA2 compression, including external pictures, for Aard 2 0.4
 
 Ukrainian
 ---------

@@ -35,9 +35,6 @@ Simple English
 :sha1: 17dbb3e8294bc861d683fa45b97e0529b465b544
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8amZTY1A3cEw2Zmc/view?usp=sharing
 
-
-
-
 German
 ------
 :file: dewiki-20140303.ext_img.lzma2.slob
@@ -70,3 +67,35 @@ English
 :size: 669812006
 :sha1: 1f6765778a74b890eb612f3dac70d8bd2ef79239
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8cHVqdnphUE11WlE/view?usp=sharing
+
+
+Wikibooks
+=========
+
+Russian
+--------------
+:file: ru-m-wikibooks-org.lzma2.slob
+:size: 11579053
+:sha1: 51412a5280b8047b9b8488ceedee56f12a9c551f
+:url: magnet:?xt=urn:btih:6945C35B386FF6DE3B66F365385914C8C026C0FE&dn=ru-m-wikibooks-org.lzma2.slob
+
+
+Wikiquote
+=========
+
+Russian
+--------------
+:file: ru-m-wikiquote-org.lzma2.slob
+:size: 24881810
+:sha1: 73878df4a662af8c78b038ba3084812d950b4582
+:url: magnet:?xt=urn:btih:50D1E0446C1C897D0D7DE6F7483773651DF2C025&dn=ru-m-wikiquote-org.lzma2.slob
+
+Wikivoyage
+=========
+
+Russian
+--------------
+:file: ru-m-wikivoyage-org.lzma2.slob
+:size: 11218817
+:sha1: 24b4847ffee956ac8e59acb91da6d30b6efa10ed
+:url: magnet:?xt=urn:btih:CEADED4A4AE0707C9AE250066A12575440F47808&dn=ru-m-wikivoyage-org.lzma2.slob

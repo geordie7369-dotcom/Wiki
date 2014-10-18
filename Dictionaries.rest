@@ -35,13 +35,7 @@ Simple English
 :sha1: 17dbb3e8294bc861d683fa45b97e0529b465b544
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8amZTY1A3cEw2Zmc/view?usp=sharing
 
-English
--------
-:file: enwiki-20141004.slob
-:size: 11.507.998.811 Bytes
-:sha1: md5 file provided
-:url: bit.ly/AardWikiEN
-:note: LZMA2 compression, including external picture download, for Aard 2 0.3
+
 
 
 German

@@ -99,3 +99,14 @@ Russian
 :size: 11218817
 :sha1: 24b4847ffee956ac8e59acb91da6d30b6efa10ed
 :url: magnet:?xt=urn:btih:CEADED4A4AE0707C9AE250066A12575440F47808&dn=ru-m-wikivoyage-org.lzma2.slob
+
+
+Wikinews
+=========
+
+Russian
+--------------
+:file: ru-m-wikinews-org.lzma2.slob
+:size: 32566005
+:sha1: bf9d735360483cdf32c82d7c22897e22b006bdf7
+:url: magnet:?xt=urn:btih:C8D5D8ECA496906D75DB9042F7BD112AFA2DC324&dn=ru-m-wikinews-org.lzma2.slob

@@ -68,6 +68,13 @@ English
 :sha1: 1f6765778a74b890eb612f3dac70d8bd2ef79239
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8cHVqdnphUE11WlE/view?usp=sharing
 
+German
+------
+:file: dewiktionary-20141019.slob
+:size: 158.715.057 Bytes
+:md5: 6011630bbb3ffd8c0d42872048e80715
+:url: https://copy.com/qmQwN3Khgj8x3LPG
+:note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiDe
 
 Wikibooks
 =========

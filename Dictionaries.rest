@@ -1,3 +1,5 @@
+.. contents::
+
 How To Download?
 ================
 Some of the download links below are BitTorrent_ magnet_ resource
@@ -42,8 +44,8 @@ German
 :sha1: a5c099425349db8cd12b299f9fabffd29891820a
 :url: magnet:?xt=urn:btih:9c21618ee0f56ef3b7164b35c2f464bdc41b1b85&dn=dewiki-20140303.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
-German
-------
+..
+
 :file: dewiki-20141013.img.v4.slob
 :size: 3.841.334.312 Bytes
 :md5: df53dc835c35f797eebc53231f7ab0cb
@@ -80,7 +82,7 @@ Wikibooks
 =========
 
 Russian
---------------
+-------
 :file: ru-m-wikibooks-org.lzma2.slob
 :size: 11579053
 :sha1: 51412a5280b8047b9b8488ceedee56f12a9c551f
@@ -91,17 +93,17 @@ Wikiquote
 =========
 
 Russian
---------------
+-------
 :file: ru-m-wikiquote-org.lzma2.slob
 :size: 24881810
 :sha1: 73878df4a662af8c78b038ba3084812d950b4582
 :url: magnet:?xt=urn:btih:50D1E0446C1C897D0D7DE6F7483773651DF2C025&dn=ru-m-wikiquote-org.lzma2.slob
 
 Wikivoyage
-=========
+==========
 
 Russian
---------------
+-------
 :file: ru-m-wikivoyage-org.lzma2.slob
 :size: 11218817
 :sha1: 24b4847ffee956ac8e59acb91da6d30b6efa10ed
@@ -109,10 +111,10 @@ Russian
 
 
 Wikinews
-=========
+========
 
 Russian
---------------
+-------
 :file: ru-m-wikinews-org.lzma2.slob
 :size: 32566005
 :sha1: bf9d735360483cdf32c82d7c22897e22b006bdf7

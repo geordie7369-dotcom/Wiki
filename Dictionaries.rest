@@ -137,3 +137,10 @@ Russian
 :size: 461319805
 :sha1: 03cfae1f27a2200f75a09d6501f8b057a005f5ad
 :url: magnet:?xt=urn:btih:18CD5085CA32B8B90F217E3792CD3360AFA173B7&dn=ru-m-wikisource-org.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
+
+Italian
+-------
+:file: itwikisource-20141023.lzma2.slob
+:size: 135000711
+:sha1: cdd24505c58c6482663176cf4f50beab2a1ba259
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8Z21FSHNQSm50aG8/view?usp=sharing

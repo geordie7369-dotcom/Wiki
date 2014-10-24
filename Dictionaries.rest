@@ -85,6 +85,14 @@ German
 :url: https://copy.com/qmQwN3Khgj8x3LPG
 :note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiDe
 
+French
+------
+:file: frwiktionary-20140216.ext_img.lzma2.slob
+:size: 405635161
+:sha1: b2f72cf1432a451baa392e0611eb45d9a0dc2ecd
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8Um05dFdLemNWbG8/view?usp=sharing
+
+
 Wikibooks
 =========
 

@@ -92,6 +92,12 @@ French
 :sha1: b2f72cf1432a451baa392e0611eb45d9a0dc2ecd
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8Um05dFdLemNWbG8/view?usp=sharing
 
+Greek
+-----
+:file: elwiktionary-20140209.ext_img.lzma2.slob
+:size: 69512319
+:sha1: 07a905a45863b46ccccf33af52c6e7fce5458267
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8QngzZ1pUQWNnWEk/view?usp=sharing
 
 Wikibooks
 =========

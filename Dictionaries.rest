@@ -67,12 +67,21 @@ Russian
 :sha1: afefe4dc0274b0a34261adff857068b3559ec8df
 :url: magnet:?xt=urn:btih:004a290cbeccf6e13282a60102039aaa4b4e83bd&dn=ruwiki-20141019.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
+
 Persian
 -------
 :file: fawiki-20140305.ext_img.lzma2.slob
 :size: 421083638
 :sha1: e0061e3a8d35e7943feba8f0c230bb5bc0052359
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8LVF0VDUwcXczZEE/view?usp=sharing
+
+Belarusian
+-------
+:file: be-m-wikipedia-org-20141024.lzma2.slob
+:size: 123603956
+:sha1: dc43fa984f5aab1bf0db6e125923db1292f22550
+:url: magnet:?xt=urn:btih:90C0A79088E84779E59D753498857909D8CCF7B1&dn=be-m-wikipedia-org-20141024.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
+
 
 Wiktionary
 ==========

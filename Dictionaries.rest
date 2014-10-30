@@ -82,6 +82,14 @@ Belarusian
 :sha1: dc43fa984f5aab1bf0db6e125923db1292f22550
 :url: magnet:?xt=urn:btih:90C0A79088E84779E59D753498857909D8CCF7B1&dn=be-m-wikipedia-org-20141024.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
 
+Spanish
+-------
+
+:file: eswiki-20141020.ext_img.lzma2.slob
+:size: 2445797397
+:sha1: 97a2598bbcc276bcd17f58d8407ffdabe3ff0596
+:url: magnet:?xt=urn:btih:4731cf18b3a7f48225682239690477e403073064&dn=eswiki-20141020.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
 
 Wiktionary
 ==========

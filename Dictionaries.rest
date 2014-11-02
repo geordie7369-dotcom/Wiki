@@ -31,6 +31,13 @@ WordNet 3.0
 Wikipedia
 =========
 
+English
+-------
+:file: enwiki-20141101.ext_img.lzma2.slob
+:size: 11622794881
+:sha1: 423781a1b612194ec324d35a83e9c4e127ce3458
+:url: magnet:?xt=urn:btih:adf3ac40baaffcc61e8aff5eb2c9f3a5ab0546eb&dn=enwiki-20141101.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
 Simple English
 --------------
 :file: simplewiki-20141011.ext_img.lzma2.slob

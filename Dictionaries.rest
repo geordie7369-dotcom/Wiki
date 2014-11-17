@@ -97,6 +97,12 @@ Spanish
 :sha1: 97a2598bbcc276bcd17f58d8407ffdabe3ff0596
 :url: magnet:?xt=urn:btih:4731cf18b3a7f48225682239690477e403073064&dn=eswiki-20141020.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
+French
+------
+:file: frwiki-20141116.ext_img.lzma2.slob
+:size: 3803602633
+:sha1: b5071fcbc40383c0127e6e8055a2c3d001d9d56c
+:url: magnet:?xt=urn:btih:4f1004b85ae5d9c8263832bb57ca2b79bfb62b60&dn=frwiki-20141116.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 Wiktionary
 ==========

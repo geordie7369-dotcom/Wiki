@@ -111,6 +111,13 @@ Chinese
 :sha1: bd5899bd203ed4444921d30ecea8f9fad2440598
 :url: magnet:?xt=urn:btih:f511d64be1f5368f5cf267dcaed708f5a9d8d471&dn=zhwiki-20141129.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
+Portuguese
+----------
+:file: ptwiki-20141206.ext_img.lzma2.slob
+:size: 1436401374
+:sha1: 75141306f165e5562356250c689a4236a6bc4f05
+:url: magnet:?xt=urn:btih:396cd89edd120e9ce19cb0c01aa2877751fa02e3&dn=ptwiki-20141206.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
 
 Wiktionary
 ==========

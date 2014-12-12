@@ -38,6 +38,14 @@ English
 :sha1: 423781a1b612194ec324d35a83e9c4e127ce3458
 :url: magnet:?xt=urn:btih:adf3ac40baaffcc61e8aff5eb2c9f3a5ab0546eb&dn=enwiki-20141101.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
+English (popular articles)
+--------------------------
+:name: enwiki-popular
+:size: 2.39 - 5 GB
+:refcount: 500 000 - 2 000 000
+:url: https://mega.co.nz/#F!qURRVZrY!WPFgTDCCMivj_7EPEff1TA
+:note: Doesn't contain references and infoboxes, popular article list generated from http://dumps.wikimedia.org/other/pagecounts-ez/
+
 Simple English
 --------------
 :file: simplewiki-20141011.ext_img.lzma2.slob

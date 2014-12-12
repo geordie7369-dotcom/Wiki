@@ -190,6 +190,24 @@ Russian
 Wikivoyage
 ==========
 
+English
+-------
+:name: en-m-wikivoyage-org-20141125.lzma2.slob
+:size: 84.0 MB
+:url: https://mega.co.nz/#!KN5g0AxL!U8UitqlxFGV9h09W_lSTgNHU4rSeIxK21QZYIJbK9pY
+
+German
+-------
+:name: de-m-wikivoyage-org-20141125.lzma2.slob
+:size: 43.5 MB
+:url: https://mega.co.nz/#!KN5g0AxL!U8UitqlxFGV9h09W_lSTgNHU4rSeIxK21QZYIJbK9pY
+
+Portuguese
+----------
+:name: pt-m-wikivoyage-org-20141124.lzma2.slob
+:size: 5.5 MB
+:url: https://mega.co.nz/#!KB5jiRxL!W6XFaBtfRv-gNX90vL4jnxuhCi1wtfgNQah5H2YOyFY
+
 Russian
 -------
 :file: ru-m-wikivoyage-org.lzma2.slob

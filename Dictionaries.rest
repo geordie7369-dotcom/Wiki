@@ -194,7 +194,7 @@ English
 -------
 :name: en-m-wikivoyage-org-20141125.lzma2.slob
 :size: 84.0 MB
-:url: https://mega.co.nz/#!KN5g0AxL!U8UitqlxFGV9h09W_lSTgNHU4rSeIxK21QZYIJbK9pY
+:url: https://mega.co.nz/#!rdAUXJxZ!-HqEzprdigPpSplR-9AWjxrdkVKe6_OoRgRJ7PdZ0_0
 
 German
 -------

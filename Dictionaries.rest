@@ -152,6 +152,12 @@ French
 :sha1: b2f72cf1432a451baa392e0611eb45d9a0dc2ecd
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8Um05dFdLemNWbG8/view?usp=sharing
 
+Portuguese
+---------
+:file: pt-m-wiktionary-org-20141127.lzma2.slob
+:size: 71.3 MB
+:url: https://mega.co.nz/#!bAQ3DLTC!291ojqdjuADmbnbZvjQMeUjM2W2HSmeNc0jynxO60EM
+
 Greek
 -----
 :file: elwiktionary-20140209.ext_img.lzma2.slob

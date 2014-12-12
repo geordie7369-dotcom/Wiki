@@ -243,3 +243,18 @@ Italian
 :size: 135000711
 :sha1: cdd24505c58c6482663176cf4f50beab2a1ba259
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8Z21FSHNQSm50aG8/view?usp=sharing
+
+Hitchwiki
+=========
+
+English
+-------
+:file: hitchwiki-org-en-20141201.slob
+:size: 4.1 MB
+:url: https://mega.co.nz/#!rI4kRb6b!HF2N54vr5r0tBxkm1_q57LfKpdhRBZCZqn3l3NPUHsw
+
+German
+-------
+:file: hitchwiki-org-de-20141201.slob
+:size: 1.6 MB
+:url: https://mega.co.nz/#!jBpHzQhR!vwNPpB7E1aXLyQEzHXLVPYemY1HnUCwOd34tAyOLZ9Q

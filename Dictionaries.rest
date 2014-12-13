@@ -62,11 +62,11 @@ German
 
 ..
 
-:file: dewiki-20141110.slob
-:size: 3.870.769.951 Bytes
-:md5: c9dcf23e3e0e2e4bbbbea5fff5128f2a
-:url: https://copy.com/AkQmtSyAy1K4IKmp
-:note: LZMA2 compression, including external picture download, for Aard2 >=0.4, http://bit.ly/AardWikiDe
+:file: dewiki-20141212.slob
+:size: 3.986.366.404 Bytes
+:md5: c6430e5dc384516e35bcb84acfcab051
+:url: https://copy.com/0vbIs80LMTKJLx77
+:note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiDe
 
 Ukrainian
 ---------

@@ -126,6 +126,12 @@ Portuguese
 :sha1: 75141306f165e5562356250c689a4236a6bc4f05
 :url: magnet:?xt=urn:btih:396cd89edd120e9ce19cb0c01aa2877751fa02e3&dn=ptwiki-20141206.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
+Japanese
+--------
+:file: jawiki-20141214.ext_img.lzma2.slob
+:size: 2829495415
+:sha1: c018a1079961afa348ee8b9ea15cbf734506f44a
+:url: magnet:?xt=urn:btih:3ba459a7773cfde663ccdeb8a72d20c88d7e90d5&dn=jawiki-20141214.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 Wiktionary
 ==========

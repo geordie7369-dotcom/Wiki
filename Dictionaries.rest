@@ -38,6 +38,15 @@ English
 :sha1: 423781a1b612194ec324d35a83e9c4e127ce3458
 :url: magnet:?xt=urn:btih:adf3ac40baaffcc61e8aff5eb2c9f3a5ab0546eb&dn=enwiki-20141101.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
+..
+
+:file: enwiki-20141201.slob
+:size: 11.1 GB
+:md5: 5309ea34ba4e9750949c4a6097a79736
+:url: https://copy.com/ZHKKSEFTKAuNkVBY
+:url: magnet:?xt=urn:btih:86d3e04f4e9c6685d69c4b803dfdce4a6df57e43&dn=enwiki-20141201.slob
+:note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiEN
+
 English (popular articles)
 --------------------------
 :name: enwiki-popular
@@ -66,6 +75,7 @@ German
 :size: 3.986.366.404 Bytes
 :md5: c6430e5dc384516e35bcb84acfcab051
 :url: https://copy.com/0vbIs80LMTKJLx77
+:url: magnet:?xt=urn:btih:6a9be74c35e33a8adf5192bbdf7a126d2112e898&dn=dewiki-20141212.slob
 :note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiDe
 
 Ukrainian

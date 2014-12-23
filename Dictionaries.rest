@@ -143,6 +143,14 @@ Japanese
 :sha1: c018a1079961afa348ee8b9ea15cbf734506f44a
 :url: magnet:?xt=urn:btih:3ba459a7773cfde663ccdeb8a72d20c88d7e90d5&dn=jawiki-20141214.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
+Arabic
+------
+:file: arwiki-20141222.ext_img.lzma2.slob
+:size: 546367327
+:sha1: 40bd57a9edb97fd82f5bb6ffffddf576c9d605ed
+:url: magnet:?xt=urn:btih:c922e3fff70883b8645ff13fcc59ae90e5b17aca&dn=arwiki-20141222.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+
 Wiktionary
 ==========
 

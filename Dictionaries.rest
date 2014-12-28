@@ -150,6 +150,13 @@ Arabic
 :sha1: 40bd57a9edb97fd82f5bb6ffffddf576c9d605ed
 :url: magnet:?xt=urn:btih:c922e3fff70883b8645ff13fcc59ae90e5b17aca&dn=arwiki-20141222.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
+Turkish
+-------
+:file: trwiki-20141227.ext_img.lzma2.slob
+:size: 406506672
+:sha1: ecf79c94c56c642658f32b06d784e05e2f285587
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8T3ltVnVLM1BOakE/view?usp=sharing
+
 
 Wiktionary
 ==========

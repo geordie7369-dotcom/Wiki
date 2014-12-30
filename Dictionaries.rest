@@ -22,10 +22,10 @@ as
 
 WordNet 3.0
 ===========
-:file: wordnet-3.0.lzma2.slob
-:size: 19378030
-:sha1: 25834fd83ff83fc2273b17862d1d3c8f1a6b13c3
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8MDdXY0ZXNjRfMTg/view?usp=sharing
+:file: wordnet-3.0.zlib.slob
+:size: 22621753
+:sha1: b812dc59f3289e086164b4bf530ecd2272013d45
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8N1czcHd0bzBDZUE/view?usp=sharing
 
 
 Wikipedia

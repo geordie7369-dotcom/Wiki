@@ -234,10 +234,10 @@ German
 
 Russian
 -------
-:file: ru-m-wikiquote-org.lzma2.slob
-:size: 24881810
-:sha1: 73878df4a662af8c78b038ba3084812d950b4582
-:url: magnet:?xt=urn:btih:50D1E0446C1C897D0D7DE6F7483773651DF2C025&dn=ru-m-wikiquote-org.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
+:file: ruwikiquote-20150102.lzma2.slob
+:size: 26546861
+:sha1: 6404d5efeaff1376059c5b8ba1c81e1447d65cd6
+:url: https://drive.google.com/open?id=0BxLbnySlX_F4aGs3UkJ0eTI4Vm8&authuser=0
 
 Wikivoyage
 ==========

@@ -270,10 +270,10 @@ Portuguese
 
 Russian
 -------
-:file: ru-m-wikivoyage-org.lzma2.slob
-:size: 11218817
-:sha1: 24b4847ffee956ac8e59acb91da6d30b6efa10ed
-:url: magnet:?xt=urn:btih:CEADED4A4AE0707C9AE250066A12575440F47808&dn=ru-m-wikivoyage-org.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
+:file: ruwikivoyage-20150102.lzma2.slob
+:size: 12079042
+:sha1: 05e2237a55a38f53223c7f5b0d18bf273b62541a
+:url: https://drive.google.com/open?id=0BxLbnySlX_F4TEZfQzJXVXA5X0E&authuser=0
 
 Wikinews
 ========

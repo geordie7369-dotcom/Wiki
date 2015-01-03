@@ -327,3 +327,10 @@ German
 :file: hitchwiki-org-de-20141201.slob
 :size: 1.6 MB
 :url: https://mega.co.nz/#!jBpHzQhR!vwNPpB7E1aXLyQEzHXLVPYemY1HnUCwOd34tAyOLZ9Q
+
+Wikispecies
+===========
+:file: wikispecies-20141231.slob
+:size: 118058913
+:sha1: 0f122417a4ebd08a84875c08cb834a35d97be200
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8dGxvMW1IZ1NoWms/view?usp=sharing

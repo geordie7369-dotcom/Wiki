@@ -78,6 +78,16 @@ German
 :url: magnet:?xt=urn:btih:6a9be74c35e33a8adf5192bbdf7a126d2112e898&dn=dewiki-20141212.slob
 :note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiDe
 
+..
+
+:file: dewiki-20150103.slob
+:size: 4.018.765.738 Bytes
+:md5: e63c7b23ff35f3b2b9ef6344d6161b05
+:url: https://copy.com/jaLmb9fJtR1ECvyg
+:url: magnet:?xt=urn:btih:7eaef7066334183562aea56671bc45338c015ac6&dn=dewiki-20150103.slob
+:note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiDe
+
+
 Ukrainian
 ---------
 :file: ukwiki-20141012.ext_img.lzma2.slob

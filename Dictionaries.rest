@@ -344,3 +344,10 @@ Wikispecies
 :size: 118058913
 :sha1: 0f122417a4ebd08a84875c08cb834a35d97be200
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8dGxvMW1IZ1NoWms/view?usp=sharing
+
+Lurkmore
+========
+:file: lurkmore-20152201.slob
+:size: 68929762
+:sha1: 76c8537952f4eb50ecac2e0527759b8dd715e273
+:url:  https://drive.google.com/file/d/0B8ENyWhpePB8WnZiWnVPT21EakU/view?usp=sharing

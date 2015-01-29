@@ -213,6 +213,22 @@ Russian
 :sha1: 9d678955a93126373c431eb1c246eaa4f1388a66
 :url: https://drive.google.com/file/d/0BxLbnySlX_F4MDFqTWNTN3JpclE/view?usp=sharing
 
+Korean
+-----
+:file: ko-m-wiktionary-org-20150123.lzma2.slob
+:size: 50MB
+:sha1: 5be33c1e8c8b5ab4702098b3f0678c1adb750e3e
+:url: https://bit.ly/1Lj73eT
+
+Swedish
+-----
+:file: sv-m-wiktionary-org-20150128.lzma2.slob
+:size: 44MB
+:sha1: 985e6bbf8c832de7a95101018da1bbaae2b62b72
+:url: https://bit.ly/1ByIMMb
+
+
+
 Wikibooks
 =========
 

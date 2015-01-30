@@ -227,6 +227,12 @@ Swedish
 :sha1: 985e6bbf8c832de7a95101018da1bbaae2b62b72
 :url: https://bit.ly/1ByIMMb
 
+Japanese
+-----
+:file: ja-m-wiktionary-org-20150129.lzma2.slob
+:size: 32MB
+:sha1: 8ce03ce5d5ed955babd83419979865fe4fd17fcc
+:url: https://bit.ly/18CpagJ
 
 
 Wikibooks

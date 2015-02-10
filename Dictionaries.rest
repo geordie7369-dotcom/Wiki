@@ -71,11 +71,11 @@ German
 
 ..
 
-:file: dewiki-20141212.slob
-:size: 3.986.366.404 Bytes
-:md5: c6430e5dc384516e35bcb84acfcab051
-:url: https://copy.com/0vbIs80LMTKJLx77
-:url: magnet:?xt=urn:btih:6a9be74c35e33a8adf5192bbdf7a126d2112e898&dn=dewiki-20141212.slob
+:file: dewiki-20150211.slob
+:size: 
+:md5: 
+:url: coming soon
+:url: coming soon
 :note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiDe
 
 ..

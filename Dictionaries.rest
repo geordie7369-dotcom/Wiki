@@ -57,10 +57,10 @@ English (popular articles)
 
 Simple English
 --------------
-:file: simplewiki-20141011.ext_img.lzma2.slob
-:size: 120953657
-:sha1: 17dbb3e8294bc861d683fa45b97e0529b465b544
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8amZTY1A3cEw2Zmc/view?usp=sharing
+:file: simplewiki-20150209.slob
+:size: 146412246
+:sha1: 97f55d65a9efcd41ec47d1fa4b76e0d2c4111fa2
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8dW1kS1QxMDluY2s/view?usp=sharing
 
 German
 ------

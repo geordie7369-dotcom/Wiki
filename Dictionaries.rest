@@ -234,6 +234,13 @@ Japanese
 :sha1: 8ce03ce5d5ed955babd83419979865fe4fd17fcc
 :url: https://bit.ly/18CpagJ
 
+Kannada
+-----
+:file:knwiktionary-20141231.lzma2.slob
+:size: 26MB
+:sha1: 754f772c9f806d6f9720bf3238e9517353c8c505
+:url: http://goo.gl/GQeNVI
+
 
 Wikibooks
 =========

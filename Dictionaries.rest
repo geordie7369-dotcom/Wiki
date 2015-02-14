@@ -278,6 +278,14 @@ Russian
 :sha1: 6404d5efeaff1376059c5b8ba1c81e1447d65cd6
 :url: https://drive.google.com/open?id=0BxLbnySlX_F4aGs3UkJ0eTI4Vm8&authuser=0
 
+English
+-------
+:file: enwikiquote-20150214.slob
+:size: 95819062
+:sha1: 4c4cf4ad3bb5673858cc13125b5bbcd8b92de5bf
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8VjdMZHNFN29wS2s/view?usp=sharing
+
+
 Wikivoyage
 ==========
 

@@ -74,7 +74,7 @@ German
 :file: dewiki-20150211.slob
 :size: 4.065.045.797 Bytes
 :md5: 59658399b1419d62e22d41f061dcc657
-:url: coming soon
+:url: https://copy.com/eqLxqWsZujRPUl6X
 :url: magnet:?xt=urn:btih:96e023e0be61ff1e473b8e7422cb5d7c142e7e35&dn=dewiki-20150211.slob
 :note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiDe
 
@@ -180,10 +180,10 @@ English
 
 German
 ------
-:file: dewiktionary-20141130.slob
-:size: 167.840.046 Bytes
-:md5: 3f373596e77dfa2d4d54c0b1c15f9964
-:url: https://copy.com/S9NACi3fif04TKzJ
+:file: dewiktionary-20150210.slob
+:size: 170.226.370 Bytes
+:md5: bd91ef1f527a596bc358b32db2b73393
+:url: https://copy.com/JsbBEV2elDKJ7kMT
 :note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiDe
 
 French

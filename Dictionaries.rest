@@ -384,7 +384,7 @@ Wikispecies
 
 Lurkmore
 ========
-:file: lurkmore-20152201.lzma2.slob
-:size: 53639988
-:sha1: c805d337ddfb80becb0cb8936680fb143486fd58
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8S20zWDZhdThnNVE/view?usp=sharing
+:file: lurkmore-to-20150214.lzma2.slob
+:size: 57467288
+:sha1: 2975899c28abac52767fcbbdf979fb1d8606bf63
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4ZGsxRUxaXzREMzA/view?usp=sharing

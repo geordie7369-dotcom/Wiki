@@ -81,10 +81,10 @@ German
 ..
 
 :file: dewiki-20150215.slob
-:size: x Bytes
-:md5: coming soon
+:size: 4.052.993.230 Bytes
+:md5: 9c8bd14d99f84d6a3806fc98d87f0f14
 :url: coming soon
-:url: coming soon
+:url: magnet:?xt=urn:btih:82f61491faee1400d389de75ca1217ea61634ae3&dn=dewiki-20150215.slob
 :note: errors corrected, LZMA2 compression, external picture download, http://bit.ly/AardWikiDe
 
 

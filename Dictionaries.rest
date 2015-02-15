@@ -76,16 +76,16 @@ German
 :md5: 59658399b1419d62e22d41f061dcc657
 :url: https://copy.com/eqLxqWsZujRPUl6X
 :url: magnet:?xt=urn:btih:96e023e0be61ff1e473b8e7422cb5d7c142e7e35&dn=dewiki-20150211.slob
-:note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiDe
+:note: LZMA2 compression, external picture download, http://bit.ly/AardWikiDe
 
 ..
 
-:file: dewiki-20150103.slob
-:size: 4.018.765.738 Bytes
-:md5: e63c7b23ff35f3b2b9ef6344d6161b05
-:url: https://copy.com/jaLmb9fJtR1ECvyg
-:url: magnet:?xt=urn:btih:7eaef7066334183562aea56671bc45338c015ac6&dn=dewiki-20150103.slob
-:note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiDe
+:file: dewiki-20150215.slob
+:size: x Bytes
+:md5: coming soon
+:url: coming soon
+:url: coming soon
+:note: errors corrected, LZMA2 compression, external picture download, http://bit.ly/AardWikiDe
 
 
 Ukrainian
@@ -184,7 +184,7 @@ German
 :size: 170.226.370 Bytes
 :md5: bd91ef1f527a596bc358b32db2b73393
 :url: https://copy.com/JsbBEV2elDKJ7kMT
-:note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiDe
+:note: LZMA2 compression, external picture download, http://bit.ly/AardWikiDe
 
 French
 ------
@@ -247,11 +247,11 @@ Wikibooks
 
 German
 ------
-:file: dewikibooks-20141130.slob
-:size: 61.270.309 Bytes
-:md5: f8df21d9f5db0b9a7cc68869d4fe3440
-:url: https://copy.com/vcqX9gwRzcKDm4iX
-:note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiDe
+:file: dewikibooks-20150213.slob
+:size: 62.420.618 Bytes
+:md5: 85a051edfadc818d7bc652e96e065075
+:url: https://copy.com/gBvCcsPhujiH7lMe
+:note: LZMA2 compression, external picture download, http://bit.ly/AardWikiDe
 
 Russian
 -------
@@ -265,10 +265,10 @@ Wikiquote
 
 German
 ------
-:file: dewikiquote-20141130.slob
-:size: 8.470.029 Bytes
-:md5: 83b8fa9f588ac10aa6e42979b9024d440
-:url: https://copy.com/XHYVev1bZOCVD2bt
+:file: dewikiquote-20150212.slob
+:size: 8.411.543 Bytes
+:md5: 34b4cb856eea8a7166f039cf104e0f31
+:url: https://copy.com/xjwcfJgTsHwLi3vf
 :note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiDe
 
 Russian
@@ -303,11 +303,11 @@ German
 
 ..
 
-:file: dewikivoyage-20141130.slob
-:size: 45.410.032 Bytes
-:md5: d8b23d60df4b469371b6fd6da923eac3
-:url: https://copy.com/XVQdSg1a3yQc4BJH
-:note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiDe
+:file: dewikivoyage-20150212.slob
+:size: 46.038.485 Bytes
+:md5: 17a987be16b79293b09028519e3b564c
+:url: https://copy.com/q6D9G9UNKPwsTz2q
+:note: LZMA2 compression, external picture download, http://bit.ly/AardWikiDe
 
 Portuguese
 ----------

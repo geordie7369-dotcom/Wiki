@@ -107,10 +107,10 @@ Persian
 
 Belarusian
 -------
-:file: be-m-wikipedia-org-20141024.lzma2.slob
-:size: 123603956
-:sha1: dc43fa984f5aab1bf0db6e125923db1292f22550
-:url: magnet:?xt=urn:btih:90C0A79088E84779E59D753498857909D8CCF7B1&dn=be-m-wikipedia-org-20141024.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
+:file: be-m-wikipedia-org-20150217.lzma2.slob
+:size: 130538517
+:sha1: dab79cbefbe5adc1c493bdcea5659f2321eed0f7
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4QWhldndIeGNnYzA/view?usp=sharing
 
 Spanish
 -------

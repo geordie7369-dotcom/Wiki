@@ -100,10 +100,10 @@ Russian
 
 Persian
 -------
-:file: fawiki-20140305.ext_img.lzma2.slob
-:size: 421083638
-:sha1: e0061e3a8d35e7943feba8f0c230bb5bc0052359
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8LVF0VDUwcXczZEE/view?usp=sharing
+:file: fawiki-20150217.slob
+:size: 560111661
+:sha1: 0efebf790d448cacc0a9e320496dfda27d5adaad
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8emRQcmlEUXdEeEE/view?usp=sharing
 
 Belarusian
 -------

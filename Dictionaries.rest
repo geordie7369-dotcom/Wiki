@@ -105,6 +105,8 @@ Persian
 :size: 560111661
 :sha1: 0efebf790d448cacc0a9e320496dfda27d5adaad
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8emRQcmlEUXdEeEE/view?usp=sharing
+:url: magnet:?xt=urn:btih:04714f371bdd6aeace2572e03807369e89df84c9&dn=fawiki-20150217.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
 
 Belarusian
 -------

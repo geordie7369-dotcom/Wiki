@@ -325,10 +325,10 @@ Wikinews
 
 Russian
 -------
-:file: ru-m-wikinews-org.lzma2.slob
-:size: 32566005
-:sha1: bf9d735360483cdf32c82d7c22897e22b006bdf7
-:url: magnet:?xt=urn:btih:C8D5D8ECA496906D75DB9042F7BD112AFA2DC324&dn=ru-m-wikinews-org.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
+:file: ru-wikinews-org-20150228.lzma2.slob
+:size: 36171757 
+:sha1: 1c25c3f54a416a1587f5920a6a92a7e1f3d32c1c
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4ZlI4VGZxSUpmbkE/view?usp=sharing
 
 
 Wikisource

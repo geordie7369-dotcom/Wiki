@@ -58,10 +58,10 @@ English (popular articles)
 
 Simple English
 --------------
-:file: simplewiki-20150209.slob
-:size: 146412246
-:sha1: 97f55d65a9efcd41ec47d1fa4b76e0d2c4111fa2
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8dW1kS1QxMDluY2s/view?usp=sharing
+:file: simplewiki-20150303.slob
+:size: 147247638
+:sha1: be3031c00c16a974a30fb398b1f977e55c7d61d5
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8RHhuVWxVYWhmT28/view?usp=sharing
 
 German
 ------
@@ -326,7 +326,7 @@ Wikinews
 Russian
 -------
 :file: ru-wikinews-org-20150228.lzma2.slob
-:size: 36171757 
+:size: 36171757
 :sha1: 1c25c3f54a416a1587f5920a6a92a7e1f3d32c1c
 :url: https://drive.google.com/file/d/0BxLbnySlX_F4ZlI4VGZxSUpmbkE/view?usp=sharing
 

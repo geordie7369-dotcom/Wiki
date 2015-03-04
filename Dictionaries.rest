@@ -119,7 +119,7 @@ Persian
 
 
 Belarusian
--------
+----------
 :file: be-m-wikipedia-org-20150217.lzma2.slob
 :size: 130538517
 :sha1: dab79cbefbe5adc1c493bdcea5659f2321eed0f7
@@ -202,7 +202,7 @@ French
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8RVlyczJzUUxWZDQ/view?usp=sharing
 
 Portuguese
----------
+----------
 :file: pt-m-wiktionary-org-20141127.lzma2.slob
 :size: 71.3 MB
 :url: https://mega.co.nz/#!bAQ3DLTC!291ojqdjuADmbnbZvjQMeUjM2W2HSmeNc0jynxO60EM
@@ -222,28 +222,28 @@ Russian
 :url: https://drive.google.com/file/d/0BxLbnySlX_F4MDFqTWNTN3JpclE/view?usp=sharing
 
 Korean
------
+------
 :file: ko-m-wiktionary-org-20150123.lzma2.slob
 :size: 50MB
 :sha1: 5be33c1e8c8b5ab4702098b3f0678c1adb750e3e
 :url: https://bit.ly/1Lj73eT
 
 Swedish
------
+-------
 :file: sv-m-wiktionary-org-20150128.lzma2.slob
 :size: 44MB
 :sha1: 985e6bbf8c832de7a95101018da1bbaae2b62b72
 :url: https://bit.ly/1ByIMMb
 
 Japanese
------
+--------
 :file: ja-m-wiktionary-org-20150129.lzma2.slob
 :size: 32MB
 :sha1: 8ce03ce5d5ed955babd83419979865fe4fd17fcc
 :url: https://bit.ly/18CpagJ
 
 Kannada
------
+-------
 :file: knwiktionary-20150222.lzma2.slob
 :size: 26MB
 :sha1: 5df692ddad561695ec47b02ee7a434c2435209c6
@@ -342,7 +342,7 @@ Russian
 
 
 Wikisource
-========
+==========
 
 Russian
 -------
@@ -359,7 +359,7 @@ Italian
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8Z21FSHNQSm50aG8/view?usp=sharing
 
 Wikiversity
-========
+===========
 
 Russian
 -------

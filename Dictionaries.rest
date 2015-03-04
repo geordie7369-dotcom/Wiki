@@ -1,6 +1,16 @@
 .. contents:: Table of Contents
    :depth: 2
 
+.. note::
+
+   These are dictionaries for `Aard 2`_. Dictionaries for old Aard
+   Dictinoary are at http://aarddict.org/1/
+
+
+.. _Aard 2: http://aarddict.org
+
+
+
 How To Download?
 ================
 Some of the download links below are BitTorrent_ magnet_ resource

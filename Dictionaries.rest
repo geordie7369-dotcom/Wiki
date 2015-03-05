@@ -181,10 +181,11 @@ Wiktionary
 
 English
 -------
-:file: enwiktionary-20141012.ext_img.lzma2.slob
-:size: 669812006
-:sha1: 1f6765778a74b890eb612f3dac70d8bd2ef79239
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8cHVqdnphUE11WlE/view?usp=sharing
+:file: enwiktionary-20150304.slob
+:size: 679552790
+:sha1: e61af2fa8f5aa5445ec638e879125b3ea04b603e
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8RUpQYVlVV1hiakE/view?usp=sharing
+
 
 German
 ------

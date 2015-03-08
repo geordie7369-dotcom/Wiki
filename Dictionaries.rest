@@ -400,7 +400,8 @@ Lurkmore
 
 Uncyclopedia
 ============
-:file: enuncyclopedia-20150308.slob
-:size: 69797273
-:sha1: be32ed5fcd2288a6df9ac6f510d61ea6ae1fd9fa
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8QUJ5MklWemdXSXc/view?usp=sharing
+
+:file: enuncyclopedia-20150308-2.slob
+:size: 69605051
+:sha1: 4c10254b484590b156a79c3462d425ff63ce57d3
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8NGV3SVZ3MGotTWM/view?usp=sharing

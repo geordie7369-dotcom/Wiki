@@ -397,3 +397,10 @@ Lurkmore
 :size: 57467288
 :sha1: 2975899c28abac52767fcbbdf979fb1d8606bf63
 :url: https://drive.google.com/file/d/0BxLbnySlX_F4ZGsxRUxaXzREMzA/view?usp=sharing
+
+Uncyclopedia
+============
+:file: enuncyclopedia-20150308.slob
+:size: 69797273
+:sha1: be32ed5fcd2288a6df9ac6f510d61ea6ae1fd9fa
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8QUJ5MklWemdXSXc/view?usp=sharing

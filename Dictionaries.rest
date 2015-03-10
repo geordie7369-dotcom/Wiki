@@ -257,6 +257,13 @@ Hindi
 :sha1: 8cca2b7ec9871671d124aa00f8df136ce2a2c6cb
 :url: http://goo.gl/G9w9w7
 
+Malayalam
+-------
+:file: mlwiktionary-20150123.lzma2.slob
+:size: 16MB
+:sha1: db5525088947ed388476cd7ab9e18bd0d6526a6a
+:url: http://goo.gl/YH3ujH
+
 Oriya
 -------
 :file: orwiktionary-20150217.lzma2.slob

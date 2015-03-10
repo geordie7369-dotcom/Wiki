@@ -250,6 +250,13 @@ Kannada
 :sha1: 5df692ddad561695ec47b02ee7a434c2435209c6
 :url: http://goo.gl/nVweNJ
 
+Hindi
+-------
+:file: hiwiktionary-20150219.lzma2.slob
+:size: 26MB
+:sha1: 8cca2b7ec9871671d124aa00f8df136ce2a2c6cb
+:url: http://goo.gl/G9w9w7
+
 
 Wikibooks
 =========

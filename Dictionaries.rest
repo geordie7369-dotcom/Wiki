@@ -257,6 +257,12 @@ Hindi
 :sha1: 8cca2b7ec9871671d124aa00f8df136ce2a2c6cb
 :url: http://goo.gl/G9w9w7
 
+Oriya
+-------
+:file: orwiktionary-20150217.lzma2.slob
+:size: 9MB
+:sha1: 2af1e3d1cf50a249a095c0c23760cf6991c682b9
+:url: http://goo.gl/k63XXb
 
 Wikibooks
 =========

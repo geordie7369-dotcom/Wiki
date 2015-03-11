@@ -217,10 +217,10 @@ Greek
 
 Russian
 -------
-:file: ru-m-wiktionary-org_20141102.lzma2.slob
-:size: 126587133
-:sha1: 9d678955a93126373c431eb1c246eaa4f1388a66
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4MDFqTWNTN3JpclE/view?usp=sharing
+:file: ru-m-wiktionary-org-20150311.lzma2.slob
+:size: 145950348
+:sha1: c2ce168b57e6f2e14c3102a54bfa0ba14269e474
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4YWdlc29QUGNkaGM/view?usp=sharing
 
 Korean
 ------

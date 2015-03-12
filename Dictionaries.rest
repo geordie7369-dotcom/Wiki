@@ -264,6 +264,13 @@ Malayalam
 :sha1: db5525088947ed388476cd7ab9e18bd0d6526a6a
 :url: http://goo.gl/YH3ujH
 
+Telugu
+-------
+:file: tewiktionary-20150213.lzma2.slob
+:size: 17MB
+:sha1: de969e1bd5ecfa22caa8832abfb338767adc4273
+:url: http://goo.gl/JU8Ec5
+
 Oriya
 -------
 :file: orwiktionary-20150217.lzma2.slob

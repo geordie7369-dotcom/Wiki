@@ -82,10 +82,6 @@ German
 
 ..
 
-
-
-..
-
 :file: dewiki-20150215.slob
 :size: 4.052.993.230 Bytes
 :md5: 9c8bd14d99f84d6a3806fc98d87f0f14
@@ -174,6 +170,13 @@ Turkish
 :size: 406506672
 :sha1: ecf79c94c56c642658f32b06d784e05e2f285587
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8T3ltVnVLM1BOakE/view?usp=sharing
+
+Italian
+-------
+:file: itwiki-20150317.slob
+:size: 2538016017
+:sha1: 935120ae3c95a4a8ecb739ca895ffe657f190d02
+:url: magnet:?xt=urn:btih:39823318e9021a8d7568652edcc1420379fe2de8&dn=itwiki-20150317.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 
 Wiktionary

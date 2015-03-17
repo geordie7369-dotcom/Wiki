@@ -1,15 +1,12 @@
-.. contents:: Table of Contents
-   :depth: 2
-
 .. note::
 
    These are dictionaries for `Aard 2`_. Dictionaries for old Aard
    Dictinoary are at http://aarddict.org/1/
 
-
 .. _Aard 2: http://aarddict.org
 
-
+.. contents:: Table of Contents
+   :depth: 2
 
 How To Download?
 ================
@@ -261,7 +258,7 @@ Hindi
 :url: http://goo.gl/G9w9w7
 
 Malayalam
--------
+---------
 :file: mlwiktionary-20150123.lzma2.slob
 :size: 16MB
 :sha1: db5525088947ed388476cd7ab9e18bd0d6526a6a

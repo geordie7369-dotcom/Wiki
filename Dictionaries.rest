@@ -96,10 +96,10 @@ Ukrainian
 
 Russian
 -------
-:file: ruwiki-20141019.ext_img.lzma2.slob
-:size: 3150735960
-:sha1: afefe4dc0274b0a34261adff857068b3559ec8df
-:url: magnet:?xt=urn:btih:004a290cbeccf6e13282a60102039aaa4b4e83bd&dn=ruwiki-20141019.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+:file: ruwiki-20150319.slob
+:size: 3381319883
+:sha1: 55bd752fdd139262e712803c57dec7e47be2c04f
+:url: magnet:?xt=urn:btih:28a7b1cb8dd107555fc0f1aa9e07b507b33779c8&dn=ruwiki-20150319.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 
 Persian

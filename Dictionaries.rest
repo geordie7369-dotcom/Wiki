@@ -1,7 +1,7 @@
 .. note::
 
    These are dictionaries for `Aard 2`_. Dictionaries for old Aard
-   Dictinoary are at http://aarddict.org/1/
+   Dictionary are at http://aarddict.org/1/
 
 .. _Aard 2: http://aarddict.org
 

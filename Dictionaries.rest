@@ -48,12 +48,12 @@ English
 
 ..
 
-:file: enwiki-20141201.slob
-:size: 11.1 GB
-:md5: 5309ea34ba4e9750949c4a6097a79736
-:url: https://copy.com/ZHKKSEFTKAuNkVBY
-:url: magnet:?xt=urn:btih:86d3e04f4e9c6685d69c4b803dfdce4a6df57e43&dn=enwiki-20141201.slob
-:note: LZMA2 compression, including external picture download, http://bit.ly/AardWikiEN
+:file: enwiki-20150308.slob
+:size: 11.5 GB
+:md5: 9839067e085cb69a482f106c88f9cbad
+:url: https://copy.com/g9zyv3yZUHQjilFN
+:url: magnet:?xt=urn:btih:4ef897aa2903746e64b69efd5a4b5cc4615ae64e&dn=enwiki-20150308.slob&tr=http%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.domnii.com%3A1337%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce
+:note: http://bit.ly/AardWikiEN, LZMA2 compression, including external picture download
 
 English (popular articles)
 --------------------------

@@ -89,10 +89,11 @@ German
 
 Ukrainian
 ---------
-:file: ukwiki-20141012.ext_img.lzma2.slob
-:size: 1008801419
-:sha1: 9446cc54d76e1e0d7e00fe155453293ff40a0260
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8NWY3QkRoUjFhS0E/view?usp=sharing
+:file: ukwiki-20150321.slob
+:size: 1109586344
+:sha1: 12578b8daf5a44b6a5c7a3d2d86cc166688be703
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8cEpNa2ZCQjgyS1E/view?usp=sharing
+
 
 Russian
 -------

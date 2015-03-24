@@ -79,12 +79,12 @@ German
 
 ..
 
-:file: dewiki-20150215.slob
-:size: 4.052.993.230 Bytes
-:md5: 9c8bd14d99f84d6a3806fc98d87f0f14
-:url: https://copy.com/R0j39fJ3bS9RyjcH
-:url: magnet:?xt=urn:btih:82f61491faee1400d389de75ca1217ea61634ae3&dn=dewiki-20150215.slob
-:note: errors corrected, LZMA2 compression, external picture download, http://bit.ly/AardWikiDe
+:file: dewiki-20150324.slob
+:size: 4.111.093.401 Bytes
+:md5: f692c0ebc016269014af11ab8b7194fc
+:url: https://copy.com/H8u2XoixxQQBAtye
+:url: magnet:?xt=urn:btih:5c924f3e25f0b2ccdbbaebac83999a381a6353ac&dn=dewiki-20150324.slob&tr=http%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.domnii.com%3A1337%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce
+:note: LZMA2 compression, external picture download, http://bit.ly/AardWikiDe
 
 
 Ukrainian

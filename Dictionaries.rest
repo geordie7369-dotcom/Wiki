@@ -182,6 +182,12 @@ Polish
 :size: 1.95 Gb
 :url: https://mega.co.nz/#F!cN5TCQLS!4oJj1knwdgBfOVASfAauow
 
+Dutch
+-----
+:file: nlwiki-20150331.slob
+:size: 1684591363
+:sha1: 03afc207de1096d4754977d27e88e618ed60eb66
+:url: magnet:?xt=urn:btih:ee400893001be824aaab102c394801731b760173&dn=nlwiki-20150331.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 Wiktionary
 ==========

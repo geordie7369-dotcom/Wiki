@@ -312,10 +312,10 @@ German
 
 Russian
 -------
-:file: ruwikibooks-20150102.lzma2.slob
-:size: 12279676
-:sha1: d04907bc54d84c08150aaadd11ee301d32b795f9
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4MHpsZnpxbFZwdDA&authuser=0
+:file: ruwikibooks-org-20150411.lzma2.slob
+:size: 12520500
+:sha1: feb480f991dd2087c13f1830c894057732f39448
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4SENoMFBTSUxTb3M/view?usp=sharing
 
 Wikiquote
 =========
@@ -374,10 +374,10 @@ Portuguese
 
 Russian
 -------
-:file: ruwikivoyage-20150102.lzma2.slob
-:size: 12079042
-:sha1: 05e2237a55a38f53223c7f5b0d18bf273b62541a
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4TEZfQzJXVXA5X0E&authuser=0
+:file: ruwikivoyage-org-20150411.lzma2.slob
+:size: 15186427
+:sha1: fa6222abffb15a88ca1c9222517a3bdeec10ef83
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4Q0N3cU93ZENoYnM/view?usp=sharing
 
 Wikinews
 ========
@@ -412,10 +412,10 @@ Wikiversity
 
 Russian
 -------
-:file: ruwikiversity-20150102.lzma2.slob
-:size: 8983530
-:sha1: 6fcba01bce66e10a585e2b08ede0a1662bd52681
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4SnhjbDAyTklRS3M&authuser=0
+:file: ruwikiversity-org-20150411.lzma2.slob
+:size: 8803357
+:sha1: cd1847e7b5b342066385aa9e49d5a5aa5b394618
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4SUk3UmtxbElhY0U/view?usp=sharing
 
 Hitchwiki
 =========

@@ -330,10 +330,10 @@ German
 
 Russian
 -------
-:file: ruwikiquote-20150102.lzma2.slob
-:size: 26546861
-:sha1: 6404d5efeaff1376059c5b8ba1c81e1447d65cd6
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4aGs3UkJ0eTI4Vm8&authuser=0
+:file: ruwikiquote-20150411.lzma2.slob
+:size: 28037245
+:sha1: 8c33448cc0dd1d02bc745d60a3f926de4a7f795a
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4UWJuX2hGbkZ5dms/view?usp=sharing
 
 English
 -------

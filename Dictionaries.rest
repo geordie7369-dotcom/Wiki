@@ -80,12 +80,15 @@ German
 
 ..
 
-:file: dewiki-20150324.slob
-:size: 4.111.093.401 Bytes
-:md5: f692c0ebc016269014af11ab8b7194fc
-:url: https://copy.com/H8u2XoixxQQBAtye
-:url: magnet:?xt=urn:btih:5c924f3e25f0b2ccdbbaebac83999a381a6353ac&dn=dewiki-20150324.slob&tr=http%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.domnii.com%3A1337%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce
-:note: LZMA2 compression, external picture download, http://bit.ly/AardWikiDe
+:file: dewiki-20150412.slob
+:size: 4.122.996.758 Bytes
+:md5: eef4fb340f656986837885c9eb08a29c
+:url: https://copy.com/H8XzMzKrcjaPrrG8
+:url: magnet:?xt=urn:btih:2880e05db90489cb0e95280cf194811c826874ff&dn=dewiki-20150412.slob&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce.php&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbigtorrent.org%3A2710%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce
+:url: http://bit.ly/AardWikiDe, bit.ly/MegaDewiki, bit.ly/OneDewiki, 
+:note: LZMA2 compression, external picture download
+
+
 
 
 Ukrainian

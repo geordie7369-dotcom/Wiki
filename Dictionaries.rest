@@ -225,10 +225,10 @@ German
 
 French
 ------
-:file: frwiktionary-20140216.ext_img.lzma2.slob
+:file: 2015-04-13_frwiktionary.slob
 :size: 405635161
-:sha1: b2f72cf1432a451baa392e0611eb45d9a0dc2ecd
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8RVlyczJzUUxWZDQ/view?usp=sharing
+:sha1: 62a5eb38b118183585b102d4cecf098b5b432247
+:url: http://7fw.de/download/wiki/2015-04-13_frwiktionary.slob
 
 Portuguese
 ----------

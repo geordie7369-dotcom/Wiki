@@ -46,7 +46,6 @@ English
 :sha1: 349a3c1ae2570be98a419e07aebf351255b9bf1b
 :url: magnet:?xt=urn:btih:6e91b27436663d0d3ae1648d58760165885ed9a9&dn=enwiki-20150406.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
-
 ..
 
 :file: enwiki-20150308.slob
@@ -56,8 +55,20 @@ English
 :url: magnet:?xt=urn:btih:4ef897aa2903746e64b69efd5a4b5cc4615ae64e&dn=enwiki-20150308.slob&tr=http%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.domnii.com%3A1337%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce
 :note: http://bit.ly/AardWikiEN, LZMA2 compression, including external picture download
 
-English (popular articles)
---------------------------
+
+Multi-volume
+~~~~~~~~~~~~
+This is version for SD card users with devices that only support FAT32
+and can't read files larger than 4G.
+
+:size: 12 GB
+:files: enwiki-20150406-vol-01.slob enwiki-20150406-vol-02.slob
+        enwiki-20150406-vol-03.slob enwiki-20150406-vol-03.slob
+:url: magnet:?xt=urn:btih:ccd6e2107b56e9e387be9a4c51cc58cabc6e0ad5&dn=enwiki-20150406-multi.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+
+Popular Articles
+~~~~~~~~~~~~~~~~
 :name: enwiki-popular
 :size: 2.39 - 5 GB
 :refcount: 500 000 - 2 000 000
@@ -65,7 +76,7 @@ English (popular articles)
 :note: Doesn't contain references and infoboxes, popular article list generated from http://dumps.wikimedia.org/other/pagecounts-ez/
 
 Simple English
---------------
+~~~~~~~~~~~~~~
 :file: simplewiki-20150303.slob
 :size: 147247638
 :sha1: be3031c00c16a974a30fb398b1f977e55c7d61d5
@@ -85,7 +96,7 @@ German
 :md5: eef4fb340f656986837885c9eb08a29c
 :url: https://copy.com/H8XzMzKrcjaPrrG8
 :url: magnet:?xt=urn:btih:2880e05db90489cb0e95280cf194811c826874ff&dn=dewiki-20150412.slob&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce.php&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbigtorrent.org%3A2710%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce
-:url: http://bit.ly/AardWikiDe, bit.ly/MegaDewiki, bit.ly/OneDewiki, 
+:url: http://bit.ly/AardWikiDe, bit.ly/MegaDewiki, bit.ly/OneDewiki,
 :note: LZMA2 compression, external picture download
 
 

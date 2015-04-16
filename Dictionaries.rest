@@ -204,6 +204,14 @@ Dutch
 :sha1: 03afc207de1096d4754977d27e88e618ed60eb66
 :url: magnet:?xt=urn:btih:ee400893001be824aaab102c394801731b760173&dn=nlwiki-20150331.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
+Swedish
+-------
+:file: svwiki-20150415.slob
+:size: 1322174822
+:sha1: f0bb0c29adc22c04efe287c5f403645ed7351127
+:url: magnet:?xt=urn:btih:91bf8f86fb32514cbf302e437883ab9f681575da&dn=svwiki-20150415.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+
 Wiktionary
 ==========
 

@@ -417,10 +417,10 @@ Wikisource
 
 Russian
 -------
-:file: ruwikisource-20150106.lzma2.slob
-:size: 475 MiB
-:sha1: ad36028a291e5ef30b7069052e884027703abcfc
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4VE9IUGJyOTcwOUU&authuser=0
+:file: ruwikisource-20150414.lzma2.slob
+:size: 489 MiB
+:sha1: 1251e04158d5862018b5996c168bf09b6f937420
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4MWdabHpXMjVRR28/view?usp=sharing
 
 Italian
 -------

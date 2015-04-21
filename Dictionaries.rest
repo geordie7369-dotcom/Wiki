@@ -233,10 +233,10 @@ German
 
 French
 ------
-:file: 2015-04-13_frwiktionary.slob
+:file: frwiktionary_2015-04-13.slob
 :size: 405635161
 :sha1: 62a5eb38b118183585b102d4cecf098b5b432247
-:url: http://7fw.de/download/wiki/2015-04-13_frwiktionary.slob
+:url: http://7fw.de/download/wiki/frwiktionary_2015-04-13.slob
 
 Portuguese
 ----------

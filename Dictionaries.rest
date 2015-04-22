@@ -100,8 +100,6 @@ German
 :note: LZMA2 compression, external picture download
 
 
-
-
 Ukrainian
 ---------
 :file: ukwiki-20150321.slob
@@ -210,6 +208,14 @@ Swedish
 :size: 1322174822
 :sha1: f0bb0c29adc22c04efe287c5f403645ed7351127
 :url: magnet:?xt=urn:btih:91bf8f86fb32514cbf302e437883ab9f681575da&dn=svwiki-20150415.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+
+Vietnamese
+----------
+:file: viwiki-20150421.slob
+:size: 672331337
+:size: bd0446e044d8a83c0f69920a0529fea2e3071581
+:url: magnet:?xt=urn:btih:635fabd6a659ce71a0252f2810ca039876d6b7b9&dn=viwiki-20150421.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 
 Wiktionary

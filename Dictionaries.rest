@@ -214,8 +214,15 @@ Vietnamese
 ----------
 :file: viwiki-20150421.slob
 :size: 672331337
-:size: bd0446e044d8a83c0f69920a0529fea2e3071581
+:sha1: bd0446e044d8a83c0f69920a0529fea2e3071581
 :url: magnet:?xt=urn:btih:635fabd6a659ce71a0252f2810ca039876d6b7b9&dn=viwiki-20150421.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+Greek
+-----
+:file: elwiki-20150424.slob
+:size: 276134243
+:sha1: f27c610bd0f020c994cdd04562925a7f7ef51add
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8SzN2RjFDZlRNOW8/view?usp=sharing
 
 
 Wiktionary

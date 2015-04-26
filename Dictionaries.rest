@@ -224,6 +224,13 @@ Greek
 :sha1: f27c610bd0f020c994cdd04562925a7f7ef51add
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8SzN2RjFDZlRNOW8/view?usp=sharing
 
+Korean
+------
+:file: kowiki-20150426.slob
+:size: 542051420
+:sha1: 5efe9c0ce9d0483862984aecc3d81d442887adc9
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8LTc0eGRHZlU1Mms/view?usp=sharing
+
 
 Wiktionary
 ==========

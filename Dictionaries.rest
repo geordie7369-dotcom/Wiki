@@ -231,6 +231,13 @@ Korean
 :sha1: 5efe9c0ce9d0483862984aecc3d81d442887adc9
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8LTc0eGRHZlU1Mms/view?usp=sharing
 
+Indonesian
+----------
+:file: idwiki-20150428.slob
+:size: 383624075
+:sha1: 0c389985090044bbb4509aea0310e3b8ccf29ce0
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8SVU5cDVDRTFUS0k/view?usp=sharing
+
 
 Wiktionary
 ==========

@@ -51,9 +51,10 @@ English
 :file: enwiki-20150308.slob
 :size: 11.5 GB
 :md5: 9839067e085cb69a482f106c88f9cbad
-:url: https://copy.com/g9zyv3yZUHQjilFN
+:url: https://mega.co.nz/#!040xwICI!6ZPmugs4ZPGfaGNaj9KX9f5m58DItlaIJsn_3spzWK4
 :url: magnet:?xt=urn:btih:4ef897aa2903746e64b69efd5a4b5cc4615ae64e&dn=enwiki-20150308.slob&tr=http%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=http%3A%2F%2Fopen.domnii.com%3A1337%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce
-:note: http://bit.ly/AardWikiEN, LZMA2 compression, including external picture download
+:url: http://bit.ly/MegaEnwiki, http://bit.ly/OneEnwiki, http://bit.ly/AardWikiEN,
+:note:  LZMA2 compression, including external picture download
 
 
 Multi-volume
@@ -94,7 +95,7 @@ German
 :file: dewiki-20150503.slob
 :size: 4.146.746.041 Bytes
 :md5: 955639b960f432867b710f5c6c461db4
-:url: https://copy.com/DPgO6czK4kIZhHCX
+:url: https://mega.co.nz/#F!50k3jCyB!1_dbGCP7L7VhpZYeXG9oyg
 :url: magnet:?xt=urn:btih:9dd41ad22425345a2cbaa351ac39cf2f9c1e3aa1&dn=dewiki-20150503.slob&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce
 :url: http://bit.ly/MegaDewiki, http://bit.ly/OneDewiki, http://bit.ly/AardWikiDe
 :note: LZMA2 compression, external picture download

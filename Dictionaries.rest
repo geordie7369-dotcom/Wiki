@@ -281,10 +281,10 @@ Greek
 
 Russian
 -------
-:file: ru-m-wiktionary-org-20150311.lzma2.slob
-:size: 145950348
-:sha1: c2ce168b57e6f2e14c3102a54bfa0ba14269e474
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4YWdlc29QUGNkaGM/view?usp=sharing
+:file: ruwiktionary-20150520.lzma2.slob
+:size: 142068650
+:sha1: 5b23df4bd93ac7bc6729174022eacf3134061b07
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4TkFzZ3RTTms0cVk/view?usp=sharing
 
 Korean
 ------

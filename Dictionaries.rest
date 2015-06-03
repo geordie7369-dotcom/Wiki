@@ -92,11 +92,11 @@ German
 
 ..
 
-:file: dewiki-20150503.slob
-:size: 4.146.746.041 Bytes
-:md5: 955639b960f432867b710f5c6c461db4
-:url: https://mega.co.nz/#F!50k3jCyB!1_dbGCP7L7VhpZYeXG9oyg
-:url: magnet:?xt=urn:btih:e4ac3abf01b5a1feae5dc0d8a803d011d66634bc&dn=dewiki-20150503.slob&tr=http%3A%2F%2F94.228.192.98%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A8080%2Fannounce.php&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbigtorrent.org%3A2710%2Fannounce&tr=http%3A%2F%2Fbt1.the9.com%3A6969%2Fannounce
+:file: dewiki-20150603.slob
+:size: 4.174.967.390 Bytes
+:md5: 73ceb5976383c80257e0c45571d68b04
+:url: https://mega.co.nz/#F!xosxTIxK
+:url: magnet:?xt=urn:btih:d97f85abb1eb69526c801164cb189bdb19da6554&dn=dewiki-20150603.slob&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce
 :url: http://bit.ly/MegaDewiki, http://bit.ly/OneDewiki, http://bit.ly/AardWikiDe
 :note: LZMA2 compression, external picture download
 

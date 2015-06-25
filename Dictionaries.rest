@@ -143,10 +143,10 @@ Spanish
 
 French
 ------
-:file: frwiki_2015-05-08.slob
-:size: 4013132483 
-:sha1: 06cb5753d81a1d523738ee7653d63a7054318d33
-:url: http://7fw.de/download/wiki/frwiki_2015-05-08.slob
+:file: frwiki_2015-06-25.slob
+:size: 4093259426 
+:sha1: aabe9c0be37cddcc2943315ec3dd3763ba2c5bbf  
+:url: http://7fw.de/download/wiki/frwiki_2015-06-25.slob
 
 Chinese
 -------

@@ -67,6 +67,7 @@ and can't read files larger than 4G.
         enwiki-20150406-vol-03.slob enwiki-20150406-vol-03.slob
 :url: magnet:?xt=urn:btih:ccd6e2107b56e9e387be9a4c51cc58cabc6e0ad5&dn=enwiki-20150406-multi.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
+
 :size: 11.8 GB
 :files: enwiki-201506020-vol-01.slob enwiki-201506020-vol-02.slob 
         enwiki-201506020-vol-03.slob enwiki-201506020-vol-04.slob  
@@ -99,7 +100,7 @@ German
 :file: dewiki-20150603.slob
 :size: 4.174.967.390 Bytes
 :md5: 73ceb5976383c80257e0c45571d68b04
-:url: https://mega.co.nz/#F!xosxTIxK
+:url: https://mega.co.nz/#!QwFllS5D!eO4uNpOknQ0jkvHY3dFh5I7IerDkGktmF_OWoBBQXjI
 :url: magnet:?xt=urn:btih:d97f85abb1eb69526c801164cb189bdb19da6554&dn=dewiki-20150603.slob&tr=http%3A%2F%2Fannounce.torrentsmd.com%3A6969%2Fannounce&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce
 :url: http://bit.ly/MegaDewiki, http://bit.ly/OneDewiki, http://bit.ly/AardWikiDe
 :note: LZMA2 compression, external picture download

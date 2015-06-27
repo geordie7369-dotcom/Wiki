@@ -344,7 +344,7 @@ Oriya
 
 Nepali
 -------
-:file: orwiktionary-20150217.lzma2.slob
+:file: newiktionary-20150217.lzma2.slob
 :size: 3MB
 :sha1: 3e83e971268b3b1d1114166e693fe30e1784a56f
 :url: http://goo.gl/MMZqIU

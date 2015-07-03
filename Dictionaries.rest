@@ -266,10 +266,10 @@ German
 
 French
 ------
-:file: frwiktionary_2015-06-30.slob
-:size: 410241219 
-:sha1: 68bcef692ed4071a0ca3dc5ad96cb6c4df5947d1  
-:url: http://7fw.de/download/wiki/frwiktionary_2015-06-30.slob
+:file: frwiktionary_2015-07-02.slob
+:size: 409246348
+:sha1: df2eda1cdcea0b34cc0f1989d2b59ef719b2d8f9  
+:url: http://7fw.de/download/wiki/frwiktionary_2015-07-02.slob
 
 Portuguese
 ----------

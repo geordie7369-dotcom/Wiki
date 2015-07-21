@@ -120,10 +120,10 @@ Ukrainian
 
 Russian
 -------
-:file: ruwiki-20150319.slob
-:size: 3381319883
-:sha1: 55bd752fdd139262e712803c57dec7e47be2c04f
-:url: magnet:?xt=urn:btih:28a7b1cb8dd107555fc0f1aa9e07b507b33779c8&dn=ruwiki-20150319.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+:file: ruwiki-20150720.lzma2.slob
+:size: 3386839410
+:sha1: d639ff3ef9ce703f6888c27dbc0f6f5be467691e
+:url: magnet:?xt=urn:btih:3414E372317932CCC4AFD5E54FDB0843D6C6733B&dn=ruwiki-20150720.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
 
 
 Persian

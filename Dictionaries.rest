@@ -270,10 +270,10 @@ German
 
 French
 ------
-:file: frwiktionary_2015-07-02.slob
-:size: 409246348
+:file: frwiktionary_2015-08-04.slob
+:size: 438904772
 :sha1: df2eda1cdcea0b34cc0f1989d2b59ef719b2d8f9  
-:url: http://7fw.de/download/wiki/frwiktionary_2015-07-02.slob
+:url:  http://7fw.de/download/wiki/frwiktionary_2015-08-04.slob
 
 Portuguese
 ----------

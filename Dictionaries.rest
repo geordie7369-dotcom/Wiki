@@ -443,10 +443,10 @@ Wikinews
 
 Russian
 -------
-:file: ru-wikinews-org-20150228.lzma2.slob
-:size: 36171757
-:sha1: 1c25c3f54a416a1587f5920a6a92a7e1f3d32c1c
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4ZlI4VGZxSUpmbkE/view?usp=sharing
+:file: ruwikinews-20150820.lzma2.slob
+:size: 39114387 
+:sha1: eb669103f287648000539ea77972c887c84e9e5d
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4dW9LUktnYWpmMDA/view?usp=sharing
 
 
 Wikisource
@@ -501,10 +501,10 @@ Wikispecies
 Lurkmore
 ========
 
-:file: lurkmore-to-20150625.lzma2.slob
-:size: 55751684
-:sha1: 6e204ae87c48372507d9db24d08bb571f47541fa
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4QThiMVZFMnNIYjQ/view?usp=sharing
+:file: lurkmore-to-20150819.lzma2.slob
+:size: 57779554
+:sha1: c8692f97f506fe38e5915088e430db32878fd3cb
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4NXhTbDUxWGxIR28/view?usp=sharing
 
 
 Uncyclopedia

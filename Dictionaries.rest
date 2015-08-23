@@ -409,9 +409,9 @@ English
 -------
 
 :name: enwikivoyage-20150822.slob
-:size: 56456064
-:sha1: b80bc63371852d0dda670cd1412a3f45f9643eeb
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8c2UtWjg2dV9XX0k/view?usp=sharing
+:size: 93716009
+:sha1: e2e09dd0b94758410b83b794e743ba302156d804
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8Vkp4VE1EbHc0TzA/view?usp=sharing
 
 ..
 

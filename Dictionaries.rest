@@ -137,10 +137,10 @@ Persian
 
 Belarusian
 ----------
-:file: be-m-wikipedia-org-20150217.lzma2.slob
-:size: 130538517
-:sha1: dab79cbefbe5adc1c493bdcea5659f2321eed0f7
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4QWhldndIeGNnYzA/view?usp=sharing
+:file: bewikipedia-20150828.lzma2.slob
+:size: 158201857
+:sha1: e78676dd691afbbb57858ed3b8540dd109d3549d
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4bGVGaDUzaEJTajA/view?usp=sharing
 
 Spanish
 -------
@@ -371,10 +371,10 @@ German
 
 Russian
 -------
-:file: ruwikibooks-org-20150411.lzma2.slob
-:size: 12520500
-:sha1: feb480f991dd2087c13f1830c894057732f39448
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4SENoMFBTSUxTb3M/view?usp=sharing
+:file: ruwikibooks-20150829.lzma2.slob
+:size: 14984957
+:sha1: cfdf97a26dc327aa41d21c6e4a681a1cec68d6b1
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4eFNxUC1CdE16SVk/view?usp=sharing
 
 Wikiquote
 =========
@@ -441,10 +441,10 @@ Portuguese
 
 Russian
 -------
-:file: ruwikivoyage-org-20150411.lzma2.slob
-:size: 15186427
-:sha1: fa6222abffb15a88ca1c9222517a3bdeec10ef83
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4Q0N3cU93ZENoYnM/view?usp=sharing
+:file: ruwikivoyage-20150829.lzma2.slob
+:size: 21611937
+:sha1: 8d2a5f6177b52d8309d5948872eca23418e12c1d
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4ZXhLVTVad0EwX1U/view?usp=sharing
 
 Wikinews
 ========
@@ -479,10 +479,10 @@ Wikiversity
 
 Russian
 -------
-:file: ruwikiversity-org-20150411.lzma2.slob
-:size: 8803357
-:sha1: cd1847e7b5b342066385aa9e49d5a5aa5b394618
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4SUk3UmtxbElhY0U/view?usp=sharing
+:file: ruwikiversity-20150829.lzma2.slob
+:size: 8949826
+:sha1: 612227c8e3e9dbfec9ccdac242cb152da07f4684
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4SXJCaUZDdGlSVE0/view?usp=sharing
 
 Hitchwiki
 =========

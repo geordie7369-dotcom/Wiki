@@ -110,14 +110,12 @@ German
 :note: On http://bit.ly/AardWikiDe and http://bit.ly/OneDewiki split vol files < 4GB for FAT32 
 :note: LZMA2 compression, external picture download, language links
 
-
 Ukrainian
 ---------
 :file: ukwiki-20150321.slob
 :size: 1109586344
 :sha1: 12578b8daf5a44b6a5c7a3d2d86cc166688be703
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8cEpNa2ZCQjgyS1E/view?usp=sharing
-
 
 Russian
 -------
@@ -134,7 +132,6 @@ Persian
 :sha1: 0efebf790d448cacc0a9e320496dfda27d5adaad
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8emRQcmlEUXdEeEE/view?usp=sharing
 :url: magnet:?xt=urn:btih:04714f371bdd6aeace2572e03807369e89df84c9&dn=fawiki-20150217.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
-
 
 Belarusian
 ----------
@@ -220,7 +217,6 @@ Swedish
 :sha1: f0bb0c29adc22c04efe287c5f403645ed7351127
 :url: magnet:?xt=urn:btih:91bf8f86fb32514cbf302e437883ab9f681575da&dn=svwiki-20150415.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
-
 Vietnamese
 ----------
 :file: viwiki-20150421.slob
@@ -260,6 +256,12 @@ English
 :sha1: e61af2fa8f5aa5445ec638e879125b3ea04b603e
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8RUpQYVlVV1hiakE/view?usp=sharing
 
+Simple English
+-------
+:file: simple-wiktionary-org-20150927.lzma2.slob
+:size: 5234721
+:sha1: 9125bb26dfdf1e4da3ba8bf74191f3e26fda0e87
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4dHl3MUg2b0xCeUk/view?usp=sharing
 
 German
 ------
@@ -291,10 +293,10 @@ Greek
 
 Russian
 -------
-:file: ruwiktionary-20150520.lzma2.slob
-:size: 142068650
-:sha1: 5b23df4bd93ac7bc6729174022eacf3134061b07
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4TkFzZ3RTTms0cVk/view?usp=sharing
+:file: ruwiktionary-20150928.lzma2.slob
+:size: 186523382
+:sha1: b758ad7dd5a56aa1d12d2a2d2a5dfc375a175310
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4azNMU1Jmdy1wUVU/view?usp=sharing
 
 Korean
 ------
@@ -390,10 +392,10 @@ German
 
 Russian
 -------
-:file: ruwikiquote-20150411.lzma2.slob
-:size: 28037245
-:sha1: 8c33448cc0dd1d02bc745d60a3f926de4a7f795a
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4UWJuX2hGbkZ5dms/view?usp=sharing
+:file: ruwikiquote-20150926.lzma2.slob
+:size: 29785539
+:sha1: 9ecc8c7c605a91a66dfaff47741d8b044977ce9e
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4U215ZVAxdE1UMVU/view?usp=sharing
 
 English
 -------
@@ -402,6 +404,12 @@ English
 :sha1: 4c4cf4ad3bb5673858cc13125b5bbcd8b92de5bf
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8VjdMZHNFN29wS2s/view?usp=sharing
 
+Simple English
+-------
+:file: simple-wikiquote-org-20150927.lzma2.slob
+:size: 1459744
+:sha1: a47f55ed39e76bcf3b4382c4ed553893ce13d84a
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4THBlY1FkYkt5MUE/view?usp=sharing
 
 Wikivoyage
 ==========
@@ -463,10 +471,10 @@ Wikisource
 
 Russian
 -------
-:file: ruwikisource-20150414.lzma2.slob
-:size: 489 MiB
-:sha1: 1251e04158d5862018b5996c168bf09b6f937420
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4MWdabHpXMjVRR28/view?usp=sharing
+:file: ruwikisource-20150927.lzma2.slob
+:size: 521 MiB
+:sha1: 1928524b08f8a54d6f10e8a9499680bad72a2650
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4MFdPaHd4QjRBV1E/view?usp=sharing
 
 Italian
 -------

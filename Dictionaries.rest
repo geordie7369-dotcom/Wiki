@@ -525,13 +525,13 @@ Uncyclopedia
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8NGV3SVZ3MGotTWM/view?usp=sharing
 
 
-The Collaborative International Dictionary of English
+The Collaborative International Dictionary of English V0.51
 ============
 
-:file: gcide-0.44-2.html.lzma2.slob
-:size: 34338180
-:sha1: ee8cab1ca238ea43d2db80c01b34be8a1b3ac190
-:url: https://drive.google.com/file/d/0By20YRvn1kWxOVhidWEtMjRRQVE/view?usp=sharing
+:file: gcide-0.51.slob
+:size: 16695606
+:sha1: ec2188ba2747234a56b7b247e64c876ce3907c65
+:url: https://drive.google.com/file/d/0By20YRvn1kWxdHNibmdZRmRTcTQ/view?usp=sharing
 
 
 The Jargon File

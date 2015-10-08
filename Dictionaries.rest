@@ -276,7 +276,7 @@ French
 :file: frwiktionary_2015-09-03.slob
 :size: 440683616
 :sha1: 585d2969f4ea20e24b3e56894f0152cc090a772a 
-:url:  http://7fw.de/download/wiki/frwiktionary_2015-07-02.slob
+:url:  http://7fw.de/download/wiki/frwiktionary_2015-09-03.slob
 
 Portuguese
 ----------

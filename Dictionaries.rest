@@ -534,7 +534,7 @@ Uncyclopedia
 
 
 The Collaborative International Dictionary of English V0.51
-============
+===========================================================
 
 :file: gcide-0.51.slob
 :size: 16695606
@@ -543,7 +543,7 @@ The Collaborative International Dictionary of English V0.51
 
 
 The Jargon File
-============
+===============
 
 :file: jargon-4.4.7-1.lzma2.slob
 :size: 457961

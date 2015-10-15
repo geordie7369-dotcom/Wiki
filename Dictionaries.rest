@@ -270,7 +270,7 @@ English
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8RUpQYVlVV1hiakE/view?usp=sharing
 
 Simple English
--------
+--------------
 :file: simple-wiktionary-org-20150927.lzma2.slob
 :size: 5234721
 :sha1: 9125bb26dfdf1e4da3ba8bf74191f3e26fda0e87
@@ -418,7 +418,7 @@ English
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8VjdMZHNFN29wS2s/view?usp=sharing
 
 Simple English
--------
+--------------
 :file: simple-wikiquote-org-20150927.lzma2.slob
 :size: 1459744
 :sha1: a47f55ed39e76bcf3b4382c4ed553893ce13d84a

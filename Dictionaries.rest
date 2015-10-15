@@ -1,5 +1,5 @@
 **These are dictionaries for** `Aard 2`_ **. Dictionaries for old Aard
-Dictionary are at http://aarddict.org/1/**
+Dictionary are at** http://aarddict.org/1/
 
 When adding new links:
 
@@ -10,7 +10,7 @@ When adding new links:
   seeded by more people and are easier to download.
 
 
-*Please report issues with downloads at* **http://aarddict.org/forum**
+*Please report issues with downloads at* http://aarddict.org/forum
 
 
 .. _Aard 2: http://aarddict.org

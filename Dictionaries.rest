@@ -5,6 +5,18 @@
 
 .. _Aard 2: http://aarddict.org
 
+.. note::
+
+   When adding new links:
+
+   - Verify that your link works
+
+   - Do not remove links added by other users, even if you compiled
+     newer version of the same content. Chances are older torrents are
+     seeded by more people and are easier to download
+
+
+
 .. contents:: Table of Contents
    :depth: 2
 
@@ -25,6 +37,7 @@ as
 .. _Deluge: http://deluge-torrent.org/
 .. _QBittorrent: http://qbittorrent.org/
 .. _Transmission: http://www.transmissionbt.com/
+
 
 
 WordNet
@@ -152,7 +165,7 @@ French
 ------
 :file: frwiki_2015-10-11.slob
 :size: 4297533354
-:sha1: 59f84db1c1bfdf1df32b9a1e5407bfb78b78f803 
+:sha1: 59f84db1c1bfdf1df32b9a1e5407bfb78b78f803
 :url: http://7fw.de/download/wiki/frwiki_2015-10-11.slob
 
 Chinese
@@ -275,7 +288,7 @@ French
 ------
 :file: frwiktionary_2015-10-11.slob
 :size: 460372201
-:sha1: 484eb040728ecbf177e9f363728555c73e2457ae 
+:sha1: 484eb040728ecbf177e9f363728555c73e2457ae
 :url:  http://7fw.de/download/wiki/frwiktionary_2015-10-11.slob
 
 Portuguese

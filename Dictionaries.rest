@@ -5,6 +5,7 @@
 
 .. _Aard 2: http://aarddict.org
 
+
 .. note::
 
    When adding new links:
@@ -15,6 +16,9 @@
      newer version of the same content. Chances are older torrents are
      seeded by more people and are easier to download
 
+.. note::
+
+   Please report issues with downloads at http://aarddict.org/forum
 
 
 .. contents:: Table of Contents

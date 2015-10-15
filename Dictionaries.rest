@@ -1,12 +1,7 @@
 .. note::
 
-   These are dictionaries for `Aard 2`_. Dictionaries for old Aard
-   Dictionary are at http://aarddict.org/1/
-
-.. _Aard 2: http://aarddict.org
-
-
-.. note::
+   **These are dictionaries for `Aard 2`_. Dictionaries for old Aard
+   Dictionary are at http://aarddict.org/1/**
 
    When adding new links:
 
@@ -16,10 +11,9 @@
      newer version of the same content. Chances are older torrents are
      seeded by more people and are easier to download
 
-.. note::
+   *Please report issues with downloads at* **http://aarddict.org/forum**
 
-   Please report issues with downloads at http://aarddict.org/forum
-
+.. _Aard 2: http://aarddict.org
 
 .. contents:: Table of Contents
    :depth: 2

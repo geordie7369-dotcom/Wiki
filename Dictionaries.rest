@@ -78,6 +78,7 @@ and can't read files larger than 4G.
         enwiki-20150406-vol-03.slob enwiki-20150406-vol-03.slob
 :url: magnet:?xt=urn:btih:ccd6e2107b56e9e387be9a4c51cc58cabc6e0ad5&dn=enwiki-20150406-multi.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
+.. 
 
 :size: 11.8 GB
 :files: enwiki-201506020-vol-01.slob enwiki-201506020-vol-02.slob
@@ -85,6 +86,15 @@ and can't read files larger than 4G.
 :url: http://bit.ly/OneEnwiki
 :url: https://onedrive.live.com/redir?resid=39D3E014318089FC!7162&authkey=!AJIz6vSn2BASIBc&ithint=folder%2caar
 :url: magnet:?xt=urn:btih:YKKTDKLEEOUVW55XLD4WM4VIK53XUCN7&dn=enwiki-20150620-vol.slob&tr=http%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969&tr=http%3a%2f%2ftracker.openbittorrent.com%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969&tr=http%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=http%3a%2f%2fopen.domnii.com%3a1337%2fannounce&tr=udp%3a%2f%2fopen.demonii.com%3a1337&tr=http%3a%2f%2fbigfoot1942.sektori.org%3a6969%2fannounce
+
+..
+
+:size: 12,2 GB
+:files: enwiki-20151019-vol-01.slob enwiki-20151019-vol-02.slob
+        enwiki-20151019-vol-03.slob enwiki-20151019-vol-04.slob
+:url: magnet:?xt=urn:btih:BNG2BXHWBGREVBMZQLPSBRMXI3MYWOAT&dn=enwiki20151019-vol.slob&tr=http%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969&tr=http%3a%2f%2ftracker.openbittorrent.com%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969&tr=http%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=http%3a%2f%2fopen.domnii.com%3a1337%2fannounce&tr=udp%3a%2f%2fopen.demonii.com%3a1337&tr=http%3a%2f%2fbigfoot1942.sektori.org%3a6969%2fannounce
+:url: http://bit.ly/MegaEnwiki, http://bit.ly/OneEnwiki, http://bit.ly/AardWikiEN,
+:note:  LZMA2 compression, including external picture download
 
 
 

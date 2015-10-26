@@ -61,7 +61,7 @@ English
 
 
 
-Multi-volume
+Multi-volume English
 ~~~~~~~~~~~~
 This is version for SD card users with devices that only support FAT32
 and can't read files larger than 4G.
@@ -74,9 +74,11 @@ and can't read files larger than 4G.
 
 ..
 
-:size: 12,2 GB
+
+
 :files: enwiki-20151019-vol-01.slob enwiki-20151019-vol-02.slob
         enwiki-20151019-vol-03.slob enwiki-20151019-vol-04.slob
+:size: 12,2 GB
 :url: magnet:?xt=urn:btih:BNG2BXHWBGREVBMZQLPSBRMXI3MYWOAT&dn=enwiki20151019-vol.slob&tr=http%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969&tr=http%3a%2f%2ftracker.openbittorrent.com%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969&tr=http%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=http%3a%2f%2fopen.domnii.com%3a1337%2fannounce&tr=udp%3a%2f%2fopen.demonii.com%3a1337&tr=http%3a%2f%2fbigfoot1942.sektori.org%3a6969%2fannounce
 :url: http://bit.ly/MegaEnwiki, http://bit.ly/OneEnwiki, http://bit.ly/AardWikiEN,
 :note:  LZMA2 compression, including external picture download

@@ -382,10 +382,11 @@ Wikibooks
 
 German
 ------
-:file: dewikibooks-20150213.slob
-:size: 62.420.618 Bytes
-:md5: 85a051edfadc818d7bc652e96e065075
-:url: https://copy.com/gBvCcsPhujiH7lMe
+:file: dewikibooks-20151029.slob
+:size: 61,6 MB
+:md5: d58e89461d6bbbe15723ea33dde6af6a
+:url: http://bit.ly/AardWikiDe
+:torrent:  magnet:?xt=urn:btih:O74YYFWCWVIDGMUFOQ2N2FW4NOPKDXSM&dn=dewikibooks-20151029.slob&tr=http%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=http%3A%2F%2Fopen.domnii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=http%3A%2F%2Fbigfoot1942.sektori.org%3A6969%2Fannounce&ws=
 :note: LZMA2 compression, external picture download, http://bit.ly/AardWikiDe
 
 Russian

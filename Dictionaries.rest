@@ -281,10 +281,11 @@ Simple English
 
 German
 ------
-:file: dewiktionary-20150210.slob
-:size: 170.226.370 Bytes
+:file: dewiktionary-20151104.slob
+:size: 187,3 MB
 :md5: bd91ef1f527a596bc358b32db2b73393
-:url: https://copy.com/JsbBEV2elDKJ7kMT
+:url: https://copy.com/gWJTJlT4d4p9XBgZ
+:torrent: magnet:?xt=urn:btih:4LVEJEVIP73VIQEFAYAQJKHTTRWV2PNC&dn=dewiktionary-20151104.slob&tr=http%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969&tr=http%3a%2f%2ftracker.openbittorrent.com%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969&tr=http%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=http%3a%2f%2fopen.domnii.com%3a1337%2fannounce&tr=udp%3a%2f%2fopen.demonii.com%3a1337&tr=http%3a%2f%2fbigfoot1942.sektori.org%3a6969%2fannounce
 :note: LZMA2 compression, external picture download, http://bit.ly/AardWikiDe
 
 French

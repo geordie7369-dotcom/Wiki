@@ -537,10 +537,10 @@ Wikispecies
 Lurkmore
 ========
 
-:file: lurkmore-to-20150819.lzma2.slob
-:size: 57779554
-:sha1: c8692f97f506fe38e5915088e430db32878fd3cb
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4NXhTbDUxWGxIR28/view?usp=sharing
+:file: lurkmore-to-20151107.lzma2.slob
+:size: 57848277
+:sha1: b477cb8f200f08333ac05b8a84c0fa29fd2b9e61
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4TmsxNHhBZll3ckU/view?usp=sharing
 
 
 Uncyclopedia

@@ -165,10 +165,10 @@ Spanish
 
 French
 ------
-:file: frwiki_2015-10-11.slob
-:size: 4297533354
-:sha1: 59f84db1c1bfdf1df32b9a1e5407bfb78b78f803
-:url: http://7fw.de/download/wiki/frwiki_2015-10-11.slob
+:file: frwiki_2015-11-12.slob
+:size: 4331321882
+:sha1: 5328474d50e2a30a3b92cb391151e1af4b1b86b8
+:url: http://7fw.de/download/wiki/frwiki_2015-11-12.slob
 
 Chinese
 -------
@@ -289,10 +289,10 @@ German
 
 French
 ------
-:file: frwiktionary_2015-10-11.slob
-:size: 460372201
-:sha1: 484eb040728ecbf177e9f363728555c73e2457ae
-:url:  http://7fw.de/download/wiki/frwiktionary_2015-10-11.slob
+:file: frwiktionary_2015-11-12.slob
+:size: 463547634
+:sha1: f42a7b558be56f3febb55d8e908be9c1ee869d25
+:url:  http://7fw.de/download/wiki/frwiktionary_2015-11-12.slob
 
 Portuguese
 ----------

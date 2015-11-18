@@ -150,9 +150,9 @@ Persian
 
 Belarusian
 ----------
-:file: bewikipedia-20150828.lzma2.slob
-:size: 158201857
-:sha1: e78676dd691afbbb57858ed3b8540dd109d3549d
+:file: bewikipedia-20151118.lzma2.slob
+:size: 169495078
+:sha1: 7b63dfd5d6c65f957d079d48d1c85d509f7be6e8
 :url: https://drive.google.com/file/d/0BxLbnySlX_F4bGVGaDUzaEJTajA/view?usp=sharing
 
 Spanish

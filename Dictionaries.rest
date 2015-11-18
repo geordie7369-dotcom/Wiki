@@ -391,10 +391,10 @@ German
 
 Russian
 -------
-:file: ruwikibooks-20150829.lzma2.slob
-:size: 14984957
-:sha1: cfdf97a26dc327aa41d21c6e4a681a1cec68d6b1
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4eFNxUC1CdE16SVk/view?usp=sharing
+:file: ruwikibooks-20151117.lzma2.slob
+:size: 14272732
+:sha1: d829a1ee268af6b31cae84fab199f3aa784389dd
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4VDRRUlB5eExUYTg/view?usp=sharing
 
 Wikiquote
 =========

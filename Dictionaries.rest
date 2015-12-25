@@ -368,10 +368,10 @@ Greek
 
 Russian
 -------
-:file: ruwiktionary-20150928.lzma2.slob
-:size: 186523382
-:sha1: b758ad7dd5a56aa1d12d2a2d2a5dfc375a175310
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4azNMU1Jmdy1wUVU/view?usp=sharing
+:file: ruwiktionary-20151221.lzma2.slob
+:size: 195934333
+:sha1: 2990352e7674c02c091b211d390b685ee7503449
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4VmZ3Nm92ODlQZEE/view?usp=sharing
 
 Korean
 ------
@@ -469,10 +469,10 @@ German
 
 Russian
 -------
-:file: ruwikiquote-20150926.lzma2.slob
-:size: 29785539
-:sha1: 9ecc8c7c605a91a66dfaff47741d8b044977ce9e
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4U215ZVAxdE1UMVU/view?usp=sharing
+:file: ruwikiquote-20151223.lzma2.slob
+:size: 29527629
+:sha1: 99e80257208aa107106c9ee40e92334f2aa5bb54
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4cUItVU5meE9hM0U/view?usp=sharing
 
 English
 -------
@@ -549,10 +549,10 @@ Wikisource
 
 Russian
 -------
-:file: ruwikisource-20150927.lzma2.slob
-:size: 521 MiB
-:sha1: 1928524b08f8a54d6f10e8a9499680bad72a2650
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4MFdPaHd4QjRBV1E/view?usp=sharing
+:file: ruwikisource-20151222.lzma2.slob
+:size: 550 MiB
+:sha1: c57af5d12df449c874f5b599ede298b86027bdb2
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4SV9WbFJjQktPTnc/view?usp=sharing
 
 Italian
 -------
@@ -566,10 +566,10 @@ Wikiversity
 
 Russian
 -------
-:file: ruwikiversity-20150829.lzma2.slob
-:size: 8949826
-:sha1: 612227c8e3e9dbfec9ccdac242cb152da07f4684
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4SXJCaUZDdGlSVE0/view?usp=sharing
+:file: ruwikiversity-20151224.lzma2.slob
+:size: 8309771
+:sha1: 8b10cf9c63ea09a4b80d3a7ff965a28cce7f333b
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4Nnhjc0EwVWZMeTQ/view?usp=sharing
 
 Hitchwiki
 =========

@@ -450,10 +450,10 @@ German
 
 Russian
 -------
-:file: ruwikibooks-20151117.lzma2.slob
-:size: 14272732
-:sha1: d829a1ee268af6b31cae84fab199f3aa784389dd
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4VDRRUlB5eExUYTg/view?usp=sharing
+:file: ruwikibooks-20151226.lzma2.slob
+:size: 14339147
+:sha1: 0c095a3369ae6e7cde034fee5ff329b4f14ef6cf
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4dlJscWY2dlg2Wlk/view?usp=sharing
 
 Wikiquote
 =========
@@ -528,20 +528,20 @@ Portuguese
 
 Russian
 -------
-:file: ruwikivoyage-20150829.lzma2.slob
-:size: 21611937
-:sha1: 8d2a5f6177b52d8309d5948872eca23418e12c1d
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4ZXhLVTVad0EwX1U/view?usp=sharing
+:file: ruwikivoyage-20151226.lzma2.slob
+:size: 26338359
+:sha1: 114839a91f2fbc2f713b745b680baf6d6b8309b9
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4QlFtTy10M2hSdVE/view?usp=sharing
 
 Wikinews
 ========
 
 Russian
 -------
-:file: ruwikinews-20150820.lzma2.slob
-:size: 39114387
-:sha1: eb669103f287648000539ea77972c887c84e9e5d
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4dW9LUktnYWpmMDA/view?usp=sharing
+:file: ruwikinews-20151226.lzma2.slob
+:size: 40420648
+:sha1: 5187ac3dc77e52186bd435dcb957fec738b40afb
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4LWJXb3Q4VmNhWW8/view?usp=sharing
 
 
 Wikisource

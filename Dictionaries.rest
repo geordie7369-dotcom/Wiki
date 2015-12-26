@@ -332,10 +332,10 @@ English
 
 Simple English
 --------------
-:file: simple-wiktionary-org-20150927.lzma2.slob
-:size: 5234721
-:sha1: 9125bb26dfdf1e4da3ba8bf74191f3e26fda0e87
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4dHl3MUg2b0xCeUk/view?usp=sharing
+:file: simple-wiktionary-org-20151226.lzma2.slob
+:size: 4618694
+:sha1: f9d7c6f73e4e77573774602561cbca7870e1cd79
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4ZmNVM1Q2bFdvblE/view?usp=sharing
 
 German
 ------
@@ -483,10 +483,10 @@ English
 
 Simple English
 --------------
-:file: simple-wikiquote-org-20150927.lzma2.slob
-:size: 1459744
-:sha1: a47f55ed39e76bcf3b4382c4ed553893ce13d84a
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4THBlY1FkYkt5MUE/view?usp=sharing
+:file: simple-wikiquote-org-20151226.lzma2.slob
+:size: 778656
+:sha1: 03caecddc444192fc30783a0bf9e01a73422e0f4
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4RnhCbzlQOTQzVWs/view?usp=sharing
 
 Wikivoyage
 ==========
@@ -596,10 +596,10 @@ Wikispecies
 Lurkmore
 ========
 
-:file: lurkmore-to-20151107.lzma2.slob
-:size: 57848277
-:sha1: b477cb8f200f08333ac05b8a84c0fa29fd2b9e61
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4TmsxNHhBZll3ckU/view?usp=sharing
+:file: lurkmore-to-20151226.lzma2.slob
+:size: 58179067
+:sha1: 55e12eda90c0ea7a24d52d0da14d8177ea693e43
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4WXJ4TGRIbGpJWWs/view?usp=sharing
 
 
 Uncyclopedia

@@ -184,6 +184,13 @@ Ukrainian
 
 Russian
 -------
+:file:	ruwiki-20151225.lzma2.slob
+:size:	3646354566
+:sha1:	32cecebe5973fd41d179d8b62bcaf0f0dd26754d
+:url:	magnet:?xt=urn:btih:B5AF2ADBC50590245ADC37F05FA37D639E79D2EA&dn=ruwiki-20151225.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
+
+..
+
 :file: ruwiki-20151002.lzma2.slob
 :size: 3539945461
 :sha1: f84971356b2969b64650e85bc46179c07c0ae616
@@ -196,8 +203,6 @@ Russian
 :sha1:	55bd752fdd139262e712803c57dec7e47be2c04f
 :url:	magnet:?xt=urn:btih:28a7b1cb8dd107555fc0f1aa9e07b507b33779c8&dn=ruwiki-20150319.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
-
-
 Persian
 -------
 :file: fawiki-20150217.slob
@@ -208,10 +213,10 @@ Persian
 
 Belarusian
 ----------
-:file: bewikipedia-20151118.lzma2.slob
-:size: 169495078
-:sha1: 7b63dfd5d6c65f957d079d48d1c85d509f7be6e8
-:url: https://drive.google.com/file/d/0BxLbnySlX_F4bGVGaDUzaEJTajA/view?usp=sharing
+:file: bewikipedia-20151227.lzma2.slob
+:size: 175627589
+:sha1: c4c1037f9e8fb0bbb6bc2d9beee65c71eeaa2249
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4R0FBM1pJWlhQU1U/view?usp=sharing
 
 Spanish
 -------

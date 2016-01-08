@@ -228,10 +228,10 @@ Spanish
 
 French
 ------
-:file: frwiki_2015-12-03.slob
-:size: 4353638551
-:sha1: ea29607a8c29e85e9e11b1dd4a95cb611b6d62c6
-:url: http://7fw.de/download/wiki/frwiki_2015-12-03.slob
+:file: frwiki_2016-01-08.slob
+:size: 4507268176
+:sha1: 1111d0b0693a0bdb84805fd82cca70d07a537d82
+:url: http://7fw.de/download/wiki/frwiki_2016-01-08.slob
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/
 
 Chinese
@@ -353,10 +353,10 @@ German
 
 French
 ------
-:file: frwiktionary_2015-12-03.slob
-:size: 467409287
-:sha1: 3d58d4c682cbd0d82dbf5ac333e1574375a9ec60
-:url:  http://7fw.de/download/wiki/frwiktionary_2015-12-03.slob
+:file: frwiktionary_2016-01-07.slob
+:size: 469931756
+:sha1: 12171fa4e8c9e501dc7959249bbc7a776e15c5fd
+:url:  http://7fw.de/download/wiki/frwiktionary_2016-01-07.slob
 
 Portuguese
 ----------

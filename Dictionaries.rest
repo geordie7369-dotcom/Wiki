@@ -185,9 +185,9 @@ Ukrainian
 Russian
 -------
 :file:	ruwiki-20151225.lzma2.slob
-:size:	3646354566
-:sha1:	32cecebe5973fd41d179d8b62bcaf0f0dd26754d
-:url:	magnet:?xt=urn:btih:B5AF2ADBC50590245ADC37F05FA37D639E79D2EA&dn=ruwiki-20151225.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
+:size:	3652042429
+:sha1:	ef631e07fdd16e0444d3866d377aed372b375709
+:url:	magnet:?xt=urn:btih:DD1CBFAA5691E70BA371020285EAAC697647723E&dn=ruwiki-20151225.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
 
 ..
 

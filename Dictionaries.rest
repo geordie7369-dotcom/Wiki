@@ -236,6 +236,8 @@ French
 :url: http://7fw.de/download/wiki/frwiki_2016-01-08.slob
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/
 
+..
+
 :file: frwiki_2016-01-08_vol-01.slob
 :size: 4193946303
 :sha1: 82bdbf65c47fe43be28ddafa9f5292f8b81bc7f2

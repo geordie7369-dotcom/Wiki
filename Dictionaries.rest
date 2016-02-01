@@ -457,6 +457,14 @@ Nepali
 :sha1: 3e83e971268b3b1d1114166e693fe30e1784a56f
 :url: http://goo.gl/MMZqIU
 
+Nederlands
+----------
+:file: nlwiktionary-20160129.slob
+:size: 88884389
+:sha1: 643499307839959490d26ee867023f3ac67e0e19
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8UXZKamQwUWduMTA/view?usp=sharing
+
+
 Wikibooks
 =========
 

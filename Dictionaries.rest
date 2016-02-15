@@ -416,10 +416,10 @@ Japanese
 
 Kannada
 -------
-:file: knwiktionary-20150222.lzma2.slob
+:file: knwiktionary-20160111.lzma2.slob
 :size: 26MB
-:sha1: 5df692ddad561695ec47b02ee7a434c2435209c6
-:url: http://goo.gl/nVweNJ
+:sha1: bb142b15f9ae69b38c0dca1360c40c8a98abcf0b
+:url: https://goo.gl/AxvZqQ
 
 Hindi
 -------
@@ -430,31 +430,31 @@ Hindi
 
 Malayalam
 ---------
-:file: mlwiktionary-20150123.lzma2.slob
+:file: mlwiktionary-20160111.lzma2.slob
 :size: 16MB
 :sha1: db5525088947ed388476cd7ab9e18bd0d6526a6a
-:url: http://goo.gl/YH3ujH
+:url: https://goo.gl/bJDRIE
 
 Telugu
 -------
-:file: tewiktionary-20150213.lzma2.slob
-:size: 17MB
-:sha1: de969e1bd5ecfa22caa8832abfb338767adc4273
-:url: http://goo.gl/JU8Ec5
+:file: tewiktionary-20160111.lzma2.slob
+:size: 18MB
+:sha1: 1bc35b8fedb506b80ae0df8afc6fd8270fd3ce51
+:url: https://goo.gl/wuN3QD
 
 Oriya
 -------
-:file: orwiktionary-20150217.lzma2.slob
-:size: 9MB
-:sha1: 2af1e3d1cf50a249a095c0c23760cf6991c682b9
-:url: http://goo.gl/k63XXb
+:file: orwiktionary-20160111.lzma2.slob
+:size: 20MB
+:sha1: 54513aa60e0eb88fea8b45fa237c6481ae63143e
+:url: https://goo.gl/ClxOcV
 
 Nepali
 -------
 :file: newiktionary-20150217.lzma2.slob
 :size: 3MB
-:sha1: 3e83e971268b3b1d1114166e693fe30e1784a56f
-:url: http://goo.gl/MMZqIU
+:sha1: 1c5dbf3169797aad6d9dc980f1af57f3274a02e8
+:url: https://goo.gl/jgvKyZ
 
 Nederlands
 ----------
@@ -463,6 +463,19 @@ Nederlands
 :sha1: 643499307839959490d26ee867023f3ac67e0e19
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8UXZKamQwUWduMTA/view?usp=sharing
 
+Bengali
+----------
+:file: bnwiktionary-20160111.lzma2.slob
+:size: 0.4MB
+:sha1: 89d5406d26a6195881e0fae0fbc477622ceea59c
+:url: https://goo.gl/nlGdxv
+
+Gujarathi
+----------
+:file: guwiktionary-20160111.lzma2.slob
+:size: 0.3MB
+:sha1: d5ce75177befb30d096a688067afbed669946aed
+:url: https://goo.gl/YPqBH6
 
 Wikibooks
 =========

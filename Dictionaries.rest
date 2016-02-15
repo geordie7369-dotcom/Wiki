@@ -477,6 +477,51 @@ Gujarathi
 :sha1: d5ce75177befb30d096a688067afbed669946aed
 :url: https://goo.gl/YPqBH6
 
+Marathi
+----------
+:file: mrwiktionary-20160111.lzma2.slob
+:size: 0.6MB
+:sha1: 6a32c82e0df9a2c31908614d6b441347f35b0232
+:url: https://goo.gl/eCxmZg
+
+Punjabi
+----------
+:file: pawiktionary-20160111.lzma2.slob
+:size: 0.1MB
+:sha1: 313181a186c09e82a30fa8b269236338407c4207
+:url: https://goo.gl/qVdsAm
+
+
+Sanskrit
+----------
+:file: sawiktionary-20160111.lzma2.slob
+:size: 2MB
+:sha1: a234a040e1dddbb51d79b4fee3d3e218cd081cc7
+:url: https://goo.gl/XR8acY
+
+
+Sindhi
+----------
+:file: sdwiktionary-20160111.lzma2.slob
+:size: 0.6MB
+:sha1: 2111567365fea29fc41937f9352e99c36af72e0b
+:url: https://goo.gl/pmF88N
+
+Tamil
+----------
+:file: tawiktionary-20160111.lzma2.slob
+:size: 38MB
+:sha1: 8645bd4d897fd32aa3e3db45cd4c8ada19feacb1
+:url: https://goo.gl/yqXmM3
+
+Urdu
+----------
+:file: urwiktionary-20160111.lzma2.slob
+:size: 1MB
+:sha1: 79dbaae15bf8dd4b5153d9e3af2f888a03bdbafa
+:url: https://goo.gl/S8MSww
+
+
 Wikibooks
 =========
 

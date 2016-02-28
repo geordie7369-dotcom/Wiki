@@ -180,6 +180,13 @@ German
 
 Ukrainian
 ---------
+:file: ukwiki-20160228.lzma2.slob
+:size: 1281083135
+:sha1: 35ccc1c22dd6ef9a0630a713da90eb32bf8643ca
+:url: https://drive.google.com/file/d/0BxLbnySlX_F4N28xUTYycnJCbVE/view?usp=sharing
+
+..
+
 :file: ukwiki-20150321.slob
 :size: 1109586344
 :sha1: 12578b8daf5a44b6a5c7a3d2d86cc166688be703

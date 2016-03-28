@@ -480,7 +480,7 @@ Nederlands
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8UXZKamQwUWduMTA/view?usp=sharing
 
 Bengali
-----------
+-------
 :file: bnwiktionary-20160111.lzma2.slob
 :size: 0.4MB
 :sha1: 89d5406d26a6195881e0fae0fbc477622ceea59c
@@ -501,7 +501,7 @@ Marathi
 :url: https://goo.gl/eCxmZg
 
 Punjabi
-----------
+-------
 :file: pawiktionary-20160111.lzma2.slob
 :size: 0.1MB
 :sha1: 313181a186c09e82a30fa8b269236338407c4207
@@ -509,7 +509,7 @@ Punjabi
 
 
 Sanskrit
-----------
+--------
 :file: sawiktionary-20160111.lzma2.slob
 :size: 2MB
 :sha1: a234a040e1dddbb51d79b4fee3d3e218cd081cc7
@@ -517,25 +517,32 @@ Sanskrit
 
 
 Sindhi
-----------
+------
 :file: sdwiktionary-20160111.lzma2.slob
 :size: 0.6MB
 :sha1: 2111567365fea29fc41937f9352e99c36af72e0b
 :url: https://goo.gl/pmF88N
 
 Tamil
-----------
+-----
 :file: tawiktionary-20160111.lzma2.slob
 :size: 38MB
 :sha1: 8645bd4d897fd32aa3e3db45cd4c8ada19feacb1
 :url: https://goo.gl/yqXmM3
 
 Urdu
-----------
+----
 :file: urwiktionary-20160111.lzma2.slob
 :size: 1MB
 :sha1: 79dbaae15bf8dd4b5153d9e3af2f888a03bdbafa
 :url: https://goo.gl/S8MSww
+
+Hebrew
+------
+:file: hewiktionary-20160327.slob
+:size: 10634229
+:sha1: dc16508ce32cb40c01296a3a74a52ff2974fd318
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8b2ZlOFZSejlfb0k/view?usp=sharing
 
 
 Wikibooks

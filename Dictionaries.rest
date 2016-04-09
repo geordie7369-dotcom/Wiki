@@ -385,9 +385,9 @@ German
 French
 ------
 :file: frwiktionary_2016-03-03.slob
-:size: 472263555
-:sha1: 387fd91daed5e60084578b76c9953d5ed51cb832
-:url:  http://7fw.de/download/wiki/frwiktionary_2016-03-03.slob
+:size: 476682989
+:sha1: b63f7642c675532e9143e32cf1a2a7f5431c6045
+:url:  http://7fw.de/download/wiki/frwiktionary_2016-04-07.slob
 
 Portuguese
 ----------

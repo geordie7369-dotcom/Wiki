@@ -194,6 +194,13 @@ Ukrainian
 
 Russian
 -------
+:file:	ruwikipedia-20160401.lzma2.slob
+:size:	3795786202
+:sha1:	dc2f6f63b935c50ec46ec67d39b4a3afa05b8798
+:url:	magnet:?xt=urn:btih:B8047D92849CE8D1C08210104C6D463173CE7312&dn=ruwikipedia-20160401.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
+
+..
+
 :file:	ruwiki-20151225.lzma2.slob
 :size:	3652042429
 :sha1:	ef631e07fdd16e0444d3866d377aed372b375709
@@ -205,13 +212,6 @@ Russian
 :size: 3539945461
 :sha1: f84971356b2969b64650e85bc46179c07c0ae616
 :url: magnet:?xt=urn:btih:1D663652558090A997598A407A740C05364B2407&dn=ruwiki-20151002.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
-
-..
-
-:file:	ruwiki-20150319.slob
-:size:	3381319883
-:sha1:	55bd752fdd139262e712803c57dec7e47be2c04f
-:url:	magnet:?xt=urn:btih:28a7b1cb8dd107555fc0f1aa9e07b507b33779c8&dn=ruwiki-20150319.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 Persian
 -------

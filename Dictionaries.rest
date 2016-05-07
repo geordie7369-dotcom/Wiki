@@ -388,6 +388,7 @@ French
 :size: 478015371
 :sha1: 265ef4c94ac1eafd0bc9c53e20537e7a02b9b41d
 :url:  http://7fw.de/download/wiki/frwiktionary_2016-05-05.slob
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 
 Portuguese
 ----------

@@ -748,3 +748,9 @@ Koch-Wiki
 :size: 12159876
 :sha1: 6c2fa788a0b2bb517fd70a81d1b57c106f735cae
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8cGNLekhWaHpra2M/view?usp=sharing
+
+English-Tagalog Dictionary
+=========
+:file: English-Tagalog_Calderon1915.slob
+:size: 745.18kB
+:url: https://mega.co.nz/#F!cN5TCQLS!4oJj1knwdgBfOVASfAauow

@@ -753,4 +753,4 @@ English-Tagalog Dictionary
 =========
 :file: English-Tagalog_Calderon1915.slob
 :size: 745.18kB
-:url: https://mega.co.nz/#F!cN5TCQLS!4oJj1knwdgBfOVASfAauow
+:url: https://drive.google.com/open?id=0B5OqJWq3HuDeUURLcnpvS1dfNGc

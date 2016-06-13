@@ -431,48 +431,6 @@ Japanese
 :sha1: 8ce03ce5d5ed955babd83419979865fe4fd17fcc
 :url: https://bit.ly/18CpagJ
 
-Kannada
--------
-:file: knwiktionary-20160111.lzma2.slob
-:size: 26MB
-:sha1: bb142b15f9ae69b38c0dca1360c40c8a98abcf0b
-:url: https://goo.gl/AxvZqQ
-
-Hindi
--------
-:file: hiwiktionary-20150219.lzma2.slob
-:size: 26MB
-:sha1: 8cca2b7ec9871671d124aa00f8df136ce2a2c6cb
-:url: http://goo.gl/G9w9w7
-
-Malayalam
----------
-:file: mlwiktionary-20160111.lzma2.slob
-:size: 16MB
-:sha1: db5525088947ed388476cd7ab9e18bd0d6526a6a
-:url: https://goo.gl/bJDRIE
-
-Telugu
--------
-:file: tewiktionary-20160111.lzma2.slob
-:size: 18MB
-:sha1: 1bc35b8fedb506b80ae0df8afc6fd8270fd3ce51
-:url: https://goo.gl/wuN3QD
-
-Oriya
--------
-:file: orwiktionary-20160111.lzma2.slob
-:size: 20MB
-:sha1: 54513aa60e0eb88fea8b45fa237c6481ae63143e
-:url: https://goo.gl/ClxOcV
-
-Nepali
--------
-:file: newiktionary-20150217.lzma2.slob
-:size: 3MB
-:sha1: 1c5dbf3169797aad6d9dc980f1af57f3274a02e8
-:url: https://goo.gl/jgvKyZ
-
 Nederlands
 ----------
 :file: nlwiktionary-20160129.slob
@@ -482,61 +440,101 @@ Nederlands
 
 Bengali
 -------
-:file: bnwiktionary-20160111.lzma2.slob
-:size: 0.4MB
-:sha1: 89d5406d26a6195881e0fae0fbc477622ceea59c
-:url: https://goo.gl/nlGdxv
+:file: bnwiktionary-20160526.lzma2.slob
+:size: 0.6MB
+:sha1: 1b10406f4f3bf683120f9f471bf48f1d0dbeb524
+:url: https://goo.gl/rEJ6yT
 
 Gujarathi
 ----------
-:file: guwiktionary-20160111.lzma2.slob
+:file: guwiktionary-20160526.lzma2.slob
 :size: 0.3MB
-:sha1: d5ce75177befb30d096a688067afbed669946aed
-:url: https://goo.gl/YPqBH6
+:sha1: 158c4e53c82ed18748e3d7973a1ff69ceeefa790
+:url: https://goo.gl/HRO7eb
+
+Hindi
+-------
+:file: hiwiktionary-20160526.lzma2.slob
+:size: 30MB
+:sha1: 37162fc1f937bc8e01d8bdbcfa6b26efabdbfefa
+:url: https://goo.gl/EsWJb4
+
+Kannada
+-------
+:file: knwiktionary-20160526.lzma2.slob
+:size: 26MB
+:sha1: 03987082916b2d1e29b96174dedfbdf5b6ac86e8
+:url: https://goo.gl/n6aI4i
+
+Malayalam
+---------
+:file: mlwiktionary-20160526.lzma2.slob
+:size: 16MB
+:sha1: 4ff6a4ec140b20e722a62d4c9e9d746e6ecbbd71
+:url: https://goo.gl/9sME7W
 
 Marathi
 ----------
-:file: mrwiktionary-20160111.lzma2.slob
+:file: mrwiktionary-20160526.lzma2.slob
 :size: 0.6MB
-:sha1: 6a32c82e0df9a2c31908614d6b441347f35b0232
-:url: https://goo.gl/eCxmZg
+:sha1: 46579f008147ebca1916f94885f237eab736bd16
+:url: https://goo.gl/UFnl87
+
+Nepali
+-------
+:file: newiktionary-20160526.lzma2.slob
+:size: 3MB
+:sha1: fa61965233fb34b59262ae8e776cf69ee26e3747
+:url: https://goo.gl/frwhqe
+
+Odiya
+-------
+:file: orwiktionary-20160526.lzma2.slob
+:size: 20MB
+:sha1: 6481d956b183ee0486fc9e0bc763dd5c011ab497
+:url: https://goo.gl/eevj2z
 
 Punjabi
 -------
-:file: pawiktionary-20160111.lzma2.slob
+:file: pawiktionary-20160526.lzma2.slob
 :size: 0.1MB
-:sha1: 313181a186c09e82a30fa8b269236338407c4207
-:url: https://goo.gl/qVdsAm
-
+:sha1: 2689f4c8148b1a4ef1e2489f2657bdee0cafed4c
+:url: https://goo.gl/7IUjt2
 
 Sanskrit
 --------
-:file: sawiktionary-20160111.lzma2.slob
-:size: 2MB
-:sha1: a234a040e1dddbb51d79b4fee3d3e218cd081cc7
-:url: https://goo.gl/XR8acY
-
+:file: sawiktionary-20160526.lzma2.slob
+:size: 52MB
+:sha1: 915a194ef4e45a7ade25154afa3db651d471b29a
+:url: https://goo.gl/yuidre
 
 Sindhi
 ------
-:file: sdwiktionary-20160111.lzma2.slob
-:size: 0.6MB
-:sha1: 2111567365fea29fc41937f9352e99c36af72e0b
-:url: https://goo.gl/pmF88N
+:file: sdwiktionary-20160526.lzma2.slob
+:size: 0.7MB
+:sha1: fc209551e6ddada681ae2189bad5fee16d4f7459
+:url: https://goo.gl/U51mkp
 
 Tamil
 -----
-:file: tawiktionary-20160111.lzma2.slob
-:size: 38MB
-:sha1: 8645bd4d897fd32aa3e3db45cd4c8ada19feacb1
-:url: https://goo.gl/yqXmM3
+:file: tawiktionary-20160526.lzma2.slob
+:size: 42MB
+:sha1: b979166eb7cd5867190bccc651eefbcaf6a8fe10
+:url: https://goo.gl/xw6L4S
+
+Telugu
+-------
+:file: tewiktionary-20160526.lzma2.slob
+:size: 18MB
+:sha1: a0f40e2e0c6e460f108489ff7d52361996227eeb
+:url: https://goo.gl/32ctR9
 
 Urdu
 ----
-:file: urwiktionary-20160111.lzma2.slob
+:file: urwiktionary-20160526.lzma2.slob
 :size: 1MB
-:sha1: 79dbaae15bf8dd4b5153d9e3af2f888a03bdbafa
-:url: https://goo.gl/S8MSww
+:sha1: e7c06f2245ad5b403d10066c5145e2c3101a2723
+:url: https://goo.gl/uqqnsA
 
 Hebrew
 ------

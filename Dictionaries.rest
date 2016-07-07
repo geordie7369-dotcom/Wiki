@@ -340,6 +340,15 @@ Greek
 :sha1: f27c610bd0f020c994cdd04562925a7f7ef51add
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8SzN2RjFDZlRNOW8/view?usp=sharing
 
+Khmer (Cambodia)
+------
+:file: kmwiki-20160707.slob
+:size: 22,0 MB
+:sha1: see kmwiki-20160707.slob.sha1
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+:note: LZMA2 compression, external picture download, language links, geo links
+
 Korean
 ------
 :file: kowiki-20150426.slob

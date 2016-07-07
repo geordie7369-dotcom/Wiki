@@ -247,8 +247,8 @@ Spanish
 French
 ------
 :file: frwiki_2016-06-02.slob
-:size: 4749693041
-:sha1: 25a53b54fb03247082c019f49f02ddb62cf072a1 
+:size: 4779702460
+:sha1: 5b6babdf00928ca9887b6b3824ffc5dc61cd10b7 
 :url: http://7fw.de/download/wiki/frwiki_2016-06-02.slob
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 
@@ -384,10 +384,10 @@ German
 
 French
 ------
-:file: frwiktionary_2016-06-02.slob
-:size: 484810702
-:sha1: aa828a974f91961fa7c75cc3652a178f0dcf9f64
-:url:  http://7fw.de/download/wiki/frwiktionary_2016-06-02.slob
+:file: frwiktionary_2016-07-07.slob
+:size: 487751000
+:sha1: 73fb15339f3bb7387fba4cd5f300081c2c32b838
+:url:  http://7fw.de/download/wiki/frwiktionary_2016-07-07.slob
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 
 Portuguese

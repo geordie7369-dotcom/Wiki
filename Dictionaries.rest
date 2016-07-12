@@ -194,24 +194,17 @@ Ukrainian
 
 Russian
 -------
+:file:	ruwikipedia-20160704.lzma2.slob
+:size:	3,64 GiB
+:sha1:	f8a8de1b84fed89e7b9486d9200dc80baf8ee3e0
+:url:	magnet:?xt=urn:btih:00CD4B5BD947A1936977DF1822598E341F81F013&dn=ruwikipedia-20160704.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
+
+..
+
 :file:	ruwikipedia-20160401.lzma2.slob
 :size:	3795786202
 :sha1:	dc2f6f63b935c50ec46ec67d39b4a3afa05b8798
 :url:	magnet:?xt=urn:btih:B8047D92849CE8D1C08210104C6D463173CE7312&dn=ruwikipedia-20160401.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
-
-..
-
-:file:	ruwiki-20151225.lzma2.slob
-:size:	3652042429
-:sha1:	ef631e07fdd16e0444d3866d377aed372b375709
-:url:	magnet:?xt=urn:btih:DD1CBFAA5691E70BA371020285EAAC697647723E&dn=ruwiki-20151225.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
-
-..
-
-:file: ruwiki-20151002.lzma2.slob
-:size: 3539945461
-:sha1: f84971356b2969b64650e85bc46179c07c0ae616
-:url: magnet:?xt=urn:btih:1D663652558090A997598A407A740C05364B2407&dn=ruwiki-20151002.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.ccc.de%3a80%2fannounce
 
 Persian
 -------

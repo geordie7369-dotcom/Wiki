@@ -703,10 +703,10 @@ Wikispecies
 Lurkmore
 ========
 
-:file: lurkmore-to-20160405.lzma2.slob
-:size: 63397611
-:sha1: c8d13dcf03e06cc9be0f7581eedaa1c81e5e13d4
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4anBPMkdhdTQ4YjA
+:file: lurkmore-to-20160714.lzma2.slob
+:size: 97.1 MiB
+:sha1: d2c6e7a0e5cc240f2e75f6f820579aa414e56447
+:url: https://drive.google.com/open?id=0BxLbnySlX_F4T0hiYjJiaXo5dXM
 
 Wikihow
 ========

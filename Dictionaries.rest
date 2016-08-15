@@ -244,14 +244,14 @@ French
 
 ..
 
-:file: frwiki_2016-01-08-04_vol-01.slob
-:size: 4193946303
-:sha1: 82bdbf65c47fe43be28ddafa9f5292f8b81bc7f2
-:url: http://7fw.de/download/wiki/frwiki_2016-01-08_vol-01.slob
-:file: frwiki_2016-01-08_vol-02.slob
-:size: 313324895
-:sha1: 4d731011ed879073a7ad57ef47eee4c482175839
-:url: http://7fw.de/download/wiki/frwiki_2016-01-08_vol-02.slob
+:file: frwiki_2016-08-04_vol-01.slob
+:size: 4193958232
+:sha1: bcecda21a464564526601f501e2571010ec5c753 
+:url: http://7fw.de/download/wiki/frwiki_2016-08-04_vol-01.slob
+:file: frwiki_2016-08-04_vol-02.slob
+:size: 610573861
+:sha1: 6c823589b728523b65bdce890d6bf1dc985f3ec1 
+:url: http://7fw.de/download/wiki/frwiki_2016-08-04_vol-02.slob
 :note: Splitted version for FAT32 (filesize max. 4 GB)
 
 Chinese

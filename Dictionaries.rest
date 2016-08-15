@@ -239,7 +239,7 @@ French
 :file: frwiki_2016-08-04.slob
 :size: 4804529071
 :sha1: e0a11085cf02365299b7c4a933b736be5285433a 
-:url: http://7fw.de/download/wiki/frwiki_2016-08-04.slob
+:url: http://7fw.de/download/wiki/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 
 ..
@@ -386,7 +386,7 @@ French
 :file: frwiktionary_2016-08-04.slob
 :size: 487021522
 :sha1: 645d7e869f814fdfedfc04005ad14fed07dd3125 
-:url:  http://7fw.de/download/wiki/frwiktionary_2016-08-04.slob
+:url:  http://7fw.de/download/wiki/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 
 Portuguese

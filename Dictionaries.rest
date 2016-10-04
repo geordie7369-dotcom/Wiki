@@ -172,13 +172,12 @@ German
 ..
 ..
 
-:file: dewiki-20160901-vol-01.slob, dewiki-20160901-vol-02.slob
+:file: dewiki-20161003-vol-01.slob, dewiki-20161003-vol-02.slob
 :size: 4,5 GiB
-:sha1: in dewiki-201609-vol-slob.sha
-:url: magnet:?xt=urn:btih:6c46ec9f7af45f2191dbb1f6879f4f6586c7985d&dn=dewiki20160901-vol&tr=http%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969&tr=http%3a%2f%2ftracker.openbittorrent.com%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969&tr=http%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=http%3a%2f%2fopen.domnii.com%3a1337%2fannounce&tr=udp%3a%2f%2fopen.demonii.com%3a1337&tr=http%3a%2f%2fbigfoot1942.sektori.org%3a6969%2fannounce
+:sha1: in dewiki-20161003-vol-slob.sha
+:url: magnet:?xt=urn:btih:6c0d60396d2c206d8ffafc1409ec75aa12b98776&dn=dewiki20161003-vol&tr=http%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969&tr=http%3a%2f%2ftracker.openbittorrent.com%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969&tr=http%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=http%3a%2f%2fopen.domnii.com%3a1337%2fannounce&tr=udp%3a%2f%2fopen.demonii.com%3a1337&tr=http%3a%2f%2fbigfoot1942.sektori.org%3a6969%2fannounce
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/
-:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-:url: http://bit.ly/MegaDewiki
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirrorin
 :note: Split vol files < 4GB for FAT32
 :note: LZMA2 compression, external picture download, language links, geo links
 

@@ -756,7 +756,9 @@ English-Tagalog Dictionary
 =========
 - based on Diccionario Ingles-Español-Tagalog by Sofronio G. Calderón (https://www.gutenberg.org/ebooks/20738)
 
-File                               Size URL
-=================================  ==== ========================================
+=================================  ======== =============================================================
+File                               Size     URL
+=================================  ======== =============================================================
 English-Tagalog_Calderon1915.slob  745.18kB https://drive.google.com/open?id=0B5OqJWq3HuDeUURLcnpvS1dfNGc
 Tagalog-English_Calderon1915.slob  582.85kB https://drive.google.com/open?id=0B5OqJWq3HuDeZ2k3b0ZJUVcwX1k
+=================================  ======== =============================================================

@@ -235,22 +235,22 @@ Spanish
 
 French
 ------
-:file: frwiki_2016-08-04.slob
-:size: 4804529071
-:sha1: e0a11085cf02365299b7c4a933b736be5285433a 
+:file: frwiki_2016-11-03.slob
+:size: 4907956175
+:sha1: f37145d0f6b0a8e38521d1d85a47bbec647d2cc8 
 :url: http://7fw.de/download/wiki/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 
 ..
 
-:file: frwiki_2016-08-04_vol-01.slob
-:size: 4193958232
-:sha1: bcecda21a464564526601f501e2571010ec5c753 
-:url: http://7fw.de/download/wiki/frwiki_2016-08-04_vol-01.slob
-:file: frwiki_2016-08-04_vol-02.slob
-:size: 610573861
-:sha1: 6c823589b728523b65bdce890d6bf1dc985f3ec1 
-:url: http://7fw.de/download/wiki/frwiki_2016-08-04_vol-02.slob
+:file: frwiki_2016-11-03_vol-01.slob
+:size: 4193947381
+:sha1: 77085dfa548b83a119f325e66c3d62b2967a70fb 
+:url: http://7fw.de/download/wiki/frwiki_2016-11-03_vol-01.slob
+:file: frwiki_2016-11-03_vol-02.slob
+:size: 714011816
+:sha1: 6939c13c2c9665dbec29c0ef51592d8be54c6452 
+:url: http://7fw.de/download/wiki/frwiki_2016-11-03_vol-02.slob
 :note: Splitted version for FAT32 (filesize max. 4 GB)
 
 Chinese
@@ -382,9 +382,9 @@ German
 
 French
 ------
-:file: frwiktionary_2016-08-04.slob
-:size: 487021522
-:sha1: 645d7e869f814fdfedfc04005ad14fed07dd3125 
+:file: frwiktionary_2016-11-03.slob
+:size: 493620551
+:sha1: ca710ff7e5a75d02cccb2a2198bd3f5a68df7c7d 
 :url:  http://7fw.de/download/wiki/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 

@@ -1,6 +1,8 @@
 **These are dictionaries for** `Aard 2`_ **. Dictionaries for old Aard
 Dictionary are at** http://aarddict.org/1/
 
+**Please report issues with dictionaries and downloads at** http://aarddict.org/forum
+
 When adding new links:
 
 - Verify that your link works
@@ -8,9 +10,6 @@ When adding new links:
 - Do not remove links added by other users, even if you compiled
   newer version of the same content. Chances are older torrents are
   seeded by more people and are easier to download.
-
-
-*Please report issues with downloads at* http://aarddict.org/forum
 
 
 .. _Aard 2: http://aarddict.org

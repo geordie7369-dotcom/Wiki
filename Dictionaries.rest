@@ -373,10 +373,10 @@ Wiktionary
 
 English
 -------
-:file: enwiktionary-20150304.slob
-:size: 679552790
-:sha1: e61af2fa8f5aa5445ec638e879125b3ea04b603e
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8RUpQYVlVV1hiakE/view?usp=sharing
+:file: enwiktionary-20170108.slob
+:size: 896839219
+:sha1: fcccf6fb829c0beeb29b2c247dce861e4e73ec33
+:url: https://drive.google.com/open?id=0B8ENyWhpePB8Mzc0NjVJMlZ1bEk
 
 Simple English
 --------------

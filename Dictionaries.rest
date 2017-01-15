@@ -113,12 +113,6 @@ English
 :url: magnet:?xt=urn:btih:6e91b27436663d0d3ae1648d58760165885ed9a9&dn=enwiki-20150406.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 ..
-:files: enwiki-20160806.slob
-:size: 13,4 GB
-:url: http://ftp.halifax.rwth-aachen.de/aarddict/
-:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-:note:  LZMA2 compression, including external picture download
-
 ..
 ..
 
@@ -142,6 +136,7 @@ and can't read files larger than 4G.
 :url: magnet:?xt=urn:btih:6f7c51914fca6ee6b50f4e4be1635d029c506fbb&dn=enwiki20161231-vol&tr=http%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969&tr=http%3a%2f%2ftracker.openbittorrent.com%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969&tr=http%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=http%3a%2f%2fopen.domnii.com%3a1337%2fannounce&tr=udp%3a%2f%2fopen.demonii.com%3a1337&tr=http%3a%2f%2fbigfoot1942.sektori.org%3a6969%2fannounce&ws=ftp%3a%2f%2fftp.halifax.rwth-aachen.de%2faarddict%2fenwiki%2fenwiki20161231-vol%2f
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+:note: The non-splitted version is available in the same directory in the folder enwiki-yyyymmdd.slob
 :note: LZMA2 compression, including external picture download, langlinks, 4GB parts for FAT32
 :note: This update replaces the enwiki-20160808 with corrected formula display. Updated data with daily updates.
 

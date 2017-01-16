@@ -211,6 +211,7 @@ Persian
 :size: 727681561
 :sha1: 99b19c1ef17204fd752c7e85c288188cef3b8103
 :url: https://drive.google.com/open?id=0B8ENyWhpePB8UDdoSjNYQ21udzQ
+:url: magnet:?xt=urn:btih:ddc4bc765a3711a0b0e99e8d940216700a1c39c9&dn=fawiki-20170113.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 ..
 

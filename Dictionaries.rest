@@ -238,6 +238,12 @@ Belarusian
 
 Spanish
 -------
+:file: eswiki-20170128.slob
+:size: 3357837325
+:sha1: 250a5e6f0a37fc490f89c4293593b0550220718f
+:url: magnet:?xt=urn:btih:4405092035c1fdefc455643a1cde7bab9d72ccc8&dn=eswiki-20170128.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+..
 
 :file: eswiki-20141020.ext_img.lzma2.slob
 :size: 2445797397

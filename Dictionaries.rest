@@ -567,6 +567,14 @@ Italian
 :url: https://drive.google.com/open?id=0B8ENyWhpePB8M1M4UWZnR2dxaG8
 
 
+Spanish
+-------
+
+:file: eswiktionary-20170130.slob
+:size: 114882865
+:sha1: ab751089f29dd82525fd1e948d1cd994c1597d4a
+:url: https://drive.google.com/open?id=0B8ENyWhpePB8ZEJUNjJmTmg2b1U
+
 
 Wikibooks
 =========

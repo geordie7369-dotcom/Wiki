@@ -293,6 +293,13 @@ Japanese
 
 Arabic
 ------
+:file: arwiki-20170201.slob
+:size: 978472423
+:sha1: cc3686d527eaa5157f3c2f5e08b32805798c6fc2
+:url: https://drive.google.com/open?id=0B8ENyWhpePB8bkk0WWprbXlqYU0
+
+..
+
 :file: arwiki-20141222.ext_img.lzma2.slob
 :size: 546367327
 :sha1: 40bd57a9edb97fd82f5bb6ffffddf576c9d605ed

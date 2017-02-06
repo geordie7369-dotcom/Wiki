@@ -279,6 +279,13 @@ Chinese
 
 Portuguese
 ----------
+:file: ptwiki-20170205.slob
+:size: 1904136070
+:sha1: 5d6db36a157e81500dfbf57bffda3cb9a837a8f3
+:url: magnet:?xt=urn:btih:655676fc05fb5b56e9b5553f8b6c8be81e5ba29f&dn=ptwiki-20170205.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+..
+
 :file: ptwiki-20141206.ext_img.lzma2.slob
 :size: 1436401374
 :sha1: 75141306f165e5562356250c689a4236a6bc4f05

@@ -321,6 +321,13 @@ Turkish
 
 Italian
 -------
+:file: itwiki-20170210.slob
+:size: 3092157625 
+:sha1: 7e45631e2e97d46906549fe12da8e3c65b831343
+:url: magnet:?xt=urn:btih:0b7b8a4d50f8be4cf150a6d2d88812fb6ef5e439&dn=itwiki-20170210.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+..
+
 :file: itwiki-20150317.slob
 :size: 2538016017
 :sha1: 935120ae3c95a4a8ecb739ca895ffe657f190d02

@@ -752,6 +752,15 @@ German
 
 Wikispecies
 ===========
+
+:file: specieswiki-20170212-lzma.slob
+:size: 151.5 MB
+:sha1: b24ce5fc7b792604e0910208ad18914b5901f419
+:sha256: 268e3c1b9d9ad03e035183f2960143d3b65ac62c38b2fec82c5558ee9e2e51ae
+:url: https://mega.nz/#!wokEHThK!C_lNmbTF_zMpnDsMJ6kadQGZ0tGalNJLgqhic83OZXA
+
+..
+
 :file: wikispecies-20141231.slob
 :size: 118058913
 :sha1: 0f122417a4ebd08a84875c08cb834a35d97be200

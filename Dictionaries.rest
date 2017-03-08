@@ -251,21 +251,21 @@ Spanish
 
 French
 ------
-:file: frwiki_2017-02-02.slob
-:size: 5003143090
-:sha1: 767702191a715095b3aba221ddf200cc9a3f389d 
+:file: frwiki_2017-03-02.slob
+:size: 5038182831
+:sha1: 0f734f2fd9402cf48aca68882bc87a8a68af6cbc 
 :url: http://7fw.de/download/wiki/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 
 ..
 
-:file: frwiki_2017-02-02_vol-01.slob
-:size: 4193926777
-:sha1: e8a208c6072af2850fb51c91f3c7fd1c4b0dd29a 
+:file: frwiki_2017-03-02_vol-01.slob
+:size: 4193966602
+:sha1: 623d45cd57d41025ea7ade1cff0f4d567e0299aa 
 :url: http://7fw.de/download/wiki/
-:file: frwiki_2017-02-02_vol-02.slob
-:size: 809219335
-:sha1: 20d6d2f4872c4db262f6c17d4a0fcf4625204208 
+:file: frwiki_2017-03-02_vol-02.slob
+:size: 844219251
+:sha1: c4b8231ae3506e76531efa9f70e7837d03be01f0 
 :url: http://7fw.de/download/wiki/
 :note: Splitted version for FAT32 (filesize max. 4 GB)
 
@@ -419,9 +419,9 @@ German
 
 French
 ------
-:file: frwiktionary_2017-02-02.slob
-:size: 498022881
-:sha1: c723a24b7079320347b2556de28aefac79a92d00 
+:file: frwiktionary_2017-03-02.slob
+:size: 499093635
+:sha1: 4d98cc4700e0420fec9795e605dc9606089e5859 
 :url:  http://7fw.de/download/wiki/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 

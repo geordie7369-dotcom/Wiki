@@ -220,14 +220,6 @@ Belarusian
 :sha1: 17fb3ea7c7126c7e9e4206fe013624c4f9e81a1c
 :url: https://drive.google.com/open?id=0BxLbnySlX_F4OGVsaG5oWjJPRTg
 
-..
-
-:file: bewikipedia-20161214.lzma2.slob
-:size: 190 MiB
-:sha1: b22e0b52a2e30a47adfe59d827481fdcc3b1d2a8
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4Qk5tenIzUVdyb1k
-
-
 Spanish
 -------
 :file: eswiki-20170128.slob

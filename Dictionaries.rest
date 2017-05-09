@@ -374,6 +374,12 @@ Indonesian
 :sha1: 0c389985090044bbb4509aea0310e3b8ccf29ce0
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8SVU5cDVDRTFUS0k/view?usp=sharing
 
+Tamil
+-----
+:file: tawiki_2017-05-09.slob
+:size: 170075263
+:sha1: 7a2434414700a506917495c31368b42e97d88b15
+:url: http://7fw.de/download/wiki/tawiki_2017-05-09.slob
 
 Wiktionary
 ==========
@@ -541,6 +547,14 @@ Tamil
 :size: 42MB
 :sha1: b979166eb7cd5867190bccc651eefbcaf6a8fe10
 :url: https://goo.gl/xw6L4S
+
+..
+..
+
+:file: tawiktionary_2017-05-09.slob
+:size: 51504846
+:sha1: c86f80f5287a87413560aa6953562e9677fd69df
+:url: http://7fw.de/download/wiki/tawiktionary_2017-05-09.slob
 
 Telugu
 -------

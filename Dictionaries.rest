@@ -8,8 +8,8 @@ When adding new links:
 - Verify that your link works.
 
 - Do not remove links added by other users, even if you compiled
-  newer version of the same content. Chances are older torrents are
-  seeded by more people and are easier to download.
+  newer version of the same content. Chances are that older torrents are
+  seeded by more people and hence are easier to download.
 
 - When choosing a download location for your slob- (or aar-) file(s), please keep in mind that Aard is available for a variety of platforms.  Hence users of Aard shall be able to conveniently download your file(s) directly on their devices, e.g. under Android. 
 
@@ -24,8 +24,10 @@ When adding new links:
 
 .. _Aard 2: http://aarddict.org
 
+
 .. contents:: Table of Contents
    :depth: 2
+
 
 How To Download?
 ================

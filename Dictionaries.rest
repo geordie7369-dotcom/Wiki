@@ -4,11 +4,15 @@
 
 When adding new download links:
 
-- Verify that each of your links is working.
+- Verify that each of your links is working. 
+
+- Check again, once in a while, and update or remove your own links, if they are broken. 
 
 - Do not remove links added by other users, even if you compiled
-  newer version of the same content. Chances are, that older torrents are
-  seeded by more people and hence are easier to download.
+  newer version of the same content.  Chances are, that older torrents are
+  seeded by more people and hence are easier to download. 
+
+- Please do not use link shorteners, as *bit.ly* or *goo.gl*, as they are of no practical use here, but conceal the original download location. 
 
 - When choosing a download location for your slob- (or aar-) file(s), please keep in mind that Aard is available for a variety of platforms.  Hence users of Aard shall be able to conveniently download your file(s) directly on their devices, e.g. under Android. 
 
@@ -18,7 +22,7 @@ When adding new download links:
 
   + File hosters using JavaScript heavily (e.g. for captchas) can be problematic for users of older browsers (e.g. when a mobile device only offers a WebKit based browser).  Google Drive seems to invest some effort into supporting older browsers (but is still problematic depending on the specific browser), while most other file hosters (which use JavaScript heavily) simply do not work with older browsers.  
 
-  + File hosters demanding to download and execute a binary file for x86 processors or alternatively to install an app for Android  (e.g. **mega.co.nz**) should be avoided for security reasons alone, but also limit the ability to download files to the few platforms (rsp. versions of Windows and Android) the file hoster actively supports.
+  + File hosters demanding to download and execute a binary file for x86 processors or alternatively to install an app for Android  (e.g. *mega.co.nz*) should be avoided for security reasons alone, but also limit the ability to download files to the few platforms (rsp. versions of Windows and Android) the file hoster actively supports.
 
 
 .. _Aard 2: http://aarddict.org

@@ -2,9 +2,9 @@
 
 **Please report issues with dictionaries and downloads at** http://aarddict.org/forum
 
-When adding new links:
+When adding new download links:
 
-- Verify that your link works.
+- Verify that each of your links works.
 
 - Do not remove links added by other users, even if you compiled
   newer version of the same content. Chances are, that older torrents are

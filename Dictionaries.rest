@@ -1,5 +1,4 @@
-**These are dictionaries for** `Aard 2`_ **.  
-Dictionaries for old Aard dictionary software are at** http://aarddict.org/1/
+**These are dictionaries for** `Aard 2`_ **.  Dictionaries for the old Aard dictionary software are at** http://aarddict.org/1/
 
 **Please report issues with dictionaries and downloads at** http://aarddict.org/forum
 

@@ -1,17 +1,17 @@
-**These are dictionaries for** `Aard 2`_ **. 
+**These are dictionaries for** `Aard 2`_ **.  
 Dictionaries for old Aard dictionary software are at** http://aarddict.org/1/
 
 **Please report issues with dictionaries and downloads at** http://aarddict.org/forum
 
 When adding new links:
 
-- Verify that your link works
+- Verify that your link works.
 
 - Do not remove links added by other users, even if you compiled
   newer version of the same content. Chances are older torrents are
   seeded by more people and are easier to download.
 
-- When choosing a download location for your slob- (or aar-) files, please keep in mind that Aard is available for a variety of platforms.  Hence users of aard shall be able to conveniently download your file(s) directly on their devices, e.g. under Android. 
+- When choosing a download location for your slob- (or aar-) file(s), please keep in mind that Aard is available for a variety of platforms.  Hence users of Aard shall be able to conveniently download your file(s) directly on their devices, e.g. under Android. 
 
   + Thus simple http(s) download locations are preferable, as files can be easily downloaded with any browser. 
 

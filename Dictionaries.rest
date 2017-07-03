@@ -8,9 +8,7 @@ When adding new download links:
 
 - Check again, once in a while, and update or remove your own links, if they are broken. 
 
-- Do not remove links added by others, even if you compiled
-  newer version of the same content.  Chances are, that e.g. older torrents are
-  seeded by more people and hence are easier to download. 
+- Do not remove links added by others, even if you compiled newer version of the same content.  Chances are, that e.g. older torrents are seeded by more people and hence are easier to download. 
 
 - Please do not use link shorteners (e.g. *bit.ly* or *goo.gl*), as they are of no practical use here, but conceal the real download location. 
 

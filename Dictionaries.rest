@@ -8,7 +8,7 @@ When adding new download links:
 
 - Check again, once in a while, and update or remove your own links, if they are broken. 
 
-- Do not remove links added by other users, even if you compiled
+- Do not remove links added by others, even if you compiled
   newer version of the same content.  Chances are, that e.g. older torrents are
   seeded by more people and hence are easier to download. 
 
@@ -18,7 +18,7 @@ When adding new download links:
 
   + Thus simple http(s) download locations are preferable, as files can be easily downloaded with any browser. 
 
-  + Torrents require a client for the BitTorrent protocol, but many such clients are available for all common platforms, so this also constitutes an easily accessible way for everybody. 
+  + Torrents require a client for the BitTorrent protocol, but many such clients are available for all common platforms, so this also constitutes an easily accessible way for most Aard users. 
 
   + File hosters using JavaScript heavily (e.g. for captchas) can be problematic for users of older browsers (e.g. when a mobile device only offers a WebKit based browser).  Google Drive seems to invest some effort into supporting older browsers (but is still problematic depending on the specific browser), while most other file hosters (which use JavaScript heavily) simply do not work with older browsers.  
 

@@ -138,6 +138,7 @@ and can't read files larger than 4G.
 :size: 12 GB
 :files: enwiki-20150406-vol-01.slob enwiki-20150406-vol-02.slob
         enwiki-20150406-vol-03.slob enwiki-20150406-vol-03.slob
+:url: http://aard.folly.io/enwiki-20150406-multi.slob/
 :url: magnet:?xt=urn:btih:ccd6e2107b56e9e387be9a4c51cc58cabc6e0ad5&dn=enwiki-20150406-multi.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 

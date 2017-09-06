@@ -257,6 +257,7 @@ French
 :sha1: 0f734f2fd9402cf48aca68882bc87a8a68af6cbc 
 :url: http://7fw.de/download/wiki/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
+:note: files under download url could be newer than mentioned here
 
 ..
 
@@ -268,7 +269,7 @@ French
 :size: 844219251
 :sha1: c4b8231ae3506e76531efa9f70e7837d03be01f0 
 :url: http://7fw.de/download/wiki/
-:note: Splitted version for FAT32 (filesize max. 4 GB)
+:note: Splitted version for FAT32 (filesize max. 4 GB). Files under download url could be newer than mentioned here
 
 Chinese
 -------
@@ -431,6 +432,7 @@ French
 :sha1: 4d98cc4700e0420fec9795e605dc9606089e5859 
 :url:  http://7fw.de/download/wiki/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
+:note: files under download url could be newer than mentioned here
 
 Portuguese
 ----------

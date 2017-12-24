@@ -253,22 +253,22 @@ Spanish
 
 French
 ------
-:file: frwiki_2017-03-02.slob
-:size: 5038182831
-:sha1: 0f734f2fd9402cf48aca68882bc87a8a68af6cbc 
+:file: frwiki_2017-12-07.slob
+:size: 5312483560
+:sha1: 0c6997308453c3a139014bf0c4e9cb2dfd4fcdb2 
 :url: http://7fw.de/download/wiki/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: files under download url could be newer than mentioned here
 
 ..
 
-:file: frwiki_2017-03-02_vol-01.slob
-:size: 4193966602
-:sha1: 623d45cd57d41025ea7ade1cff0f4d567e0299aa 
+:file: frwiki_2017-12-07_vol-01.slob
+:size: 4193925502
+:sha1: 7f97b24928c2a17c2f4ef22dde086c530b25efac 
 :url: http://7fw.de/download/wiki/
-:file: frwiki_2017-03-02_vol-02.slob
-:size: 844219251
-:sha1: c4b8231ae3506e76531efa9f70e7837d03be01f0 
+:file: frwiki_2017-12-07_vol-02.slob
+:size: 1118561080
+:sha1: ba732fcedb5f645c8a09c45c0cee46cabe438fb0  
 :url: http://7fw.de/download/wiki/
 :note: Splitted version for FAT32 (filesize max. 4 GB). Files under download url could be newer than mentioned here
 

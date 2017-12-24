@@ -428,9 +428,9 @@ German
 
 French
 ------
-:file: frwiktionary_2017-03-02.slob
-:size: 499093635
-:sha1: 4d98cc4700e0420fec9795e605dc9606089e5859 
+:file: frwiktionary_2017-12-07.slob
+:size: 547186264
+:sha1: dffbc286cee5d4a178723d4f697768e53a13bb78 
 :url:  http://7fw.de/download/wiki/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: files under download url could be newer than mentioned here

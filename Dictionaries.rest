@@ -189,6 +189,8 @@ German
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 :note: LZMA2 compression, external picture download, language links, geo links
+:url: magnet:?xt=urn:btih:26a80b09890ab4b3002160343855909d4c54a8c6&dn=dewiki20171223-slob&tr=http%3A%2F%2Fftp.halifax.rwth-aachen.de%2Faarddict%2Fdewiki%2Fdewiki20171223-slob%2F&tr=http%3A%2F%2Fcoppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=http%3A%2F%2Ftracker.openbittorrent.com%2Fannounce&tr=http%3A%2F%2Fgenesis.1337x.org%3A1337%2Fannounce&tr=http%3A%2F%2Flinuxoid.in%3A4443%2Fannounce&tr=http%3A%2F%2Fmgtracker.org%3A2710%2Fannounce&tr=http%3A%2F%2Fmixfiend.com%3A6969%2Fannounce&tr=http%3A%2F%2Fnemesis.1337x.org%2Fannounce&tr=http%3A%2F%2Fopensharing.org%3A2710%2Fannounce&tr=http%3A%2F%2Fpow7.com%3A80%2Fannounce
+
 
 Ukrainian
 ---------

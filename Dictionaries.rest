@@ -183,9 +183,9 @@ German
 ..
 ..
 
-:file: dewiki-20171107.slob
+:file: dewiki-20171223.slob
 :size: 4,9 GiB
-:sha1: in dewiki-20171107.slob.sha
+:sha1: in dewiki-20171223.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 :note: LZMA2 compression, external picture download, language links, geo links

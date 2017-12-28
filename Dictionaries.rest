@@ -254,7 +254,7 @@ Spanish
 French
 ------
 :file: frwiki_2017-12-07.slob
-:size: 5312483560
+:size: 4.95 GB
 :sha1: 0c6997308453c3a139014bf0c4e9cb2dfd4fcdb2 
 :url: http://7fw.de/download/wiki/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
@@ -263,11 +263,11 @@ French
 ..
 
 :file: frwiki_2017-12-07_vol-01.slob
-:size: 4193925502
+:size: 3.9 GB
 :sha1: 7f97b24928c2a17c2f4ef22dde086c530b25efac 
 :url: http://7fw.de/download/wiki/
 :file: frwiki_2017-12-07_vol-02.slob
-:size: 1118561080
+:size: 1 GB
 :sha1: ba732fcedb5f645c8a09c45c0cee46cabe438fb0  
 :url: http://7fw.de/download/wiki/
 :note: Splitted version for FAT32 (filesize max. 4 GB). Files under download url could be newer than mentioned here
@@ -429,7 +429,7 @@ German
 ..
 
 :file: dewiktionary_2017-12-07.slob
-:size: 195130284
+:size: 186 MB
 :sha1: 895a556252767de814176031513effca2815b1b5
 :url: http://7fw.de/download/wiki/dewiktionary_2017-12-07.slob
 :note: files under download url could be newer than mentioned here
@@ -437,7 +437,7 @@ German
 French
 ------
 :file: frwiktionary_2017-12-07.slob
-:size: 547186264
+:size: 522 MB
 :sha1: dffbc286cee5d4a178723d4f697768e53a13bb78 
 :url:  http://7fw.de/download/wiki/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/

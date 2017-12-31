@@ -194,10 +194,10 @@ German
 
 Ukrainian
 ---------
-:file: ukwikipedia-20170718.lzma2.slob
-:size: 1.47 GiB
-:sha1: 422fc31c8baf79de49a77c78c4f6d6efe74bcb4a
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4WFNGcWY5UnI5STQ
+:file: ukwikipedia-20171227.lzma2.slob
+:size: 1.59 GiB
+:sha1: 372e76ae98d5ba9870c2dc0bf96155de45ea2303
+:url: https://drive.google.com/open?id=191Wu7EVkJwKl23fWvFAj6ACKRRb7IqIK
 
 Russian
 -------
@@ -232,10 +232,10 @@ Persian
 
 Belarusian
 ----------
-:file: bewikipedia-20170713.lzma2.slob
-:size: 230 MiB
-:sha1: 5ca065b22b9cf423c7728e7c8611b51067dc8b81
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4SnhNSUk1RjEtSDg
+:file: bewikipedia-20171224.lzma2.slob
+:size: 259 MiB
+:sha1: c63951dd506e7cb159644188cfac08c69af79f9c
+:url: https://drive.google.com/open?id=1Heya3HggQ6q5NQVbgHC2c0jdZxMOhtzc
 
 Spanish
 -------
@@ -411,10 +411,10 @@ English
 
 Simple English
 --------------
-:file: simple-wiktionary-org-20170709.lzma2.slob
+:file: simple-wiktionary-org-20171227.lzma2.slob
 :size: 4.4 MiB
-:sha1: c76c858af96c29d0058d25594b0aeaa9f1a24e07
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4amtLdUtOZ0NMTlE
+:sha1: ec95183082c7a475e36c06ec3b23bc081d7a3a55
+:url: https://drive.google.com/open?id=1elsjIklrScwxnGCYDxsgzNQXyD67LuW4
 
 German
 ------
@@ -458,10 +458,10 @@ Greek
 
 Russian
 -------
-:file: ruwiktionary-20170712.lzma2.slob
+:file: ruwiktionary-20171224.lzma2.slob
 :size: 232.5 MiB
-:sha1: a2d4ea2c1e654d6b378c0b70bf393eace9cfb557
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4dHNoMFZ1UjlhNzA
+:sha1: fbc449d9787974c1c5965c30a8419f3c6a3057d3
+:url: https://drive.google.com/open?id=1DJhVAgt-CEKbcTxQlUJ7C2UwEbQDyHgB
 
 Korean
 ------
@@ -637,10 +637,10 @@ German
 
 Russian
 -------
-:file: ruwikibooks-20170716.lzma2.slob
-:size: 12 MiB
-:sha1: 766213308871834e128e341fe606a40a8ae61095
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4dzRBb3phWTlCOXM
+:file: ruwikibooks-20171220.lzma2.slob
+:size: 13.3 MiB
+:sha1: 30e69b75ce8401c46cd6568698a8916bec432de3
+:url: https://drive.google.com/open?id=1Ck3Ic3jwwo_xvJrAYZ1LtZzgdI_bAOE3
 
 Wikiquote
 =========
@@ -658,10 +658,10 @@ German
 
 Russian
 -------
-:file: ruwikiquote-20170711.lzma2.slob
-:size: 33.4 MiB
-:sha1: 49ae4702436a16b6e715ca670bab3457715e6037
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4S3ppQ0lmcExFWUU
+:file: ruwikiquote-20171220.lzma2.slob
+:size: 35.5 MiB
+:sha1: 2c52fc9310502409b358b274dafecdab9a60e6ab
+:url: https://drive.google.com/open?id=1aB3Q3kCmJlgyDmQ-WgcLr8yLaP9K6KZN
 
 English
 -------
@@ -672,10 +672,10 @@ English
 
 Simple English
 --------------
-:file: simple-wikiquote-org-20170709.lzma2.slob
-:size: 752 KiB
-:sha1: f9b39e57a63877a4081b0c17cc0fb303bd0b4cbd
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4YnVTVzl4dTlVbXM
+:file: simple-wikiquote-org-20171227.lzma2.slob
+:size: 754 KiB
+:sha1: 42be37fc4ed2fef25451b22555735bbb5fd1cf0c
+:url: https://drive.google.com/open?id=1AOIULfu88H3RcWUmtgJs_FO_sml4fmfP
 
 Wikivoyage
 ==========
@@ -718,20 +718,20 @@ Portuguese
 
 Russian
 -------
-:file: ruwikivoyage-20170709.lzma2.slob
-:size: 32.6 MiB
-:sha1: 5ad56e9052fea4d92dc1a7ca7397b9851cb86bf1
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4cnN0Q0V5akk2Ym8
+:file: ruwikivoyage-20171226.lzma2.slob
+:size: 35.6 MiB
+:sha1: b441ead240a0c42673409f8e541936c3a2149368
+:url: https://drive.google.com/open?id=1vGNzxwD8xZdo8H969qSoGtcyi2l4e3Ko
 
 Wikinews
 ========
 
 Russian
 -------
-:file: ruwikinews-20170714.lzma2.slob
-:size: 56.2 MiB
-:sha1: d5339ae30153eacfaaed89674640804e84286dc4
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4a0tYZG1aYkl6S2s
+:file: ruwikinews-20171224.lzma2.slob
+:size: 63.8 MiB
+:sha1: 60372cc08b5dec472dcec6bd1fb80cd5f1e66fce
+:url: https://drive.google.com/open?id=1G8QjqDdOguq9FbmjcQmQOCJL0T6gN7xA
 
 
 Wikisource
@@ -739,10 +739,10 @@ Wikisource
 
 Russian
 -------
-:file: ruwikisource-20170713.lzma2.slob
-:size: 613.4 MiB
-:sha1: 4d7119832daeed386b08617a86b8397f6f623e5b
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4aFlvUzlvS1pKTjg
+:file: ruwikisource-20171223.lzma2.slob
+:size: 646 MiB
+:sha1: 42705052fb9c6b09b78b0703f2e17fc633fc7d30
+:url: https://drive.google.com/open?id=1RoaorT1ZkhPd5euG4fsDT_AvIDImWDym
 
 Italian
 -------
@@ -756,10 +756,10 @@ Wikiversity
 
 Russian
 -------
-:file: ruwikiversity-20170709.lzma2.slob
-:size: 8.4 MiB
-:sha1: 9243088b2deaf2c5b29b8a4b57ad59cff235f27b
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4c2ZQM0dBcDNwbzA
+:file: ruwikiversity-20171225.lzma2.slob
+:size: 9.4 MiB
+:sha1: 020ceee99008d49a8254ef84bf8b247b348858cb
+:url: https://drive.google.com/open?id=15A_s2HgPiNGohre1N8zrIeSHTYyOOCaO
 
 Hitchwiki
 =========
@@ -795,10 +795,10 @@ Wikispecies
 Lurkmore
 ========
 
-:file: lurkmore-to-20170717.lzma2.slob
-:size: 97.1 MiB
-:sha1: 6518a41a11dabce32c110cbc1304d59f00efdf15
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4bGpCb0l4ZUFXUW8
+:file: lurkmore-to-20171229.lzma2.slob
+:size: 99.4 MiB
+:sha1: 7fd0518dd79b60f05a05cca9a3c4e2cab5aabc9e
+:url: https://drive.google.com/open?id=1QfODykE7wVPnA48H6TaVvRQ8WaMsFiOb
 
 Wikihow
 ========

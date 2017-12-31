@@ -800,6 +800,14 @@ Lurkmore
 :sha1: 7fd0518dd79b60f05a05cca9a3c4e2cab5aabc9e
 :url: https://drive.google.com/open?id=1QfODykE7wVPnA48H6TaVvRQ8WaMsFiOb
 
+imfdb.org (the Internet Movie Firearms Database)
+========
+
+:file: www-imfdb-org-20171225.lzma2.slob
+:size: 33.3 MiB
+:sha1: 03f8eee3c4658ea7378314e84db53a9543afa0be
+:url: https://drive.google.com/open?id=1MLSHdrI3-jyOC-Uoj3y8TrDJBPQaEi20
+
 Wikihow
 ========
 

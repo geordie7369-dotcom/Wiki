@@ -808,6 +808,23 @@ imfdb.org (the Internet Movie Firearms Database)
 :sha1: 03f8eee3c4658ea7378314e84db53a9543afa0be
 :url: https://drive.google.com/open?id=1MLSHdrI3-jyOC-Uoj3y8TrDJBPQaEi20
 
+cppreference.com (C++ reference)
+=========
+
+English
+-------
+:file: encppreferencecom-20171228.lzma2.slob
+:size: 5.34 MB
+:sha1: 45012c2ea6b0774f6d21cc9e215c68c85d8ca0d6
+:url: https://drive.google.com/open?id=1-vBDhIsqni2q1cS1YdNlUXF5j_KXZhxG
+
+Russian
+-------
+:file: rucppreferencecom-20171228.lzma2.slob
+:size: 3.93 MB
+:sha1: bd81ccc7e6011cc93447b60174f603f99d0485bd
+:url: https://drive.google.com/open?id=17wRLHQTtV6p1RGq5VL7M6DHnA7I025mF
+
 Wikihow
 ========
 

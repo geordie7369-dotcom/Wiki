@@ -201,17 +201,17 @@ Ukrainian
 
 Russian
 -------
+:file:	ruwikipedia-20171231.lzma2.slob
+:size:	4,1 GiB
+:sha1:	2f29d61e506256b3d08894168d3aa48c585c772a
+:url:	magnet:?xt=urn:btih:7E59E04F5C61ACB56055789527ECDA856EF642B0&dn=ruwikipedia-20171231.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
+
+..
+
 :file:	ruwikipedia-20170720.lzma2.slob
 :size:	3,96 GiB
 :sha1:	3b777bc7d83efe4aad631427f0d5b392a4d10f12
 :url:	magnet:?xt=urn:btih:33AB9EA0902A98F6004ED170F84BF06D497FEECA&dn=ruwikipedia-20170720.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
-
-..
-
-:file:	ruwikipedia-20170320.lzma2.slob
-:size:	3,83 GiB
-:sha1:	28b5a235d69c638073f86e4a275153943a9ca0d5
-:url:	magnet:?xt=urn:btih:5FB8AA5350C4955D0C4237904DAFF6DA715AB7A8&dn=ruwikipedia-20170320.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
 
 Persian
 -------

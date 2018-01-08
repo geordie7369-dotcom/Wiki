@@ -208,6 +208,20 @@ Russian
 
 ..
 
+:file:	ruwikipedia-20171231-vol-01.lzma2.slob (file 1 of 2)
+:size:	3,99 GiB
+:sha1:	f74a5bf3402fbbb505db3ad7c06c626a8279feac
+:url:	https://drive.google.com/open?id=1UatNGiePLRiUjFyJV-48vEbNj5PXroIE
+
+..
+
+:file:	ruwikipedia-20171231-vol-02.lzma2.slob (file 2 of 2)
+:size:	107 MiB
+:sha1:	a93383d69a0ea22d28394e08fa574d17fc27f6d3
+:url:	https://drive.google.com/open?id=13pAsmcPYIS4LP2RWzD-8cgh42Nz-jtqZ
+
+..
+
 :file:	ruwikipedia-20170720.lzma2.slob
 :size:	3,96 GiB
 :sha1:	3b777bc7d83efe4aad631427f0d5b392a4d10f12

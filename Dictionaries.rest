@@ -208,6 +208,11 @@ Russian
 
 ..
 
+Multi-volume Russian
+~~~~~~~~~~~~~~~~~~~~
+This is version for SD card users with devices that only support FAT32
+and can't read files larger than 4G.
+
 :file:	ruwikipedia-20171231-vol-01.lzma2.slob (file 1 of 2)
 :size:	3,99 GiB
 :sha1:	f74a5bf3402fbbb505db3ad7c06c626a8279feac

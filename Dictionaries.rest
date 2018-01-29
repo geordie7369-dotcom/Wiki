@@ -48,6 +48,8 @@ as
 .. _QBittorrent: http://qbittorrent.org/
 .. _Transmission: http://www.transmissionbt.com/
 
+Direct download using the browser with :url: content
+or rsync directly with eg. http://ftp.halifax.rwth-aachen.de/aarddict/ and the desired subfolder
 
 
 WordNet
@@ -189,7 +191,7 @@ German
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 :note: LZMA2 compression, external picture download, language links, geo links
-:url: magnet:magnet:?xt=urn:btih:732baf2cd83a16e38f4f72a3d5158e46233c0d1b&dn=dewiki20180122-vol&tr=http%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969&tr=http%3a%2f%2ftracker.openbittorrent.com%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969&tr=http%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=http%3a%2f%2fopen.domnii.com%3a1337%2fannounce&tr=udp%3a%2f%2fopen.demonii.com%3a1337&tr=http%3a%2f%2fbigfoot1942.sektori.org%3a6969%2fannounce&ws=http%3a%2f%2fftp.halifax.rwth-aachen.de%2faarddict%2fdewiki%2fdewiki20180111-vol%2f
+:url: magnet:?xt=urn:btih:732baf2cd83a16e38f4f72a3d5158e46233c0d1b&dn=dewiki20180122-vol&tr=http%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969&tr=http%3a%2f%2ftracker.openbittorrent.com%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969&tr=http%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=http%3a%2f%2fopen.domnii.com%3a1337%2fannounce&tr=udp%3a%2f%2fopen.demonii.com%3a1337&tr=http%3a%2f%2fbigfoot1942.sektori.org%3a6969%2fannounce&ws=http%3a%2f%2fftp.halifax.rwth-aachen.de%2faarddict%2fdewiki%2fdewiki20180122-vol%2f
 
 
 Ukrainian

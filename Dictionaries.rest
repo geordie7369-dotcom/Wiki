@@ -185,13 +185,13 @@ German
 ..
 ..
 
-:file: dewiki-20180122.slob
-:size: 4,9 GiB
-:sha1: in dewiki-20180122.slob.sha
+:file: dewiki-20180301.slob
+:size: 5,0 GiB
+:sha1: in dewiki-20180301.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 :note: LZMA2 compression, external picture download, language links, geo links
-:url: magnet:?xt=urn:btih:732baf2cd83a16e38f4f72a3d5158e46233c0d1b&dn=dewiki20180122-vol&tr=http%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969&tr=http%3a%2f%2ftracker.openbittorrent.com%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969&tr=http%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=http%3a%2f%2fopen.domnii.com%3a1337%2fannounce&tr=udp%3a%2f%2fopen.demonii.com%3a1337&tr=http%3a%2f%2fbigfoot1942.sektori.org%3a6969%2fannounce&ws=http%3a%2f%2fftp.halifax.rwth-aachen.de%2faarddict%2fdewiki%2fdewiki20180122-vol%2f
+:url: magnet:?xt=urn:btih:e2f7c74b412122680d50373e5c040b2d66e95b10&dn=dewiki20180301-vol&tr=http%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969&tr=http%3a%2f%2ftracker.openbittorrent.com%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969&tr=http%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=http%3a%2f%2fopen.domnii.com%3a1337%2fannounce&tr=udp%3a%2f%2fopen.demonii.com%3a1337&tr=http%3a%2f%2fbigfoot1942.sektori.org%3a6969%2fannounce&ws=http%3a%2f%2fftp.halifax.rwth-aachen.de%2faarddict%2fdewiki%2fdewiki20180301-vol%2f
 
 
 Ukrainian

@@ -274,22 +274,22 @@ Spanish
 
 French
 ------
-:file: frwiki_2017-12-07.slob
-:size: 4.95 GB
-:sha1: 0c6997308453c3a139014bf0c4e9cb2dfd4fcdb2 
-:url: http://7fw.de/download/wiki/
+:file: frwiki_2018-03-08.slob
+:size: http://7fw.de/download/wiki/fr/frwiki_2018-03-08.size.txt
+:sha1: http://7fw.de/download/wiki/fr/frwiki_2018-03-08.sha.txt
+:url: http://7fw.de/download/wiki/fr/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: files under download url could be newer than mentioned here
 
 ..
 
-:file: frwiki_2017-12-07_vol-01.slob
-:size: 3.9 GB
-:sha1: 7f97b24928c2a17c2f4ef22dde086c530b25efac 
+:file: frwiki_2018-03-08_vol-01.slob
+:size: http://7fw.de/download/wiki/fr/frwiki_2018-03-08_vol.slob/frwiki_2018-03-08_vol-01.size.txt
+:sha1: http://7fw.de/download/wiki/fr/frwiki_2018-03-08_vol.slob/frwiki_2018-03-08_vol-01.sha.txt 
 :url: http://7fw.de/download/wiki/
-:file: frwiki_2017-12-07_vol-02.slob
-:size: 1 GB
-:sha1: ba732fcedb5f645c8a09c45c0cee46cabe438fb0  
+:file: frwiki_2018-03-08_vol-02.slob
+:size: http://7fw.de/download/wiki/fr/frwiki_2018-03-08_vol.slob/frwiki_2018-03-08_vol-02.size.txt
+:sha1: http://7fw.de/download/wiki/fr/frwiki_2018-03-08_vol.slob/frwiki_2018-03-08_vol-02.sha.txt   
 :url: http://7fw.de/download/wiki/
 :note: Splitted version for FAT32 (filesize max. 4 GB). Files under download url could be newer than mentioned here
 
@@ -457,9 +457,9 @@ German
 
 French
 ------
-:file: frwiktionary_2017-12-07.slob
-:size: 522 MB
-:sha1: dffbc286cee5d4a178723d4f697768e53a13bb78 
+:file: frwiktionary_2018-03-08.slob
+:size: http://7fw.de/download/wiki/fr/frwiktionary_2018-03-08.size.txt
+:sha1: http://7fw.de/download/wiki/fr/frwiktionary_2018-03-08.sha.txt 
 :url:  http://7fw.de/download/wiki/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: files under download url could be newer than mentioned here

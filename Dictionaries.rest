@@ -449,10 +449,10 @@ German
 
 ..
 
-:file: dewiktionary_2017-12-07.slob
-:size: 186 MB
-:sha1: 895a556252767de814176031513effca2815b1b5
-:url: http://7fw.de/download/wiki/dewiktionary_2017-12-07.slob
+:file: dewiktionary_2018-03-08.slob
+:size: http://7fw.de/download/wiki/de/dewiktionary_2018-03-08.size.txt
+:sha1: http://7fw.de/download/wiki/de/dewiktionary_2018-03-08.sha.txt
+:url: http://7fw.de/download/wiki/de/
 :note: files under download url could be newer than mentioned here
 
 French
@@ -886,6 +886,11 @@ Koch-Wiki
 :size: 12159876
 :sha1: 6c2fa788a0b2bb517fd70a81d1b57c106f735cae
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8cGNLekhWaHpra2M/view?usp=sharing
+
+:file: kochwiki_2017-11-08.slob
+:url: http://7fw.de/download/wiki/
+:note: files under download url could be newer than mentioned here. The kochwiki is german.
+
 
 English-Tagalog Dictionary
 =========

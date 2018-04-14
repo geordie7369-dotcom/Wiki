@@ -119,6 +119,16 @@ freedict-tur-eng-0.2.1.slob_       56K  497ada5bf8cb2fc8b3b74e5f761c9dd201fb227d
 Wikipedia
 =========
 
+Alemannic
+-------
+:file: alswiki-20180129.slob
+:size: 47 MB
+:sha1: in alswiki-2018129.slob.sha
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/alswiki/
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+..
+
 English
 -------
 

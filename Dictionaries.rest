@@ -241,6 +241,8 @@ Persian
 :size: 0,7 GiB
 :sha1: in fawiki-20180401.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/fawiki/
+:note: LZMA2 compression, including external picture download, langlinks, geo-links
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 
 ..
 
@@ -287,6 +289,8 @@ French
 :url: http://7fw.de/download/wiki/fr/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: files under download url could be newer than mentioned here
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
 
 ..
 
@@ -399,12 +403,14 @@ Greek
 
 Khmer (Cambodia)
 ------
-:file: kmwiki-20160707.slob
-:size: 22,0 MB
-:sha1: see kmwiki-20160707.slob.sha1
-:url: http://ftp.halifax.rwth-aachen.de/aarddict/
+:file: kmwiki-20180402.slob
+:size: 24 MB
+:sha1: in kawiki-20180401.slob.sha
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/kmwiki/
+:note: LZMA2 compression, including external picture download, langlinks, geo-links
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-:note: LZMA2 compression, external picture download, language links, geo links
+
+
 
 Korean
 ------
@@ -422,6 +428,16 @@ Indonesian
 
 Tamil
 -----
+:file: tawiki-20180402.slob
+:size: 209 MB
+:sha1: see tawiki-20180402.slob.sha1
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/tawiki
+:note: LZMA2 compression, external picture download, language links, geo links
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+
+..
+
 :file: tawiki_2017-05-09.slob
 :size: 170075263
 :sha1: 7a2434414700a506917495c31368b42e97d88b15

@@ -462,6 +462,13 @@ English
 :sha1: fcccf6fb829c0beeb29b2c247dce861e4e73ec33
 :url: https://drive.google.com/open?id=0B8ENyWhpePB8Mzc0NjVJMlZ1bEk
 
+..
+
+:file: enwiktionary_2018-04-14.slob
+:size: http://7fw.de/download/wiki/en/enwiktionary_2018-04-14.size.txt
+:sha1: http://7fw.de/download/wiki/en/enwiktionary_2018-04-14.sha.txt
+:url: http://7fw.de/download/wiki/en/
+
 Simple English
 --------------
 :file: simple-wiktionary-org-20171227.lzma2.slob

@@ -237,6 +237,13 @@ and can't read files larger than 4G.
 Persian
 -------
 
+:file: fawiki-20180401.slob
+:size: 0,7 GiB
+:sha1: in fawiki-20180401.slob.sha
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/fawiki/
+
+..
+
 :file: fawiki-20170113.slob
 :size: 727681561
 :sha1: 99b19c1ef17204fd752c7e85c288188cef3b8103

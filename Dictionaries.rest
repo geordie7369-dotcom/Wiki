@@ -212,10 +212,10 @@ Ukrainian
 
 Russian
 -------
-:file:	ruwikipedia-20171231.lzma2.slob
-:size:	4,1 GiB
-:sha1:	2f29d61e506256b3d08894168d3aa48c585c772a
-:url:	magnet:?xt=urn:btih:7E59E04F5C61ACB56055789527ECDA856EF642B0&dn=ruwikipedia-20171231.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
+:file:	ruwikipedia-20180510.lzma2.slob
+:size:	4,3 GiB
+:sha1:	f83b23652eb87e0e09c50617e836dc272675ad86
+:url:	magnet:?xt=urn:btih:E1FECB5971B2920FE2B33770C2224173BC78367F&dn=ruwikipedia-20180510.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
 
 ..
 
@@ -224,24 +224,20 @@ Multi-volume Russian
 This is version for SD card users with devices that only support FAT32
 and can't read files larger than 4G.
 
-:file:	ruwikipedia-20171231-vol-01.lzma2.slob (file 1 of 2)
+:file:	ruwikipedia-20180510-vol.lzma2-01.slob (file 1 of 2)
 :size:	3,99 GiB
-:sha1:	f74a5bf3402fbbb505db3ad7c06c626a8279feac
-:url:	https://drive.google.com/open?id=1UatNGiePLRiUjFyJV-48vEbNj5PXroIE
+:sha1:	dd7ea461abd0a6ac0e65f71182d93ce5fec260bf
+:file:	ruwikipedia-20180510-vol.lzma2-02.slob (file 2 of 2)
+:size:	313 MiB
+:sha1:	c3dd83e6036a1184fc965fdee6a57ff039f427c5
+:url:	magnet:?xt=urn:btih:DAF1F6D8C6B31688B6AD9CBBD653FB152C3B72A0&dn=ruwikipedia-20180510_split&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
 
 ..
 
-:file:	ruwikipedia-20171231-vol-02.lzma2.slob (file 2 of 2)
-:size:	107 MiB
-:sha1:	a93383d69a0ea22d28394e08fa574d17fc27f6d3
-:url:	https://drive.google.com/open?id=13pAsmcPYIS4LP2RWzD-8cgh42Nz-jtqZ
-
-..
-
-:file:	ruwikipedia-20170720.lzma2.slob
-:size:	3,96 GiB
-:sha1:	3b777bc7d83efe4aad631427f0d5b392a4d10f12
-:url:	magnet:?xt=urn:btih:33AB9EA0902A98F6004ED170F84BF06D497FEECA&dn=ruwikipedia-20170720.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
+:file:	ruwikipedia-20171231.lzma2.slob
+:size:	4,1 GiB
+:sha1:	2f29d61e506256b3d08894168d3aa48c585c772a
+:url:	magnet:?xt=urn:btih:7E59E04F5C61ACB56055789527ECDA856EF642B0&dn=ruwikipedia-20171231.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
 
 Persian
 -------

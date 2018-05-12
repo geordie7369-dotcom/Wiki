@@ -514,10 +514,10 @@ Greek
 
 Russian
 -------
-:file: ruwiktionary-20171224.lzma2.slob
-:size: 232.5 MiB
-:sha1: fbc449d9787974c1c5965c30a8419f3c6a3057d3
-:url: https://drive.google.com/open?id=1DJhVAgt-CEKbcTxQlUJ7C2UwEbQDyHgB
+:file: ruwiktionary-20180512.lzma2.slob
+:size: 276.4 MiB
+:sha1: 1f2bb3912e5fa0e32719ed4600b4bd0037a7464a
+:url: https://drive.google.com/open?id=1E-hbwx0QGVpU8mmPCQOvrFDDGs4UUtT-
 
 Korean
 ------
@@ -693,10 +693,10 @@ German
 
 Russian
 -------
-:file: ruwikibooks-20171220.lzma2.slob
-:size: 13.3 MiB
-:sha1: 30e69b75ce8401c46cd6568698a8916bec432de3
-:url: https://drive.google.com/open?id=1Ck3Ic3jwwo_xvJrAYZ1LtZzgdI_bAOE3
+:file: ruwikibooks-20181012.lzma2.slob
+:size: 13.9 MiB
+:sha1: 6f58f2c0dff987893441f86f94e09cd703fe4cdd
+:url: https://drive.google.com/open?id=1_yEIe9Qhl_X01AG1aiJgAnKVh8Dsnbwx
 
 Wikiquote
 =========
@@ -784,10 +784,10 @@ Wikinews
 
 Russian
 -------
-:file: ruwikinews-20171224.lzma2.slob
-:size: 63.8 MiB
-:sha1: 60372cc08b5dec472dcec6bd1fb80cd5f1e66fce
-:url: https://drive.google.com/open?id=1G8QjqDdOguq9FbmjcQmQOCJL0T6gN7xA
+:file: ruwikinews-20180512.lzma2.slob
+:size: 70.0 MiB
+:sha1: 8aa821ed497447bc93b6cd8a0cc40c9e396e706c
+:url: https://drive.google.com/open?id=1zm_yLaOFD4eogYjjpU8mUlaKkwaoojrc
 
 
 Wikisource

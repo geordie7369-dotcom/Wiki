@@ -714,10 +714,10 @@ German
 
 Russian
 -------
-:file: ruwikiquote-20171220.lzma2.slob
-:size: 35.5 MiB
-:sha1: 2c52fc9310502409b358b274dafecdab9a60e6ab
-:url: https://drive.google.com/open?id=1aB3Q3kCmJlgyDmQ-WgcLr8yLaP9K6KZN
+:file: ruwikiquote-20180512.lzma2.slob
+:size: 36.8 MiB
+:sha1: b0bd99815f30a5908fab228f51a565b43aa473f9
+:url: https://drive.google.com/open?id=1t8a4YrpQYp-cC-XQW4zWVaSQx2z_jvQ2
 
 English
 -------
@@ -774,10 +774,10 @@ Portuguese
 
 Russian
 -------
-:file: ruwikivoyage-20171226.lzma2.slob
-:size: 35.6 MiB
-:sha1: b441ead240a0c42673409f8e541936c3a2149368
-:url: https://drive.google.com/open?id=1vGNzxwD8xZdo8H969qSoGtcyi2l4e3Ko
+:file: ruwikivoyage-20180512.lzma2.slob
+:size: 37.5 MiB
+:sha1: 06b9e4811bb0b2fcc07a32ad502c4314c8427b07
+:url: https://drive.google.com/open?id=1JUuYTgTI6IFHb3BfxZpsUMcLbUfTvvyI
 
 Wikinews
 ========
@@ -851,10 +851,10 @@ Wikispecies
 Lurkmore
 ========
 
-:file: lurkmore-to-20171229.lzma2.slob
-:size: 99.4 MiB
-:sha1: 7fd0518dd79b60f05a05cca9a3c4e2cab5aabc9e
-:url: https://drive.google.com/open?id=1QfODykE7wVPnA48H6TaVvRQ8WaMsFiOb
+:file: lurkmore-to-20180513.lzma2.slob
+:size: 99.9 MiB
+:sha1: 25473666527286c25d5def58e83d2376eb51d7bc
+:url: https://drive.google.com/open?id=1Nu03l8JqnKYf_KAuI40pjBb6RmfBD1LE
 
 imfdb.org (the Internet Movie Firearms Database)
 ========

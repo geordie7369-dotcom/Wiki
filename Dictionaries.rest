@@ -267,10 +267,10 @@ Persian
 
 Belarusian
 ----------
-:file: bewikipedia-20171224.lzma2.slob
-:size: 259 MiB
-:sha1: c63951dd506e7cb159644188cfac08c69af79f9c
-:url: https://drive.google.com/open?id=1Heya3HggQ6q5NQVbgHC2c0jdZxMOhtzc
+:file: bewikipedia-20180524.lzma2.slob
+:size: 269 MiB
+:sha1: e7debd4f12dcf6087771d73b6f7ecbdc70544b60
+:url: https://drive.google.com/open?id=18ONK1Vdp7uKJBsbTof4esYh2EQ7tywVw
 
 Spanish
 -------
@@ -467,10 +467,10 @@ English
 
 Simple English
 --------------
-:file: simple-wiktionary-org-20171227.lzma2.slob
-:size: 4.4 MiB
-:sha1: ec95183082c7a475e36c06ec3b23bc081d7a3a55
-:url: https://drive.google.com/open?id=1elsjIklrScwxnGCYDxsgzNQXyD67LuW4
+:file: simple-wiktionary-org-20180524.lzma2.slob
+:size: 5.25 MiB
+:sha1: d0ea60374ddf2745beb9fb614fa6af51fc49129a
+:url: https://drive.google.com/open?id=1QnmNaQSzKCCKQekPYm3ZsRuo4Rcsvg3V
 
 German
 ------
@@ -693,7 +693,7 @@ German
 
 Russian
 -------
-:file: ruwikibooks-20181012.lzma2.slob
+:file: ruwikibooks-20180512.lzma2.slob
 :size: 13.9 MiB
 :sha1: 6f58f2c0dff987893441f86f94e09cd703fe4cdd
 :url: https://drive.google.com/open?id=1_yEIe9Qhl_X01AG1aiJgAnKVh8Dsnbwx
@@ -728,10 +728,10 @@ English
 
 Simple English
 --------------
-:file: simple-wikiquote-org-20171227.lzma2.slob
-:size: 754 KiB
-:sha1: 42be37fc4ed2fef25451b22555735bbb5fd1cf0c
-:url: https://drive.google.com/open?id=1AOIULfu88H3RcWUmtgJs_FO_sml4fmfP
+:file: simple-wikiquote-org-20180524.lzma2.slob
+:size: 1.39 MiB
+:sha1: 21042aa22d941905e26d1464f8c83858e3f5160e
+:url: https://drive.google.com/open?id=150GX38Yeub4wI4lm51Rb0ecIWojBbL9R
 
 Wikivoyage
 ==========
@@ -795,10 +795,10 @@ Wikisource
 
 Russian
 -------
-:file: ruwikisource-20171223.lzma2.slob
-:size: 646 MiB
-:sha1: 42705052fb9c6b09b78b0703f2e17fc633fc7d30
-:url: https://drive.google.com/open?id=1RoaorT1ZkhPd5euG4fsDT_AvIDImWDym
+:file: ruwikisource-20180523.lzma2.slob
+:size: 668 MiB
+:sha1: ff2adef72686efb2f53b0ad5c388333f6d8b7cdc
+:url: https://drive.google.com/open?id=18VodRzklKeu0rv3rSovbk6oF6nKVQbbq
 
 Italian
 -------
@@ -812,10 +812,10 @@ Wikiversity
 
 Russian
 -------
-:file: ruwikiversity-20171225.lzma2.slob
-:size: 9.4 MiB
-:sha1: 020ceee99008d49a8254ef84bf8b247b348858cb
-:url: https://drive.google.com/open?id=15A_s2HgPiNGohre1N8zrIeSHTYyOOCaO
+:file: ruwikiversity-20180524.lzma2.slob
+:size: 8.7 MiB
+:sha1: f58046150ae67541ab304c7e62697ce93737eb57
+:url: https://drive.google.com/open?id=1s9uv4cHyR44EcLGLLpdHO14LdWU3Ic-Z
 
 Hitchwiki
 =========
@@ -859,35 +859,35 @@ Lurkmore
 imfdb.org (the Internet Movie Firearms Database)
 ========
 
-:file: www-imfdb-org-20171225.lzma2.slob
-:size: 33.3 MiB
-:sha1: 03f8eee3c4658ea7378314e84db53a9543afa0be
-:url: https://drive.google.com/open?id=1MLSHdrI3-jyOC-Uoj3y8TrDJBPQaEi20
+:file: www-imfdb-org-20180524.lzma2.slob
+:size: 35.3 MiB
+:sha1: 6a230bcad3bc640e9e2d7a375aeadfa94aa7c928
+:url: https://drive.google.com/open?id=1b9QwRS4mPpKYwDHLTzM-KInrMwxzcpmG
 
 cppreference.com (C++ reference)
 =========
 
 English
 -------
-:file: encppreferencecom-20171228.lzma2.slob
-:size: 5.34 MB
-:sha1: 45012c2ea6b0774f6d21cc9e215c68c85d8ca0d6
-:url: https://drive.google.com/open?id=1-vBDhIsqni2q1cS1YdNlUXF5j_KXZhxG
+:file: encppreferencecom-20180524.lzma2.slob
+:size: 5.7 MB
+:sha1: 5bcb0fdfc8239c8016a5324113fafdd1c291b8ae
+:url: https://drive.google.com/open?id=1ofGtwbGuVZInmVOgWQ4Co1_f1JCeiLv4
 
 Russian
 -------
-:file: rucppreferencecom-20171228.lzma2.slob
-:size: 3.93 MB
-:sha1: bd81ccc7e6011cc93447b60174f603f99d0485bd
-:url: https://drive.google.com/open?id=17wRLHQTtV6p1RGq5VL7M6DHnA7I025mF
+:file: rucppreferencecom-20180524.lzma2.slob
+:size: 4.1 MB
+:sha1: dbe2aa4ad6dc0a99548d53b4afbf2795136354a5
+:url: https://drive.google.com/open?id=1G44iZCO5wBsP-X_RTPjMqmrSQRKyhUgh
 
 Wikihow
 ========
 
-:file: ru-wikihow-com-20170710.lzma2.slob
-:size: 136 MiB
-:sha1: cfc775871dfa48694a9de83e3c03651ba166fd0b
-:url: https://drive.google.com/open?id=0BxLbnySlX_F4Uk8xSVVucmtiRmM
+:file: ru-wikihow-com-20180525.lzma2.slob
+:size: 136.9 MiB
+:sha1: 826b1ad5c0781a45977123c6ddd0b20e83f07759
+:url: https://drive.google.com/open?id=1_5or4XpGgbXhBsZM8roppEKaX2WfLuec
 
 Uncyclopedia
 ============

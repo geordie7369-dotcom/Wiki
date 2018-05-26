@@ -205,10 +205,10 @@ German
 
 Ukrainian
 ---------
-:file: ukwikipedia-20171227.lzma2.slob
-:size: 1.59 GiB
-:sha1: 372e76ae98d5ba9870c2dc0bf96155de45ea2303
-:url: https://drive.google.com/open?id=191Wu7EVkJwKl23fWvFAj6ACKRRb7IqIK
+:file: ukwikipedia-20180526.lzma2.slob
+:size: 1.75 GiB
+:sha1: 7d32caf626246bc79f7cb14b475f3a92d2f02953
+:url: https://drive.google.com/open?id=15ZtlyN6AEKF6dewFk6ASbUzOHgX2i9IG
 
 Russian
 -------

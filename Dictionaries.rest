@@ -378,6 +378,13 @@ Polish
 :size: 1.95 Gb
 :url: https://mega.co.nz/#F!cN5TCQLS!4oJj1knwdgBfOVASfAauow
 
+..
+
+:file: plwiki-20180530.slob
+:size: 2.70 GiB
+:sha1: 43152c522a58c2755baf2d5797da0372776b8832
+:url: magnet:?xt=urn:btih:cdc66ac83e2c4f5a30a67e9b85f774992d04ea95&dn=plwiki-20180530.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
+
 Dutch
 -----
 :file: nlwiki-20150331.slob
@@ -677,6 +684,14 @@ Spanish
 :sha1: ab751089f29dd82525fd1e948d1cd994c1597d4a
 :url: https://drive.google.com/open?id=0B8ENyWhpePB8ZEJUNjJmTmg2b1U
 
+
+Polish
+------
+
+:file: plwiktionary-20180602.slob
+:size: 208.5 MiB
+:sha1: 3a3cb43c2b608410ec49d9c4e7d63b5360d45398
+:url: magnet:?xt=urn:btih:6e8389d77ea439aa7fe89c92cf1f5e2a8d8972f9&dn=plwiktionary-20180602.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
 
 Wikibooks
 =========

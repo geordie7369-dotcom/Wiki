@@ -554,8 +554,15 @@ Japanese
 :sha1: 8ce03ce5d5ed955babd83419979865fe4fd17fcc
 :url: https://bit.ly/18CpagJ
 
-Nederlands
+Dutch
 ----------
+:file: nlwiktionary-20180618.slob
+:size: 130.2 MiB
+:sha1: 06657c7eadd273ff5a8418f41c19e3c3739663c0
+:url: magnet:?xt=urn:btih:89767086e6e8b52a8c094ede46b14713353034b2&dn=nlwiktionary-20180618.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
+
+..
+
 :file: nlwiktionary-20160129.slob
 :size: 88884389
 :sha1: 643499307839959490d26ee867023f3ac67e0e19

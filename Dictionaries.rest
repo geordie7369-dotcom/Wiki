@@ -197,10 +197,10 @@ German
 
 :file: dewiki-20180508.slob
 :size: 5,1 GiB
-:sha1: in dewiki-20180508.slob.sha
+:sha1: in dewiki-20180610.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
 :note: dewikiYYYYMMDD-slob has all data in one file. dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G. All dictionaries do support LZMA2 compression, external picture download, language links, geo links. The magnet link below is for dewikiYYYYMMDD-vol
-:url: magnet:?xt=urn:btih:ec5571f25a5bbcbe034830bddaaa390f23814bf9&dn=dewiki20180508-vol&tr=http%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969&tr=http%3a%2f%2ftracker.openbittorrent.com%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969&tr=http%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=http%3a%2f%2fopen.domnii.com%3a1337%2fannounce&tr=udp%3a%2f%2fopen.demonii.com%3a1337&tr=http%3a%2f%2fbigfoot1942.sektori.org%3a6969%2fannounce&ws=http%3a%2f%2fftp.halifax.rwth-aachen.de%2faarddict%2fdewiki%2fdewiki20180508-vol%2f
+:url: magnet:?xt=urn:btih:472f0105b26967a6ab89d3cca35dccc7a8a2fa04&dn=dewiki20180610-vol&tr=http%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969&tr=http%3a%2f%2ftracker.openbittorrent.com%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969&tr=http%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=http%3a%2f%2fopen.domnii.com%3a1337%2fannounce&tr=udp%3a%2f%2fopen.demonii.com%3a1337&tr=http%3a%2f%2fbigfoot1942.sektori.org%3a6969%2fannounce&ws=http%3a%2f%2fftp.halifax.rwth-aachen.de%2faarddict%2fdewiki%2fdewiki2018610-vol%2f
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 
 

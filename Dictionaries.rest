@@ -37,14 +37,14 @@ Some of the download links below are BitTorrent_ magnet_ resource
 identifiers. Use a BitTorrent_ client with magnet link support, such
 as
 
-- μTorrent_
+- µTorrent_
 - Deluge_
 - QBittorrent_
 - Transmission_
 
 .. _BitTorrent: https://en.wikipedia.org/wiki/BitTorrent
 .. _magnet: https://en.wikipedia.org/wiki/Magnet_URI_scheme
-.. _μTorrent: https://www.utorrent.com
+.. _µTorrent: https://www.utorrent.com
 .. _Deluge: http://deluge-torrent.org/
 .. _QBittorrent: http://qbittorrent.org/
 .. _Transmission: http://www.transmissionbt.com/
@@ -290,9 +290,9 @@ Spanish
 
 French
 ------
-:file: frwiki_2018-04-05.slob
-:size: http://7fw.de/download/wiki/fr/frwiki_2018-04-05.size.txt
-:sha1: http://7fw.de/download/wiki/fr/frwiki_2018-04-05.sha.txt
+:file: frwiki_2018-10-04.slob
+:size: http://7fw.de/download/wiki/fr/frwiki_2018-10-04.size.txt
+:sha1: http://7fw.de/download/wiki/fr/frwiki_2018-10-04.sha.txt
 :url: http://7fw.de/download/wiki/fr/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: files under download url could be newer than mentioned here
@@ -301,13 +301,13 @@ French
 
 ..
 
-:file: frwiki_2018-04-05_vol-01.slob
-:size: http://7fw.de/download/wiki/fr/frwiki_2018-04-05_vol.slob/frwiki_2018-04-05_vol-01.size.txt
-:sha1: http://7fw.de/download/wiki/fr/frwiki_2018-04-05_vol.slob/frwiki_2018-04-05_vol-01.sha.txt 
+:file: frwiki_2018-10-04_vol-01.slob
+:size: http://7fw.de/download/wiki/fr/frwiki_2018-10-04_vol.slob/frwiki_2018-10-04_vol-01.size.txt
+:sha1: http://7fw.de/download/wiki/fr/frwiki_2018-10-04_vol.slob/frwiki_2018-10-04_vol-01.sha.txt 
 :url: http://7fw.de/download/wiki/
-:file: frwiki_2018-04-05_vol-02.slob
-:size: http://7fw.de/download/wiki/fr/frwiki_2018-04-05_vol.slob/frwiki_2018-04-05_vol-02.size.txt
-:sha1: http://7fw.de/download/wiki/fr/frwiki_2018-04-05_vol.slob/frwiki_2018-04-05_vol-02.sha.txt   
+:file: frwiki_2018-10-04_vol-02.slob
+:size: http://7fw.de/download/wiki/fr/frwiki_2018-10-04_vol.slob/frwiki_2018-10-04_vol-02.size.txt
+:sha1: http://7fw.de/download/wiki/fr/frwiki_2018-10-04_vol.slob/frwiki_2018-10-04_vol-02.sha.txt   
 :url: http://7fw.de/download/wiki/
 :note: Splitted version for FAT32 (filesize max. 4 GB). Files under download url could be newer than mentioned here
 
@@ -498,17 +498,17 @@ Arabic
 
 German
 ------
-:file: dewiktionary_2018-04-05.slob
-:size: http://7fw.de/download/wiki/de/dewiktionary_2018-04-05.size.txt
-:sha1: http://7fw.de/download/wiki/de/dewiktionary_2018-04-05.sha.txt
+:file: dewiktionary_2018-10-04.slob
+:size: http://7fw.de/download/wiki/de/dewiktionary_2018-10-04.size.txt
+:sha1: http://7fw.de/download/wiki/de/dewiktionary_2018-10-04.sha.txt
 :url: http://7fw.de/download/wiki/de/
 :note: files under download url could be newer than mentioned here
 
 French
 ------
-:file: frwiktionary_2018-04-05.slob
-:size: http://7fw.de/download/wiki/fr/frwiktionary_2018-04-05.size.txt
-:sha1: http://7fw.de/download/wiki/fr/frwiktionary_2018-04-05.sha.txt 
+:file: frwiktionary_2018-10-04.slob
+:size: http://7fw.de/download/wiki/fr/frwiktionary_2018-10-04.size.txt
+:sha1: http://7fw.de/download/wiki/fr/frwiktionary_2018-10-04.sha.txt 
 :url:  http://7fw.de/download/wiki/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: files under download url could be newer than mentioned here

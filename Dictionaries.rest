@@ -64,7 +64,11 @@ WordNet
 FreeDict
 ========
 
-Dictionaries from http://freedict.org:
+The latest FreeDict dictionaries are on
+<https://freedict.org/downloads/index.html#smartphones-and-tablets>. Since there
+are over 145 dictionaries, it would be tedious to list them here and you are
+advised to download them from the above web site. Below is a list of older
+revisions of the dictionaries.
 
 =================================  ==== ========================================
 File                               Size SHA-1

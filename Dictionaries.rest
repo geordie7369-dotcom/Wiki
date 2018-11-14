@@ -477,7 +477,7 @@ English
 :file: en-wiktionary-20181110.slob
 :size: 1.2 GiB
 :sha1: in enwiktionary-20181110.slob.sha
-:url: http://ftp.halifax.rwth-aachen.de/aarddict/fawiki/
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
 :note: LZMA2 compression, including external picture download, langlinks, geo-links
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 :note: provided by AardFeed at web.de

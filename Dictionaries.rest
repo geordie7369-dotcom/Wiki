@@ -743,6 +743,12 @@ German
 :note: LZMA2 compression, external picture download
 :note: provided by AardFeed at web.de
 
+Italian
+-------
+:file: itwikibooks-20181117.slob
+:size: 34.4 MB
+:url: https://mega.nz/#!MdpkCQiZ!m-bj8qwoRZTU2MaVLR03n4eL_S5uGAdhiHx45qqpJDE
+
 Russian
 -------
 :file: ruwikibooks-20180512.lzma2.slob

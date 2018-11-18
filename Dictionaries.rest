@@ -768,6 +768,12 @@ German
 :note: provided by AardFeed at web.de
 
 
+Italian
+-------
+:file: itwikiquote-20181118.slob
+:size: 66.0 MB
+:url: https://mega.nz/#!ochmiQZB!PPMeOGOyE5MN9zQoDNIt8dtqR4LFFMElMnH266nfRuw
+
 Russian
 -------
 :file: ruwikiquote-20180512.lzma2.slob

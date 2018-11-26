@@ -708,11 +708,14 @@ Hebrew
 
 Italian
 -------
+:file: itwiktionary-20181126.slob
+:size: 85.4 MB
+:url: https://mega.nz/#!FEwUDA5I!pMphX6m1VMrAASsNhuLrbk4lMQsWZCaC4407FFz51X8
+
 :file: itwiktionary-20170116.slob
 :size: 63175771
 :sha1: 83a8636143a69f06a889baa04b209a43c3473185
 :url: https://drive.google.com/open?id=0B8ENyWhpePB8M1M4UWZnR2dxaG8
-
 
 Spanish
 -------

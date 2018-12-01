@@ -883,6 +883,14 @@ Russian
 
 Italian
 -------
+
+:file: itwikisource-20181201.slob
+:size: 243.9 MB
+:url: https://mega.nz/#!sVgl0QDI!H52B62eCakKwI9QDZMq_URBNe9wufsOtYkS_y9TlXPc
+
+..
+..
+
 :file: itwikisource-20141023.lzma2.slob
 :size: 135000711
 :sha1: cdd24505c58c6482663176cf4f50beab2a1ba259

@@ -709,8 +709,8 @@ Hebrew
 Italian
 -------
 :file: itwiktionary-20181126.slob
-:size: 85.4 MB
-:url: https://mega.nz/#!FEwUDA5I!pMphX6m1VMrAASsNhuLrbk4lMQsWZCaC4407FFz51X8
+:size: 71.0 MB
+:url: https://mega.nz/#!5IZ0gCSZ!pG_g82BEmyJ9nZ7n9_UsSnP5ypYZG_N6aKRLvUXeIE8
 
 ..
 
@@ -751,8 +751,8 @@ German
 Italian
 -------
 :file: itwikibooks-20181117.slob
-:size: 34.4 MB
-:url: https://mega.nz/#!MdpkCQiZ!m-bj8qwoRZTU2MaVLR03n4eL_S5uGAdhiHx45qqpJDE
+:size: 30.1 MB
+:url: https://mega.nz/#!1dQi2Qra!AvJ987Vgr3PeQxwJebhmxeC9TiMW8t4vDkEGw99TGIo
 
 Russian
 -------
@@ -776,8 +776,8 @@ German
 Italian
 -------
 :file: itwikiquote-20181118.slob
-:size: 66.0 MB
-:url: https://mega.nz/#!ochmiQZB!PPMeOGOyE5MN9zQoDNIt8dtqR4LFFMElMnH266nfRuw
+:size: 61.2 MB
+:url: https://mega.nz/#!NUJklIzY!bZyfxTPXhdLstNni5gqWkcNK185Qg44YEcFRmuxeJAg
 
 Russian
 -------
@@ -843,9 +843,9 @@ German
 
 Italian
 ----------
-:name: itwikivoyage-20181013.slob
-:size: 28.9 MB
-:url: https://mega.nz/#!NV5wWaQR!MLT01uR3-sqtTNXRC5vd2tO4yjrU7PaQfraHpa8w4R8
+:name: itwikivoyage-20181113.slob
+:size: 27.0 MB
+:url: https://mega.nz/#!EUB0DQCL!SrXGaNBP9qnERVwTA00vtAzauEpBf0cuTatp2J_p2q4
 
 Portuguese
 ----------
@@ -885,8 +885,8 @@ Italian
 -------
 
 :file: itwikisource-20181201.slob
-:size: 243.9 MB
-:url: https://mega.nz/#!sVgl0QDI!H52B62eCakKwI9QDZMq_URBNe9wufsOtYkS_y9TlXPc
+:size: 236.1 MB
+:url: https://mega.nz/#!ZMIUUSRL!OIJb1u0tHce3xhopkhlOMSmj1R_4IriYiSn5yLPuAxA
 
 ..
 ..
@@ -902,8 +902,8 @@ Wikiversity
 Italian
 ----------
 :name: itwikiversity-20181115.slob
-:size: 18.1 MB
-:url: https://mega.nz/#!BJhSWaCa!G5u8_CiSxcIpz_PQQKli9n93hbfi4kEpTEBR6DfN2eI
+:size: 16.9 MB
+:url: https://mega.nz/#!4AJGEIzS!dlVxNyZaeV3-xSyH8JNbWp5NKW2OSX3tbgwgsz4Eao8
 
 Russian
 -------

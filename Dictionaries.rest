@@ -917,6 +917,13 @@ Hitchwiki
 
 English
 -------
+:file: hitchwiki-en-20181205.slob
+:size: 4.8 MB
+:url: https://mega.nz/#!EVRxVA7D!P46HAP52xsvYLvJFAbq57IkqsTAaiCPuKJGrPXGtnbw
+
+..
+..
+
 :file: hitchwiki-org-en-20141201.slob
 :size: 4.1 MB
 :url: https://mega.co.nz/#!rI4kRb6b!HF2N54vr5r0tBxkm1_q57LfKpdhRBZCZqn3l3NPUHsw

@@ -731,10 +731,10 @@ Spanish
 Polish
 ------
 
-:file: plwiktionary-20180602.slob
-:size: 208.5 MiB
-:sha1: 3a3cb43c2b608410ec49d9c4e7d63b5360d45398
-:url: magnet:?xt=urn:btih:6e8389d77ea439aa7fe89c92cf1f5e2a8d8972f9&dn=plwiktionary-20180602.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
+:file: plwiktionary-20190106.slob
+:size: 227.5 MiB
+:sha1: 7583eba3530e86f7bf478759d43c15e8528da5d7
+:url: magnet:?xt=urn:btih:ff8b4c78f4db60b3f3e37075cdb685f304272f01&dn=plwiktionary-20190106.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
 
 Wikibooks
 =========

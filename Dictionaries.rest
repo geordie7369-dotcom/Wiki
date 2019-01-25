@@ -166,14 +166,14 @@ and can't read files larger than 4G.
 ..
 
 
-:files: enwiki-20100110-vol-01.slob to enwiki-20190110-vol-05.slob
+:file: enwiki-20190110.slob
 :size: 17 GB in 5 files
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
 :url: older version on http://aard.folly.io/enwiki20170601-vol/
-:url: magnet: on request only
+:note: magnet: on request only
 :note: The non-splitted version is available in the same directory in the folder enwiki-yyyymmdd.slob. 
-:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: The *.vol version is identical with 4GB parts for FAT32 on devices not supporting larger file size.
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: Maintainer: AardFeed at web.de
 :note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring

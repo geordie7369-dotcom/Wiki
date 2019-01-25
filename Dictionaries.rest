@@ -381,10 +381,10 @@ Italian
 
 Polish
 ------
-:file: plwiki-20180530.slob
-:size: 2.70 GiB
-:sha1: 43152c522a58c2755baf2d5797da0372776b8832
-:url: magnet:?xt=urn:btih:cdc66ac83e2c4f5a30a67e9b85f774992d04ea95&dn=plwiki-20180530.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
+:file: plwiki-20190123.slob
+:size: 2.88 GiB
+:sha1: 059f799804474b298ed06eba89db24b464f324ab
+:url: magnet:?xt=urn:btih:7855e41af084094caadca2d4cc4f0f5603eb0dc5&dn=plwiki-20190123.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
 
 ..
 

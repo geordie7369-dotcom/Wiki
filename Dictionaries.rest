@@ -126,11 +126,14 @@ Wikipedia
 
 Alemannic
 -------
-:file: alswiki-20180921.slob
-:size: 47 MB
-:sha1: in alswiki-20180921.slob.sha
+:file: alswiki-20190104.slob
+:size: 71 MB
+:sha1: in alswiki-20190104.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/alswiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: The *.vol version is identical with 4GB parts for FAT32 on devices not supporting larger file size.
+:note: Maintainer: AardFeed at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 ..
 
@@ -163,13 +166,16 @@ and can't read files larger than 4G.
 ..
 
 
-:files: enwiki-20180610-vol-01.slob to enwiki-20180610-vol-05.slob
-:size: 16,1 GB in 5 files
+:files: enwiki-20100110-vol-01.slob to enwiki-20190110-vol-05.slob
+:size: 17 GB in 5 files
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
 :url: older version on http://aard.folly.io/enwiki20170601-vol/
-:url: magnet:?xt=urn:btih:3542ae660dbf5b4fd89147316dd2b5ec2e2e852a&dn=enwiki20180610-vol&tr=http%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969&tr=http%3a%2f%2ftracker.openbittorrent.com%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969&tr=http%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=http%3a%2f%2fopen.domnii.com%3a1337%2fannounce&tr=udp%3a%2f%2fopen.demonii.com%3a1337&tr=http%3a%2f%2fbigfoot1942.sektori.org%3a6969%2fannounce&ws=http%3a%2f%2fftp.halifax.rwth-aachen.de%2faarddict%2fenwiki%2fenwiki20180610-vol%2f
-:note: The non-splitted version is available in the same directory in the folder enwiki-yyyymmdd.slob. LZMA2 compression, including external picture download, langlinks
+:url: magnet: on request only
+:note: The non-splitted version is available in the same directory in the folder enwiki-yyyymmdd.slob. 
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: The *.vol version is identical with 4GB parts for FAT32 on devices not supporting larger file size.
+:note: Maintainer: AardFeed at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 
 
@@ -199,14 +205,16 @@ German
 ..
 ..
 
-:file: dewiki-20181104-vol-0?.slob
-:size: 5,3 GiB
-:sha1: in dewiki-20181104-vol.slob.sha
+:file: dewiki-20190106.slob
+:size: 5,4 GiB
+:sha1: in dewiki-20190106.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
-:note: dewikiYYYYMMDD-slob has all data in one file. dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G. All dictionaries do support LZMA2 compression, external picture download, language links, geo links. The magnet link below is for dewikiYYYYMMDD-vol
+:note: dewikiYYYYMMDD-slob has all data in one file. 
+:note: dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G. :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: The *.vol version is identical with 4GB parts for FAT32 on devices not supporting larger file size.
+:note: Maintainer: AardFeed at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-:note: Aardfeed at web.de
-
 
 Ukrainian
 ---------
@@ -247,13 +255,14 @@ and can't read files larger than 4G.
 Persian
 -------
 
-:file: fawiki-20181005.slob
-:size: 0,7 GiB
-:sha1: in fawiki-20181005.slob.sha
+:file: fawiki-20181015.slob
+:size: 832 MiB
+:sha1: in fawiki-20181015.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/fawiki/
-:note: LZMA2 compression, including external picture download, langlinks, geo-links
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeed at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-:note: provided by AardFeed at web.de
 
 ..
 
@@ -458,9 +467,10 @@ Tamil
 :size: 212 MB
 :sha1: see tawiki-20181010.slob.sha1
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/tawiki
-:note: LZMA2 compression, external picture download, language links, geo links
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeed at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-:note: provided by AardFeed at web.de
 
 ..
 
@@ -478,9 +488,10 @@ English
 :size: 1.2 GiB
 :sha1: in enwiktionary-20181110.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
-:note: LZMA2 compression, including external picture download, langlinks, geo-links
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeed at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-:note: provided by AardFeed at web.de
 
 ..
 :file: enwiktionary-20170108.slob
@@ -505,12 +516,13 @@ Simple English
 ..
 Arabic
 ------
-:file: arwiktionary-20181001.slob
-:size: 8,4 MB
-:url: http://ftp.halifax.rwth-aachen.de/aarddict/
+:file: arwiktionary-2010110.slob
+:size: 11 MB
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/arwiki
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeed at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-:note: LZMA2 compression, external picture download
-:note: AardFeed at web.de
 
 German
 ------
@@ -518,6 +530,7 @@ German
 :size: http://7fw.de/download/wiki/de/dewiktionary_2018-10-04.size.txt
 :sha1: http://7fw.de/download/wiki/de/dewiktionary_2018-10-04.sha.txt
 :url: http://7fw.de/download/wiki/de/
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/wiki
 :note: files under download url could be newer than mentioned here
 
 French
@@ -667,9 +680,10 @@ Tamil
 :size: 0.54 GiB
 :sha1: in tawiktionary-20181012.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/tawiki/
-:note: LZMA2 compression, including external picture download, langlinks, geo-links
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeed at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-:note: provided by AardFeed at web.de
 
 :file: tawiktionary-20160526.lzma2.slob
 :size: 42MB
@@ -741,12 +755,14 @@ Wikibooks
 
 German
 ------
-:file: dewikibooks-20171109.slob
-:size: 73 MB
-:url: http://ftp.halifax.rwth-aachen.de/aarddict/
+:file: dewikibook-20190105.slob
+:size: 78 MB
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeed at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-:note: LZMA2 compression, external picture download
-:note: provided by AardFeed at web.de
+
 
 Italian
 -------
@@ -766,11 +782,13 @@ Wikiquote
 
 German
 ------
-:file: dewikiquote-20181107.slob
+:file: dewikiquote-20190120.slob
 :size: 8,4 MB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeed at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-:note: provided by AardFeed at web.de
 
 
 Italian
@@ -806,12 +824,13 @@ Wikivoyage
 English
 -------
 
-:file: enwikivoyage-20180203.slob
-:size: 114 MiB
+:file: enwikivoyage-20181115.slob
+:size: 115 MiB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
-:note: LZMA2 compression, including external picture download, langlinks, geo-links
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeed at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-:note: provided by AardFeed at web.de
 
 
 :name: enwikivoyage-20150822.slob
@@ -834,12 +853,15 @@ German
 ..
 ..
 
-:file: dewikivoyage-20180128.slob
-:size: 72,9 MB
-:url: http://ftp.halifax.rwth-aachen.de/aarddict/
+:file: dewikivoyage-20190105.slob
+:size: 73 MB
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-:torrent: magnet:?xt=urn:btih:6b7f2150a964f5f78822c3724c283ec19990d57a&dn=dewikivoyage-20180128.slob&tr=http%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.coppersurfer.tk%3a6969&tr=http%3a%2f%2ftracker.openbittorrent.com%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969&tr=http%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=http%3a%2f%2fopen.domnii.com%3a1337%2fannounce&tr=udp%3a%2f%2fopen.demonii.com%3a1337&tr=http%3a%2f%2fbigfoot1942.sektori.org%3a6969%2fannounce&ws=http%3a%2f%2fftp.halifax.rwth-aachen.de%2faarddict%2fdewiki%2fdewikivoyage-20180128.slob
-:note: LZMA2 compression, external picture download
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeed at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
 
 Italian
 ----------

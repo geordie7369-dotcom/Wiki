@@ -49,8 +49,9 @@ as
 .. _QBittorrent: http://qbittorrent.org/
 .. _Transmission: http://www.transmissionbt.com/
 
-Direct download using the browser with :url: content
-or rsync directly with eg. http://ftp.halifax.rwth-aachen.de/aarddict/ and the desired subfolder
+Easy is the direct download using the browser with the :url: content.
+You may use HTTP, FTP or rsync directly with eg. http://ftp.halifax.rwth-aachen.de/aarddict/ and the desired subfolder.
+On Android platform TotalCommander offers an addin for FTP with resume capability to copy the files directly to your device.
 
 
 WordNet

@@ -164,13 +164,15 @@ and can't read files larger than 4G.
 
 ..
 ..
+..
 
 
 :file: enwiki-20190110.slob
-:size: 17 GB in 5 files
+:size: 17 GB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
-:url: older version on http://aard.folly.io/enwiki20170601-vol/
 :note: magnet: on request only
+:note: enwikiYYYYMMDD-slob has all data in one file. 
+:note: enwikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G.
 :note: The non-splitted version is available in the same directory in the folder enwiki-yyyymmdd.slob. 
 :note: The *.vol version is identical with 4GB parts for FAT32 on devices not supporting larger file size.
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
@@ -209,6 +211,7 @@ German
 :size: 5,4 GiB
 :sha1: in dewiki-20190106.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
+:note: magnet: on request only
 :note: dewikiYYYYMMDD-slob has all data in one file. 
 :note: dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G. :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: The *.vol version is identical with 4GB parts for FAT32 on devices not supporting larger file size.

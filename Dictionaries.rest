@@ -1,4 +1,6 @@
-**These are dictionaries for** `Aard 2`_ **.  Dictionaries for the old Aard dictionary software are at** http://aarddict.org/1/
+**These are dictionaries for** `Aard 2`_ **.  
+
+Dictionaries for the old Aard dictionary software are at** http://aarddict.org/1/
 and you may check http://ftp.halifax.rwth-aachen.de/aarddict/zzOldVersions-aar/ as well.
 
 **Please report issues with dictionaries and downloads at** http://aarddict.org/forum
@@ -51,6 +53,7 @@ as
 
 Easy is the direct download using the browser with the :url: content.
 You may use HTTP, FTP or rsync directly with eg. http://ftp.halifax.rwth-aachen.de/aarddict/ and the desired subfolder.
+
 On Android platform TotalCommander offers an addin for FTP with resume capability to copy the files directly to your device.
 
 

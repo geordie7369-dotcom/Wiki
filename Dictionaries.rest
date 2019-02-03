@@ -216,7 +216,7 @@ German
 :size: 5,4 GiB
 :sha1: in dewiki-20190106.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
-:note: magnet: on request only
+:torrent: magnet:?xt=urn:btih:mmzhi62kj2qjgw4emlvrwu7yduksv444&dn=dewiki20190106-vol&xl=5750846321&fc=4
 :note: dewikiYYYYMMDD-slob has all data in one file. 
 :note: dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G. :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: The *.vol version is identical with 4GB parts for FAT32 on devices not supporting larger file size.

@@ -227,10 +227,10 @@ German
 
 Ukrainian
 ---------
-:file: ukwikipedia-20181124.lzma2.slob
-:size: 1.93 GiB
-:sha1: b6ab3b01446f632ac28b962795c20b0de226c0a3
-:url: https://drive.google.com/open?id=1D8tUH8JYE560f45agq_8XWMb2Mmkb4xX
+:file: ukwikipedia-20190505.lzma2.slob
+:size: 2.06 GiB
+:sha1: bbca3a6b2a1878e9e1fef1ef178b74806012563d
+:url: https://drive.google.com/open?id=170ebuZ-TvBi3HMGnqkbeTKJdmg6Oa_fK
 
 Russian
 -------
@@ -572,10 +572,10 @@ Greek
 
 Russian
 -------
-:file: ruwiktionary-20181118.lzma2.slob
-:size: 303 MiB
-:sha1: d44cfb1c7b5e0e78df5ddb87da1728c000743ce2
-:url: https://drive.google.com/open?id=1Pghgj85UnI_m6rT5GqAHge3DfBtGr250
+:file: ruwiktionary-20190419.lzma2.slob
+:size: 315 MiB
+:sha1: 7a3247f0b27d7a26b1b5774748bf6da105cd5790
+:url: https://drive.google.com/open?id=1jeznzA6wT2UQL-whqXo8CUV5WG87DnRV
 
 Korean
 ------

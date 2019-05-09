@@ -175,7 +175,7 @@ and can't read files larger than 4G.
 :file: enwiki-20190110.slob
 :size: 17 GB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
-:torrent: magnet:?xt=urn:btih:qvo4uvoegipbtjjos4svit4ofiwodz6r&dn=enwiki20190110-vol&xl=17156120455&fc=7
+:torrent: magnet:?xt=urn:btih:qvo4uvoegipbtjjos4svit4ofiwodz6r&dn=enwiki20190110-vol&xl=17156120455&fc=7&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
 :note: enwikiYYYYMMDD-slob has all data in one file. 
 :note: enwikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G.
 :note: The non-splitted version is available in the same directory in the folder enwiki-yyyymmdd.slob. 
@@ -332,6 +332,7 @@ French
 :size: http://7fw.de/download/wiki/fr/frwiki_2019-04-04_vol.slob/frwiki_2019-04-04_vol-02.size.txt
 :sha1: http://7fw.de/download/wiki/fr/frwiki_2019-04-04_vol.slob/frwiki_2019-04-04_vol-02.sha.txt   
 :url: http://7fw.de/download/wiki/
+:torrent 20190404: magnet:?xt=urn:btih:cvhproi4hcajpmdk6xvbxht43savx6bi&dn=frwiki_2019-04-04.slob&xl=6002174092&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
 :note: Splitted version for FAT32 (filesize max. 4 GB). Files under download url could be newer than mentioned here
 
 Chinese

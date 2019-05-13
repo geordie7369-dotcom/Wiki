@@ -292,10 +292,10 @@ Persian
 
 Belarusian
 ----------
-:file: bewikipedia-20181118.lzma2.slob
-:size: 283 MiB
-:sha1: 046319e6e5c37b7aa0bc295ebeab61fd4467889b
-:url: https://drive.google.com/open?id=1nLWY1rTcUuMri07Vm-RxDanPaZmzeh-X
+:file: bewikipedia-20190508.lzma2.slob
+:size: 306 MiB
+:sha1: f81a791567550281b339c4a56d86c09da920bf80
+:url: https://drive.google.com/open?id=1TbeKtUXddSNICfzn0XkRxekaf5fWATBh
 
 Spanish
 -------
@@ -816,10 +816,10 @@ Italian
 
 Russian
 -------
-:file: ruwikiquote-20181113.lzma2.slob
-:size: 37.7 MiB
-:sha1: 8d1d1b722637005a470c4145fadf119bd2eb52ca
-:url: https://drive.google.com/open?id=1Cv0UERbX-IogipHkZXhiN9NMFGSCkNbM
+:file: ruwikiquote-20190513.lzma2.slob
+:size: 39.2 MiB
+:sha1: 26a065001607725ebe86c62f7365f56bb10cb585
+:url: https://drive.google.com/open?id=1xU83NushV0pUJpw2Em8xqIBG6O1cwz8h
 
 English
 -------
@@ -915,10 +915,10 @@ Wikisource
 
 Russian
 -------
-:file: ruwikisource-20181116.lzma2.slob
-:size: 687 MiB
-:sha1: 22e46193939ecb134db91c2f386fb19eb2a9c8e8
-:url: https://drive.google.com/open?id=1n71_Um9TWj5L48WrPDcw5ZCiIAYDPKnB
+:file: ruwikisource-20190512.lzma2.slob
+:size: 724 MiB
+:sha1: 52bfb397a9a0e93459c7614cfde548c1b5864a2e
+:url: https://drive.google.com/open?id=1YPNmK97zh1CaP-p9SfC7kqt55FsQg9yt
 
 Italian
 -------

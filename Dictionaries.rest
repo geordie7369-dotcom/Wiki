@@ -172,10 +172,10 @@ and can't read files larger than 4G.
 ..
 
 
-:file: enwiki-20190110.slob
+:files: enwiki-20190607-vol-0?.slob
 :size: 17 GB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
-:torrent: magnet:?xt=urn:btih:qvo4uvoegipbtjjos4svit4ofiwodz6r&dn=enwiki20190110-vol&xl=17156120455&fc=7&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
+:torrent: magnet:?xt=urn:btih:t755jsjsc2qmonqhpfjrnnu3d2clb4zp&dn=enwiki20190607-vol&xl=17768891524&fc=7&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
 :note: enwikiYYYYMMDD-slob has all data in one file. 
 :note: enwikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G.
 :note: The non-splitted version is available in the same directory in the folder enwiki-yyyymmdd.slob. 

@@ -212,11 +212,10 @@ German
 ..
 ..
 
-:file: dewiki-20190504.slob
-:size: 5,47 GiB
-:sha1: in dewiki-20190504.slob.sha
+:files: dewiki-20190608
+:size: 5,90 GiB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
-:torrent 20190504: magnet:?xt=urn:btih:zerrkmsdbkolc6nuagilhdodcj575lq3&dn=dewiki20190504-vol&xl=5874918194&fc=4&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
+:torrent 20190608: magnet:?xt=urn:btih:3l4egbshyz2eoocq45hdbgsnmauurbn4&dn=dewiki20190608-vol&xl=5907540036&fc=3&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
 
 :note: dewikiYYYYMMDD-slob has all data in one file. 
 :note: dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G. :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.

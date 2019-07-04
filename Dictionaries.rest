@@ -600,10 +600,10 @@ Japanese
 
 Dutch
 ----------
-:file: nlwiktionary-20190111.slob
-:size: 138.9 MiB
-:sha1: af41c5d9a5f7708ade1f0dd846a3b3fd3cfc1928
-:url: magnet:?xt=urn:btih:c6ee25a3fff1ff1be3cddc83afc220d67c0ba2c3&dn=nlwiktionary-20190111.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
+:file: nlwiktionary-20190703.slob
+:size: 146.4 MiB
+:sha1: 6a81bbcd746fec427ba2151cc06409b5d7de6747
+:url: magnet:?xt=urn:btih:b8eecd308430227ce6596aa2136ae3b50b5f0390&dn=nlwiktionary-20190703.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
 
 ..
 

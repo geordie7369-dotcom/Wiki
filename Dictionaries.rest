@@ -130,9 +130,9 @@ Wikipedia
 
 Alemannic
 -------
-:file: alswiki-20190104.slob
-:size: 71 MB
-:sha1: in alswiki-20190104.slob.sha
+:file: alswiki-201906016slob
+:size: 72 MB
+:sha1: in alswiki-20190616.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/alswiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: The *.vol version is identical with 4GB parts for FAT32 on devices not supporting larger file size.
@@ -212,13 +212,12 @@ German
 ..
 ..
 
-:files: dewiki-20190608
+:files: dewiki-20190802
 :size: 5,90 GiB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
-:torrent 20190608: magnet:?xt=urn:btih:3l4egbshyz2eoocq45hdbgsnmauurbn4&dn=dewiki20190608-vol&xl=5907540036&fc=3&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
-
-:note: dewikiYYYYMMDD-slob has all data in one file. 
-:note: dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G. :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: dewikiYYYYMMDD-slob brings all data in one file. 
+:note: dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G. 
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: The *.vol version is identical with 4GB parts for FAT32 on devices not supporting larger file size.
 :note: Maintainer: AardFeed at web.de
 :note: Questions: https://groups.google.com/forum/#!forum/aarddict
@@ -263,9 +262,9 @@ and can't read files larger than 4G.
 Persian
 -------
 
-:file: fawiki-20181015.slob
-:size: 832 MiB
-:sha1: in fawiki-20181015.slob.sha
+:file: fawiki-20190703.slob
+:size: 907 MiB
+:sha1: in fawiki-20190703.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/fawiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: Maintainer: AardFeed at web.de
@@ -479,9 +478,9 @@ Indonesian
 
 Tamil
 -----
-:file: tawiki-20181010.slob
-:size: 212 MB
-:sha1: see tawiki-20181010.slob.sha1
+:file: tawiki-20190130.slob
+:size: 217 MB
+:sha1: see tawiki-20190130.slob.sha1
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/tawiki
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: Maintainer: AardFeed at web.de
@@ -500,9 +499,9 @@ Wiktionary
 
 English
 -------
-:file: en-wiktionary-20181110.slob
-:size: 1.2 GiB
-:sha1: in enwiktionary-20181110.slob.sha
+:file: enwiktionary-20190626.slob
+:size: 1.3 GiB
+:sha1: in enwiktionary-20190626.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: Maintainer: AardFeed at web.de
@@ -532,7 +531,7 @@ Simple English
 ..
 Arabic
 ------
-:file: arwiktionary-2010110.slob
+:file: arwiktionary-20190622.slob
 :size: 11 MB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/arwiki
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
@@ -770,8 +769,8 @@ Wikibooks
 
 German
 ------
-:file: dewikibook-20190105.slob
-:size: 78 MB
+:file: dewikibook-20190621.slob
+:size: 82 MB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: Maintainer: AardFeed at web.de
@@ -797,8 +796,8 @@ Wikiquote
 
 German
 ------
-:file: dewikiquote-20190120.slob
-:size: 8,4 MB
+:file: dewikiquote-20190625.slob
+:size: 8,5 MB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: Maintainer: AardFeed at web.de
@@ -839,8 +838,8 @@ Wikivoyage
 English
 -------
 
-:file: enwikivoyage-20181115.slob
-:size: 115 MiB
+:file: enwikivoyage-20190626.slob
+:size: 121 MiB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: Maintainer: AardFeed at web.de
@@ -868,8 +867,8 @@ German
 ..
 ..
 
-:file: dewikivoyage-20190105.slob
-:size: 73 MB
+:file: dewikivoyage-20190625.slob
+:size: 77 MB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
@@ -1063,8 +1062,15 @@ Koch-Wiki
 
 :file: kochwiki_2017-11-08.slob
 :url: http://7fw.de/download/wiki/
-:note: files under download url could be newer than mentioned here. The kochwiki is german.
+:note: files under download url could be newer than mentioned here. The kochwiki is in German.
 
+:file: kochwiki-20180831.slob
+:size: 13 MB
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 
 English-Tagalog Dictionary
 =========

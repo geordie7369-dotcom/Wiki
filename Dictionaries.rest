@@ -418,10 +418,10 @@ Polish
 
 Dutch
 -----
-:file: nlwiki-20190210.slob
-:size: 2.00 GiB
-:sha1: a83a675292675c0f6382d0c4e3273a3ceb34b549
-:url: magnet:?xt=urn:btih:fc507cb6f3c62a5ec4c782e39f385d1b6f59d98a&dn=nlwiki-20190210.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
+:file: nlwiki-20190809.slob
+:size: 2228837607
+:sha1: 0f8534df6273591346ba3db27616ec26aa27d6ef
+:url: magnet:?xt=urn:btih:8942f4159bfd26b70f783b7af68f4e2e22f30714&dn=nlwiki-20190809.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
 
 ..
 

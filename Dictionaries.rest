@@ -739,6 +739,12 @@ Hebrew
 
 Italian
 -------
+:file: itwiktionary-20190823.slob
+:size: 81.1 MB
+:url: https://mega.nz/#!IQJhWApZ!SQJJVOQJkkqtx6bkTNa025q7inhsMQ9T0p9H2zf54cY
+
+..
+
 :file: itwiktionary-20181126.slob
 :size: 71.0 MB
 :url: https://mega.nz/#!5IZ0gCSZ!pG_g82BEmyJ9nZ7n9_UsSnP5ypYZG_N6aKRLvUXeIE8

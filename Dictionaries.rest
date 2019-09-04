@@ -1072,7 +1072,7 @@ Koch-Wiki
 :url: http://7fw.de/download/wiki/
 :note: files under download url could be newer than mentioned here. The kochwiki is in German.
 
-:file: kochwiki-20180831.slob
+:file: kochwiki-20190903.slob
 :size: 13 MB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring

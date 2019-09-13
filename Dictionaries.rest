@@ -254,10 +254,10 @@ and can't read files larger than 4G.
 
 ..
 
-:file:	ruwikipedia-20180510.lzma2.slob
-:size:	4,3 GiB
-:sha1:	f83b23652eb87e0e09c50617e836dc272675ad86
-:url:	magnet:?xt=urn:btih:E1FECB5971B2920FE2B33770C2224173BC78367F&dn=ruwikipedia-20180510.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
+:file:	ruwikipedia-20181125.lzma2.slob
+:size:	4,51 GiB
+:sha1:	dfc7787d5574525dc5ed7aa701168f3b531b9658
+:url:	magnet:?xt=urn:btih:6F52B916E00F83E046528835468EBC47D375D0E7&dn=ruwikipedia-20181125.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
 
 Persian
 -------

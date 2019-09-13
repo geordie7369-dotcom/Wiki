@@ -232,10 +232,10 @@ Ukrainian
 
 Russian
 -------
-:file:	ruwikipedia-20181125.lzma2.slob
-:size:	4,51 GiB
-:sha1:	dfc7787d5574525dc5ed7aa701168f3b531b9658
-:url:	magnet:?xt=urn:btih:6F52B916E00F83E046528835468EBC47D375D0E7&dn=ruwikipedia-20181125.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
+:file:	ruwikipedia-20190816.lzma2.slob
+:size:	4,84 GiB
+:sha1:	c2cff03d001054b53a8d4ef8033d02b5127330f9
+:url:	magnet:?xt=urn:btih:C181165D0B17F2AE380B9B2893B0BAA6616F10A9&dn=ruwikipedia-20190816.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
 
 ..
 
@@ -244,13 +244,13 @@ Multi-volume Russian
 This is version for SD card users with devices that only support FAT32
 and can't read files larger than 4G.
 
-:file:	ru-m-wikipedia-org-20181125-vol-01.slob (file 1 of 2)
+:file:	ruwikipedia-20190816_split-01.slob (file 1 of 2)
 :size:	3,99 GiB
-:sha1:	49ffb134af2d272c32529d9c6f6dd43cdc5ec9d6
-:file:	ru-m-wikipedia-org-20181125-vol-02.slob (file 2 of 2)
-:size:	530 MiB
-:sha1:	1a30ef24b38123fe31c6c38c929478e5ac22e6b2
-:url:	magnet:?xt=urn:btih:C0B4DC22BCCCD65E1665E6251BD979C581AA8BF4&dn=ruwikipedia-20181125_split&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
+:sha1:	5054c06567ca61cc8db3d723ae78d0ded82a8279
+:file:	ruwikipedia-20190816_split-02.slob (file 2 of 2)
+:size:	867 MiB
+:sha1:	4cdd4c0502761e02a11f47531fd1074955e2e3a7
+:url:	magnet:?xt=urn:btih:8BB979B74A23E8FC83F6BE3F50116A40DB477AD5&dn=ruwikipedia-20190816_split&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
 
 ..
 

@@ -185,7 +185,7 @@ German
 :size: 5995369194
 :sha1: ec3ed2c31a6da9d1769f37132a4a37c2589cbce8  dewiki-20190901-vol.slob/dewiki-20190901-vol-01.slob
 :sha1: 202065ba5d4d69857520b7860642bb436a344b4d  dewiki-20190901-vol.slob/dewiki-20190901-vol-02.slob
-:url: magnet:?xt=urn:btih:of5wei4gy6jns2nicuzvjqzbpg5hu6ij&dn=dewiki20190901-vol&xl=5995369194&fc=4&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+:torrent: magnet:?xt=urn:btih:of5wei4gy6jns2nicuzvjqzbpg5hu6ij&dn=dewiki20190901-vol&xl=5995369194&fc=4&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 ..
 ..

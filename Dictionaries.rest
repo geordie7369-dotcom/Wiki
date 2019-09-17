@@ -144,16 +144,6 @@ Alemannic
 English
 -------
 
-:file: enwiki-20150406.slob
-:size: 12110875163
-:sha1: 349a3c1ae2570be98a419e07aebf351255b9bf1b
-:url: http://aard.folly.io/enwiki-20150406.slob
-:url: magnet:?xt=urn:btih:6e91b27436663d0d3ae1648d58760165885ed9a9&dn=enwiki-20150406.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
-
-..
-..
-..
-
 Multi-volume English
 ~~~~~~~~~~~~~~~~~~~~
 This is version for SD card users with devices that only support FAT32
@@ -204,10 +194,11 @@ Simple English
 
 German
 ------
-:file: dewiki-20140303.ext_img.lzma2.slob
-:size: 3569540077
-:sha1: a5c099425349db8cd12b299f9fabffd29891820a
-:url: magnet:?xt=urn:btih:9c21618ee0f56ef3b7164b35c2f464bdc41b1b85&dn=dewiki-20140303.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+:files: dewiki-20190901-vol
+:size: 5995369194
+:sha1: ec3ed2c31a6da9d1769f37132a4a37c2589cbce8  dewiki-20190901-vol.slob/dewiki-20190901-vol-01.slob
+:sha1: 202065ba5d4d69857520b7860642bb436a344b4d  dewiki-20190901-vol.slob/dewiki-20190901-vol-02.slob
+:url: magnet:?xt=urn:btih:of5wei4gy6jns2nicuzvjqzbpg5hu6ij&dn=dewiki20190901-vol&xl=5995369194&fc=4&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 ..
 ..

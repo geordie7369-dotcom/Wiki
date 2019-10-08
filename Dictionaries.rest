@@ -190,8 +190,8 @@ German
 ..
 ..
 
-:files: dewiki-20190802
-:size: 5,90 GiB
+:files: dewiki-20191005
+:size: 6,02 GiB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
 :note: dewikiYYYYMMDD-slob brings all data in one file. 
 :note: dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G. 

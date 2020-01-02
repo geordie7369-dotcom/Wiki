@@ -213,10 +213,10 @@ Ukrainian
 
 Russian
 -------
-:file:	ruwikipedia-20190816.lzma2.slob
-:size:	4,84 GiB
-:sha1:	c2cff03d001054b53a8d4ef8033d02b5127330f9
-:url:	magnet:?xt=urn:btih:C181165D0B17F2AE380B9B2893B0BAA6616F10A9&dn=ruwikipedia-20190816.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
+:file:	ruwikipedia-20191209.lzma2.slob
+:size:	4,96 GiB
+:sha1:	c0f3ba9be1560f0323c27580e51eeca445422f75
+:url:	magnet:?xt=urn:btih:681EEB0C186417A9A2DB7D57FB2411A38A4730B8&dn=ruwikipedia-20191209.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=http%3a%2f%2fretracker.hq.ertelecom.ru%2fannounce
 
 ..
 
@@ -225,20 +225,20 @@ Multi-volume Russian
 This is version for SD card users with devices that only support FAT32
 and can't read files larger than 4G.
 
-:file:	ruwikipedia-20190816_split-01.slob (file 1 of 2)
+:file:	ruwikipedia-20191209_split-01.slob (file 1 of 2)
 :size:	3,99 GiB
-:sha1:	5054c06567ca61cc8db3d723ae78d0ded82a8279
-:file:	ruwikipedia-20190816_split-02.slob (file 2 of 2)
-:size:	867 MiB
-:sha1:	4cdd4c0502761e02a11f47531fd1074955e2e3a7
-:url:	magnet:?xt=urn:btih:8BB979B74A23E8FC83F6BE3F50116A40DB477AD5&dn=ruwikipedia-20190816_split&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
+:sha1:	3364a18fe2ac134dff0b9bbf18372ae121ff1e16
+:file:	ruwikipedia-20191209_split-02.slob (file 2 of 2)
+:size:	984 MiB
+:sha1:	f3348bf22c6c938db6f48d241298d382033f9ee7
+:url:	magnet:?xt=urn:btih:AC9B7759E0C5A5CEDCF46DE873963C1EE8480A96&dn=ruwikipedia-20191209_split&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=http%3a%2f%2fretracker.hq.ertelecom.ru%2fannounce
 
 ..
 
-:file:	ruwikipedia-20181125.lzma2.slob
-:size:	4,51 GiB
-:sha1:	dfc7787d5574525dc5ed7aa701168f3b531b9658
-:url:	magnet:?xt=urn:btih:6F52B916E00F83E046528835468EBC47D375D0E7&dn=ruwikipedia-20181125.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
+:file:	ruwikipedia-20190816.lzma2.slob
+:size:	4,84 GiB
+:sha1:	c2cff03d001054b53a8d4ef8033d02b5127330f9
+:url:	magnet:?xt=urn:btih:C181165D0B17F2AE380B9B2893B0BAA6616F10A9&dn=ruwikipedia-20190816.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
 
 Persian
 -------
@@ -560,10 +560,10 @@ Greek
 
 Russian
 -------
-:file: ruwiktionary-20190419.lzma2.slob
-:size: 315 MiB
-:sha1: 7a3247f0b27d7a26b1b5774748bf6da105cd5790
-:url: https://drive.google.com/open?id=1jeznzA6wT2UQL-whqXo8CUV5WG87DnRV
+:file: ruwiktionary-20191205.lzma2.slob
+:size: 335 MiB
+:sha1: 2ed42b3c4022a7f1c72c703e104e37fd5c78244f
+:url: https://drive.google.com/open?id=10OOMZznViG5jBzWRUf-jCcONqTh_ZIEN
 
 Korean
 ------

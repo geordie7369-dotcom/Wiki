@@ -434,9 +434,9 @@ Greek
 
 Khmer (Cambodia)
 ------
-:file: kmwiki-20180402.slob
-:size: 24 MB
-:sha1: in kawiki-20180401.slob.sha
+:file: kmwiki-20200104.slob
+:size: 28.6 MB
+:sha1: in kawiki-20200104.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/kmwiki/
 :note: LZMA2 compression, including external picture download, langlinks, geo-links
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
@@ -512,7 +512,7 @@ Simple English
 ..
 Arabic
 ------
-:file: arwiktionary-20190622.slob
+:file: arwiktionary-20200103.slob
 :size: 11 MB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/arwiki
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
@@ -679,9 +679,9 @@ Sindhi
 
 Tamil
 -----
-:file: tawiktionary-20190202.slob
+:file: tawiktionary-20200104.slob
 :size: 0.54 GiB
-:sha1: in tawiktionary-20190202.slob.sha
+:sha1: in tawiktionary-20200104.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/tawiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: Maintainer: AardFeed at web.de

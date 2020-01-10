@@ -149,8 +149,8 @@ Multi-volume English
 This is version for SD card users with devices that only support FAT32
 and can't read files larger than 4G.
 
-:files: enwiki-20191107-vol-0?.slob
-:size: 17.2 GB
+:files: enwiki-20200105-vol-0?.slob
+:size: 17.4 GB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
 :note: I do appreciate the torrent generation. please contact Aardfeed at web.de to opimize the process. Or contact me on https://groups.google.com/forum/#!forum/aarddict
 :torrent: magnet:?xt=urn:btih:t755jsjsc2qmonqhpfjrnnu3d2clb4zp&dn=enwiki20190607-vol&xl=17768891524&fc=7&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce

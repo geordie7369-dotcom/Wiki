@@ -191,8 +191,8 @@ German
 ..
 ..
 
-:files: dewiki-20191115
-:size: 5.6 GiB
+:files: dewiki-20200124
+:size: 5.7 GiB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
 :torrent slob folder: magnet:?xt=urn:btih:2uyfubqkxratipetgjjceapnivclo7hc&dn=dewiki20191005-slob&xl=6016257607&fc=3&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce%3A80
 :torrent slob file: magnet:?xt=urn:btih:3jtqvkzqycfwdwbx4rc3jo66kcrkfykn&dn=dewiki-20191005.slob&xl=6016257346&fc=1&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce%3A80

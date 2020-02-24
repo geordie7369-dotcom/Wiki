@@ -216,7 +216,7 @@ Russian
 :file:	ruwikipedia-20191209.lzma2.slob
 :size:	4,96 GiB
 :sha1:	c0f3ba9be1560f0323c27580e51eeca445422f75
-:url: https://drive.google.com/open?id=1jWcVgalOzN9rQ-ts_--RD9yZZuHdXGhr
+:url: https://drive.google.com/open?id=1O5f_m8qrz-NnrPbH3SSsjuQvORi-PJfl
 :url: magnet:?xt=urn:btih:681EEB0C186417A9A2DB7D57FB2411A38A4730B8&dn=ruwikipedia-20191209.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=http%3a%2f%2fretracker.hq.ertelecom.ru%2fannounce
 
 ..

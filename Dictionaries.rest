@@ -522,10 +522,10 @@ German
 
 French
 ------
-:file: frwiktionary_2020-05-15.slob
-:size: http://7fw.de/download/wiki/fr/frwiktionary_2020-05-15.size.txt
-:sha1: http://7fw.de/download/wiki/fr/frwiktionary_2020-05-15.sha.txt 
-:url:  http://7fw.de/download/wiki/
+:file: frwiktionary_2020-05-24.slob
+:size: http://7fw.de/download/wiki/fr/frwiktionary_2020-05-24.size.txt
+:sha1: http://7fw.de/download/wiki/fr/frwiktionary_2020-05-24.sha.txt 
+:url:  http://7fw.de/download/wiki/fr/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: files under download url could be newer than mentioned here
 

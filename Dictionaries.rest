@@ -289,12 +289,9 @@ French
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: splitted files for FAT32 are there too. All files under download url could be newer than mentioned here, as they are updated automatically, not like this wiki here.
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-
+:torrent: magnet:?xt=urn:btih:ptuuarubhu4vbrvcto653gp7vw72lqvi&dn=frwiki20200524-vol&xl=6705351536&fc=6&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
 ..
-
-:torrent: magnet:?xt=urn:btih:cvhproi4hcajpmdk6xvbxht43savx6bi&dn=frwiki_2019-04-04.slob&xl=6002174092&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
-:note: Splitted version for FAT32 (filesize max. 4 GB). Files under download url could be newer than mentioned here
 
 Chinese
 -------

@@ -130,9 +130,9 @@ Wikipedia
 
 Alemannic
 -------
-:file: alswiki-20191201.slob
-:size: 72 MB
-:sha1: in alswiki-20191201.slob.sha
+:file: alswiki-20200418.slob
+:size: 76 MB
+:sha1: in alswiki-20200418.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/alswiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: The *.vol version is identical with 4GB parts for FAT32 on devices not supporting larger file size.
@@ -149,8 +149,8 @@ Multi-volume English
 This is version for SD card users with devices that only support FAT32
 and can't read files larger than 4G.
 
-:files: enwiki-20200105-vol-0?.slob
-:size: 17.4 GB
+:files: enwiki-20200529-vol-0?.slob
+:size: 18.1 GB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
 :note: I do appreciate the torrent generation. please contact Aardfeed at web.de to opimize the process. Or contact me on https://groups.google.com/forum/#!forum/aarddict
 :torrent: magnet:?xt=urn:btih:beiv5e66idin7j2qws56pdjtbyxf5msm&dn=enwiki20200105-vol&xl=18720589397&fc=7&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
@@ -182,7 +182,7 @@ Simple English
 
 German
 ------
-:files: dewiki-20200513
+:files: dewiki-20200604*
 :size: 5.7 GiB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
 :torrent: magnet:?xt=urn:btih:2mmgb4zyc7hmcfyajfar2p76g5oyf7gy&dn=dewiki20200513-vol&xl=6262715770&fc=4&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
@@ -234,9 +234,9 @@ and can't read files larger than 4G.
 Persian
 -------
 
-:file: fawiki-20191124.slob
-:size: 930 MiB
-:sha1: in fawiki-20190703.slob.sha
+:file: fawiki-20200412.slob
+:size: 960 MiB
+:sha1: in fawiki-20200412.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/fawiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: Maintainer: AardFeed at web.de

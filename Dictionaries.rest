@@ -316,10 +316,24 @@ Portuguese
 
 Japanese
 --------
-:file: jawiki-20141214.ext_img.lzma2.slob
-:size: 2829495415
-:sha1: c018a1079961afa348ee8b9ea15cbf734506f44a
-:url: magnet:?xt=urn:btih:3ba459a7773cfde663ccdeb8a72d20c88d7e90d5&dn=jawiki-20141214.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+:file: jawiki-20200529.slob
+:size: 4435083593
+:md5: b392c056aabbd0201fac5d760bd632ab
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/jawiki/jawiki-20200529.slob
+
+..
+
+:file: jawiki-20200529-vol-01.slob
+:size: 4294605368
+:md5: 47988d326833552da38ef4a84793be5c
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/jawiki/jawiki-20200529-vol-01.slob
+
+..
+
+:file: jawiki-20200529-vol-02.slob
+:size: 140481247
+:md5: 3c6587e73f06d6f1edf29d70e6fc4b45
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/jawiki/jawiki-20200529-vol-02.slob
 
 Arabic
 ------
@@ -379,6 +393,14 @@ Polish
 
 Dutch
 -----
+
+:file: nlwiki-20200602.slob
+:size: 2232600771
+:md5: 1d204da795957ae701df17ddf4026b7e
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/nlwiki/nlwiki-20200602.slob
+
+..
+
 :file: nlwiki-20190809.slob
 :size: 2228837607
 :sha1: 0f8534df6273591346ba3db27616ec26aa27d6ef

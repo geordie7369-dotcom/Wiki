@@ -482,9 +482,9 @@ Wiktionary
 
 English
 -------
-:file: enwiktionary-20190626.slob
-:size: 1.3 GiB
-:sha1: in enwiktionary-20190626.slob.sha
+:file: enwiktionary-20200420.slob
+:size: 1.4 GiB
+:sha1: in enwiktionary-20200420.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: Maintainer: AardFeed at web.de

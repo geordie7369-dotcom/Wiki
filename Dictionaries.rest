@@ -153,7 +153,7 @@ and can't read files larger than 4G.
 :size: 18.1 GB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
 :note: I do appreciate the torrent generation. please contact Aardfeed at web.de to opimize the process. Or contact me on https://groups.google.com/forum/#!forum/aarddict
-:torrent: magnet:?xt=urn:btih:beiv5e66idin7j2qws56pdjtbyxf5msm&dn=enwiki20200105-vol&xl=18720589397&fc=7&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent: magnet:?xt=urn:btih:ufi555hse5r2gqggejzuheprhxcyjhwg&dn=enwiki20200530-vol&xl=19476270523&fc=7&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 :note: enwikiYYYYMMDD-slob has all data in one file. 
 :note: enwikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G.
 :note: The non-splitted version is available in the same directory in the folder enwiki-yyyymmdd.slob. 

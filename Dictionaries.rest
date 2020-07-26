@@ -555,10 +555,10 @@ Portuguese
 
 Greek
 -----
-:file: elwiktionary-20190513.slob
-:size: 99915600
-:sha1: a85d5dc7bba95ac38823a346cee9e5c197828907
-:url: https://drive.google.com/open?id=1qzsJEwpF1WoHLw0oabg-XlUQW8Nr18Er
+:file: elwiktionary-20200725.slob
+:size: 163095930
+:sha1: e266f1576d342f878f998e6ee94b06bce606bb75
+:url: https://drive.google.com/file/d/1xIEnpr3t0LCJCqBHAV8EtpUxTTlixXXc/view?usp=sharing
 
 Russian
 -------

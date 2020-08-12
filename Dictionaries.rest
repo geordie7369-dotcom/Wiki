@@ -234,8 +234,8 @@ and can't read files larger than 4G.
 Persian
 -------
 
-:file: fawiki-20200412.slob
-:size: 960 MiB
+:file: fawiki-20200801.slob
+:size: 980 MiB
 :sha1: in fawiki-20200412.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/fawiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.

@@ -236,7 +236,7 @@ Persian
 
 :file: fawiki-20200801.slob
 :size: 980 MiB
-:sha1: in fawiki-20200412.slob.sha
+:sha1: in fawiki-20200801.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/fawiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: Maintainer: AardFeed at web.de

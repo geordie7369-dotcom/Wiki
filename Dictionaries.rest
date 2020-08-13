@@ -196,10 +196,10 @@ German
 
 Ukrainian
 ---------
-:file: ukwikipedia-20190505.lzma2.slob
-:size: 2.06 GiB
-:sha1: bbca3a6b2a1878e9e1fef1ef178b74806012563d
-:url: https://drive.google.com/open?id=170ebuZ-TvBi3HMGnqkbeTKJdmg6Oa_fK
+:file: ukwikipedia-20200727.lzma2.slob
+:size: 2.51 GiB
+:sha1: 0dae47c76dada09085ba4f9b528acb73dc6bb792
+:url: https://drive.google.com/file/d/1lDyIY1ljcIbneq6vxyPej42pE7UXOFIu/view?usp=sharing
 
 Russian
 -------
@@ -261,10 +261,10 @@ Persian
 
 Belarusian
 ----------
-:file: bewikipedia-20190508.lzma2.slob
-:size: 306 MiB
-:sha1: f81a791567550281b339c4a56d86c09da920bf80
-:url: https://drive.google.com/open?id=1TbeKtUXddSNICfzn0XkRxekaf5fWATBh
+:file: bewikipedia-20200719.lzma2.slob
+:size: 350 MiB
+:sha1: 0b67d960e55c426baf7a078906ed149aeafaa09a
+:url: https://drive.google.com/file/d/1OqWvTqZU47i3wo8-FBpdqzfRHjY7Ibbu/view?usp=sharing
 
 Spanish
 -------
@@ -784,10 +784,10 @@ Italian
 
 Russian
 -------
-:file: ruwikibooks-20180512.lzma2.slob
-:size: 14.7 MiB
-:sha1: 08f51f6d02537e4b290eca0bff235bcbf08736e3
-:url: https://drive.google.com/open?id=1954PRiLcZwE0v91IjF1tOSwm-PzRv2MI
+:file: ruwikibooks-20200724.lzma2.slob
+:size: 17.7 MiB
+:sha1: e05df53a0dd34896d4098338c33c3a99d9911f52
+:url: https://drive.google.com/file/d/1PqD1dQucLX5AcsCOKi4XEl6zi5Lh1MFB/view?usp=sharing
 
 Wikiquote
 =========
@@ -811,10 +811,10 @@ Italian
 
 Russian
 -------
-:file: ruwikiquote-20190513.lzma2.slob
-:size: 39.2 MiB
-:sha1: 26a065001607725ebe86c62f7365f56bb10cb585
-:url: https://drive.google.com/open?id=1xU83NushV0pUJpw2Em8xqIBG6O1cwz8h
+:file: ruwikiquote-20200721.lzma2.slob
+:size: 47.6 MiB
+:sha1: 91ee118a18252d05900719451b172f12bc0383be
+:url: https://drive.google.com/file/d/1I7BxoYvLQL-hJFKboC8FqkM-2VstUvf5/view?usp=sharing
 
 English
 -------
@@ -899,10 +899,10 @@ Wikinews
 
 Russian
 -------
-:file: ruwikinews-20181113.lzma2.slob
-:size: 80.1 MiB
-:sha1: 693963d76a41131b5c4632490a2cc1a6baa96801
-:url: https://drive.google.com/open?id=11Iyn7-_qINQqdFGmHDF_cQDzQEbJlbE9
+:file: ruwikinews-20200724.lzma2.slob
+:size: 292 MiB
+:sha1: 25728b31fb19296bfc3a55be7cb09d01f8bde379
+:url: https://drive.google.com/file/d/1C6OFePOjw75KgmsYBHhUqAZlbDQxb6l7/view?usp=sharing
 
 
 Wikisource
@@ -987,10 +987,10 @@ Wikispecies
 Lurkmore
 ========
 
-:file: lurkmore-to-20181119.lzma2.slob
-:size: 100 MiB
-:sha1: 48f7aee18e5c152a5370ce831d4851fc96f20a45
-:url: https://drive.google.com/open?id=1uff4E__OoxoGciN08IZ3jas9i12YqTqz
+:file: lurkmore-to-20200725.lzma2.slob
+:size: 104 MiB
+:sha1: cd77a792623ef1e1d845980485bf0481b21d6971
+:url: https://drive.google.com/file/d/12ehpFoG7wUvlZlgGkaR58bq8KrPPjMjg/view?usp=sharing
 
 imfdb.org (the Internet Movie Firearms Database)
 ========
@@ -1020,10 +1020,10 @@ Russian
 Wikihow
 ========
 
-:file: ru-wikihow-com-20181118.lzma2.slob
-:size: 144 MiB
-:sha1: e485df8c3c9fe1aecfd22d20f32008bed1d3294e
-:url: https://drive.google.com/open?id=1_qWXzcKxMOylyY1ZI9pm-vxKrrn8SJSU
+:file: ru-wikihow-com-20200724.lzma2.slob
+:size: 158 MiB
+:sha1: 9d3f2fa4814647982afeacc2fef8d0e7532ed8ba
+:url: https://drive.google.com/file/d/1zrLPgOR_PjANbMRv7iTu_fJBKdWd8v4n/view?usp=sharing
 
 Uncyclopedia
 ============

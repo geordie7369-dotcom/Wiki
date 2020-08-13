@@ -506,10 +506,10 @@ English
 
 Simple English
 --------------
-:file: simple-wiktionary-org-20181118.lzma2.slob
-:size: 4.58 MiB
-:sha1: 017b2a86447b9e4e7aafd0400746ca23d0fddf47
-:url: https://drive.google.com/open?id=1L0Vvbunw7uc8QYJ13nhJhY_MeTUpADhx
+:file: simple-wiktionary-org-20200727.lzma2.slob
+:size: 5.42 MiB
+:sha1: f49ab9bb5462817f36999cf7fb73a70ed044610a
+:url: https://drive.google.com/file/d/14gdYLVwvq1cyirIxUvQNuUULWAapC0g6/view?usp=sharing
 
 ..
 Arabic
@@ -562,10 +562,10 @@ Greek
 
 Russian
 -------
-:file: ruwiktionary-20191205.lzma2.slob
-:size: 335 MiB
-:sha1: 2ed42b3c4022a7f1c72c703e104e37fd5c78244f
-:url: https://drive.google.com/open?id=10OOMZznViG5jBzWRUf-jCcONqTh_ZIEN
+:file: ruwiktionary-20200505.lzma2.slob
+:size: 355 MiB
+:sha1: 49bd058e5f739bd5b6fb5806c0d1e9b68e035dfe
+:url: https://drive.google.com/file/d/1PnFIe6sDPA2h-I_jM57sFewKYsoA01_L/view?usp=sharing
 
 Korean
 ------
@@ -825,10 +825,10 @@ English
 
 Simple English
 --------------
-:file: simple-wikiquote-org-20181119.lzma2.slob
+:file: simple-wikiquote-org-20200727.lzma2.slob
 :size: 750 kiB
-:sha1: a9d403b0874a92aa64a1b40a095cbcb649665a7e
-:url: https://drive.google.com/open?id=1TTVHCRX3cu_vuENGWXnRYifOqTlX6kS3
+:sha1: aca2f4e0d98579e14bc9b41e846b780c3a04541b
+:url: https://drive.google.com/file/d/1o1X5CFd7XcVsmQNBvAFAneroI8M-EiyK/view?usp=sharing
 
 Wikivoyage
 ==========
@@ -890,9 +890,9 @@ Portuguese
 Russian
 -------
 :file: ruwikivoyage-20181118.lzma2.slob
-:size: 39.9 MiB
-:sha1: 8f05e6a04f168c0df20b092852ddf4daf2f5f9f3
-:url: https://drive.google.com/open?id=162sklbbJVO1jekPLftB9D1ddNRgrhb4D
+:size: 48.3 MiB
+:sha1: 3f70a2bc83413a8aac0d93b8745e2127b2cff54c
+:url: https://drive.google.com/file/d/1dDnrsccCTrfAppfiWuZ_jpBgemgnjf7I/view?usp=sharing
 
 Wikinews
 ========
@@ -910,10 +910,10 @@ Wikisource
 
 Russian
 -------
-:file: ruwikisource-20190512.lzma2.slob
-:size: 724 MiB
-:sha1: 52bfb397a9a0e93459c7614cfde548c1b5864a2e
-:url: https://drive.google.com/open?id=1YPNmK97zh1CaP-p9SfC7kqt55FsQg9yt
+:file: ruwikisource-20200721.lzma2.slob
+:size: 775 MiB
+:sha1: 22e9385a3df80b8b6cae49f764f0e8b612355924
+:url: https://drive.google.com/file/d/1D3kGKt1-1MGWQXRIj2o833lXX6FOur-R/view?usp=sharing
 
 Italian
 -------
@@ -941,10 +941,10 @@ Italian
 
 Russian
 -------
-:file: ruwikiversity-20181119.lzma2.slob
-:size: 8.75 MiB
-:sha1: b55ed684c14ee4bc69cdc2379ea623d66e4746e5
-:url: https://drive.google.com/open?id=1pLQZlT7c4obQIdYDrQwZThCAyZbZEJ3U
+:file: ruwikiversity-20200728.lzma2.slob
+:size: 8.69 MiB
+:sha1: 654022326a507342909840199f8f5daffe8826f9
+:url: https://drive.google.com/file/d/1F08GDy-SWgIq2DKzY6xbG6UTJ3IthGst/view?usp=sharing
 
 Hitchwiki
 =========
@@ -971,18 +971,18 @@ German
 Wikispecies
 ===========
 
+:file: species-wikimedia-org-20200731.lzma2.slob
+:size: 246 MB
+:sha1: ba64e916fb87a51671649d624ecd92e88959b1f5
+:url: https://drive.google.com/file/d/1DQvV-IKACbFpV99hJyty7b751106mM89/view?usp=sharing
+
+..
+
 :file: specieswiki-20170212-lzma.slob
 :size: 151.5 MB
 :sha1: b24ce5fc7b792604e0910208ad18914b5901f419
 :sha256: 268e3c1b9d9ad03e035183f2960143d3b65ac62c38b2fec82c5558ee9e2e51ae
 :url: https://mega.nz/#!wokEHThK!C_lNmbTF_zMpnDsMJ6kadQGZ0tGalNJLgqhic83OZXA
-
-..
-
-:file: wikispecies-20141231.slob
-:size: 118058913
-:sha1: 0f122417a4ebd08a84875c08cb834a35d97be200
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8dGxvMW1IZ1NoWms/view?usp=sharing
 
 Lurkmore
 ========
@@ -996,26 +996,26 @@ imfdb.org (the Internet Movie Firearms Database)
 ========
 
 :file: www-imfdb-org-20181116.lzma2.slob
-:size: 36.2 MiB
-:sha1: d5b4a9354a12a7c3de9d11be93b2f0969ce9789b
-:url: https://drive.google.com/open?id=1p6IDyGZEoJp6J2LZ0caAClSQxWX6fcaK
+:size: 41.2 MiB
+:sha1: 300c379197df054a0385325e5cf50f13d10e3e80
+:url: https://drive.google.com/file/d/1O0s28GmUMFp0QSNDuYhPtJtJlM4WS9Fn/view?usp=sharing
 
 cppreference.com (C++ reference)
 =========
 
 English
 -------
-:file: encppreferencecom-20181120.lzma2.slob
-:size: 6.03 MB
-:sha1: e85dc08111845f9fd7e343ad8645501802242e0e
-:url: https://drive.google.com/open?id=1VNNBEFUe7wHcXyK2udTEu2mKsGZwlZXZ
+:file: encppreferencecom-20200724.lzma2.slob
+:size: 6.96 MB
+:sha1: 8ed9d3e5cb1829b0ebc3d1ac43d07279fdad6521
+:url: https://drive.google.com/file/d/1R0a36vuMFlgBdInALpPI1MGpn-RUcknz/view?usp=sharing
 
 Russian
 -------
-:file: rucppreferencecom-20181120.lzma2.slob
-:size: 4.09 MB
-:sha1: f89464113c158de03d90f3848251f04c5603671b
-:url: https://drive.google.com/open?id=1eFYjcsGITb-x8bHstiNDGAgHO9lxLUOz
+:file: rucppreferencecom-20200724.lzma2.slob
+:size: 4.24 MB
+:sha1: d4e9fd39bd4fcbbdcd3480a5fbc5aedea070e2f6
+:url: https://drive.google.com/file/d/1Pq5pFo5JPdjnmW7l5AmyD67IIG0125tp/view?usp=sharing
 
 Wikihow
 ========

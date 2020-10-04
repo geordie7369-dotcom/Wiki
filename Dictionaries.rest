@@ -379,11 +379,10 @@ Italian
 
 Polish
 ------
-
-:file: plwiki-20190716.slob
-:size: 3204787089
-:sha1: 80e9f040811da54df016109b3b0666e76d9e31db
-:url: magnet:?xt=urn:btih:107f60b57b2dc926b85f6d07b32d984a8222beb3&dn=plwiki-20190716.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
+:file: plwiki-20201002.slob
+:size: 3501164221
+:sha1: 057152835ed08f452f99dd8c20f2344512706308
+:url: magnet:?xt=urn:btih:ac25dca746b01c816ed8f74558716efe9156918a&dn=plwiki-20201002.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
 
 ..
 

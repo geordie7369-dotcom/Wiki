@@ -589,10 +589,10 @@ Japanese
 
 Dutch
 ----------
-:file: nlwiktionary-20190703.slob
-:size: 146.4 MiB
-:sha1: 6a81bbcd746fec427ba2151cc06409b5d7de6747
-:url: magnet:?xt=urn:btih:b8eecd308430227ce6596aa2136ae3b50b5f0390&dn=nlwiktionary-20190703.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
+:file: nlwiktionary-20201009.slob
+:size: 176557571
+:sha1: eb1a6e9e2d8020e01cc26ed3c27d8e302a47ef0f
+:url: magnet:?xt=urn:btih:ea0e702a2d605f27a10c36d9c972cf287ae1480a&dn=nlwiktionary-20201009.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
 
 ..
 

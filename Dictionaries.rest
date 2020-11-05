@@ -149,11 +149,10 @@ Multi-volume English
 This is version for SD card users with devices that only support FAT32
 and can't read files larger than 4G.
 
-:files: enwiki-20200905-vol-0?.slob
-:size: 17.4 GB
+:files: enwiki-20201027*
+:size: 17.6 GB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
-:note: I do appreciate the torrent generation. please contact Aardfeed at web.de to opimize the process. Or contact me on https://groups.google.com/forum/#!forum/aarddict
-:torrent: magnet:?xt=urn:btih:aarpyun6jxdbg22lhn5g5bahg3ag4fnv&dn=enwiki20200905-vol&xl=18714380404&fc=7&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent: magnet:?xt=urn:btih:3w34v3w2zco2ejtyzrydrhrz2qtfx36i&dn=enwiki20201027-vol&xl=18984988572&fc=7&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 :note: enwikiYYYYMMDD-slob has all data in one file. 
 :note: enwikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G.
 :note: The non-splitted version is available in the same directory in the folder enwiki-yyyymmdd.slob. 

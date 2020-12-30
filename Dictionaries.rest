@@ -284,9 +284,9 @@ Spanish
 
 French
 ------
-:file: frwiki_2020-11-28.slob
-:size: http://7fw.de/download/wiki/fr/frwiki_2020-11-28.size.txt
-:sha1: http://7fw.de/download/wiki/fr/frwiki_2020-11-28.sha.txt
+:file: frwiki_2020-12-29.slob
+:size: http://7fw.de/download/wiki/fr/frwiki_2020-12-29.size.txt
+:sha1: http://7fw.de/download/wiki/fr/frwiki_2020-12-29.sha.txt
 :url: http://7fw.de/download/wiki/fr/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: splitted files for FAT32 are there too. All files under download url could be newer than mentioned here, as they are updated automatically, not like this wiki here.
@@ -537,9 +537,9 @@ German
 
 French
 ------
-:file: frwiktionary_2020-11-28.slob
-:size: http://7fw.de/download/wiki/fr/frwiktionary_2020-11-28.size.txt
-:sha1: http://7fw.de/download/wiki/fr/frwiktionary_2020-11-28.sha.txt 
+:file: frwiktionary_2020-12-29.slob
+:size: http://7fw.de/download/wiki/fr/frwiktionary_2020-12-29.size.txt
+:sha1: http://7fw.de/download/wiki/fr/frwiktionary_2020-12-29.sha.txt 
 :url:  http://7fw.de/download/wiki/fr/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: files under download url could be newer than mentioned here

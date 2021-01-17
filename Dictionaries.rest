@@ -627,6 +627,11 @@ Hindi
 :sha1: 37162fc1f937bc8e01d8bdbcfa6b26efabdbfefa
 :url: https://goo.gl/EsWJb4
 
+:file: hindiwiki_2021-01-16.slob
+:size: 43671109 Bytes
+:sha1: e4fc125bf974f89e100a9ada1a4d6b311f13dad8
+:url: https://7fw.de/download/wiki/hi/hindiwiki_2021-01-16.slob
+
 Kannada
 -------
 :file: knwiktionary-20160526.lzma2.slob
@@ -640,6 +645,11 @@ Malayalam
 :size: 16MB
 :sha1: 4ff6a4ec140b20e722a62d4c9e9d746e6ecbbd71
 :url: https://goo.gl/9sME7W
+
+:file: 2021-01-16_malayalamwiki.slob
+:size: 15971158 Bytes
+:sha1: 6ebfc83a071c4fbc603003a51ed5054eb96aeb6b
+:url: https://7fw.de/download/wiki/ml/2021-01-16_malayalamwiki.slob
 
 Marathi
 ----------

@@ -528,9 +528,9 @@ Arabic
 
 German
 ------
-:file: dewiktionary_2019-04-04.slob
-:size: http://7fw.de/download/wiki/de/dewiktionary_2019-04-04.size.txt
-:sha1: http://7fw.de/download/wiki/de/dewiktionary_2019-04-04.sha.txt
+:file: dewiktionary_2021-01-25.slob
+:size: http://7fw.de/download/wiki/de/dewiktionary_2021-01-25.size.txt
+:sha1: http://7fw.de/download/wiki/de/dewiktionary_2021-01-25.sha.txt
 :url: http://7fw.de/download/wiki/de/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
 :note: files under download url could be newer than mentioned here

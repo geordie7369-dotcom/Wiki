@@ -1061,6 +1061,12 @@ The Collaborative International Dictionary of English V0.51
 :sha1: ec2188ba2747234a56b7b247e64c876ce3907c65
 :url: https://drive.google.com/file/d/0By20YRvn1kWxdHNibmdZRmRTcTQ/view?usp=sharing
 
+:file: gcide-0.52.slob
+:size: 39875428
+:note: This is an updated version, converted from a v0.52 dictd package from AUR https://aur.archlinux.org/packages/dict-gcide/ by using pyglossary. Although it contains latest contents, it does not look as beautiful as the above v0.51 one, which is prefered for most people.
+:sha1: a2f9a202bcb3477b40a5392d0a2dca0fe391ee98
+:url: https://drive.google.com/file/d/1sDNXGv6AZVpjFVvqO3v_14BJUc-QpCRW/view?usp=sharing
+
 
 The Jargon File
 ===============

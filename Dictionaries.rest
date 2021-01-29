@@ -1106,3 +1106,12 @@ File                               Size     URL
 English-Tagalog_Calderon1915.slob  745.18kB https://drive.google.com/open?id=0B5OqJWq3HuDeUURLcnpvS1dfNGc
 Tagalog-English_Calderon1915.slob  582.85kB https://drive.google.com/open?id=0B5OqJWq3HuDeZ2k3b0ZJUVcwX1k
 =================================  ======== =============================================================
+
+CC-CEDICT Chinese-English dictionary
+===========================================================
+
+:file: cedict.slob
+:size: 21134808
+:sha1: 2d8919781f5296ef4aa395efd5f8f482059a65c2
+:date: 2021-01-29
+:url: https://drive.google.com/file/d/1fGtsguzjXbaglKMe6WiriSPiMb7BVgkg/view?usp=sharing

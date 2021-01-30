@@ -965,27 +965,48 @@ Russian
 :sha1: 654022326a507342909840199f8f5daffe8826f9
 :url: https://drive.google.com/file/d/1F08GDy-SWgIq2DKzY6xbG6UTJ3IthGst/view?usp=sharing
 
-Hitchwiki
+Hitchwiki, Nomadwiki and Trashwiki
 =========
 
-English
+As of now, all these wikis are available every semester in slob at <https://mashi.neocities.org/hitchwiki.html>.
+
+Hitchwiki
 -------
+:file: hitchwiki-org-en-20210130.slob
+:size: 5.4 MB
+:url: https://drive.infomaniak.com/app/share/170550/73bfa9fd-0d07-442e-bb94-2eef5bd0ad0f/preview/unknown/13
+
+..
+
 :file: hitchwiki-en-20181205.slob
 :size: 4.8 MB
 :url: https://mega.nz/#!EVRxVA7D!P46HAP52xsvYLvJFAbq57IkqsTAaiCPuKJGrPXGtnbw
 
-..
 ..
 
 :file: hitchwiki-org-en-20141201.slob
 :size: 4.1 MB
 :url: https://mega.co.nz/#!rI4kRb6b!HF2N54vr5r0tBxkm1_q57LfKpdhRBZCZqn3l3NPUHsw
 
-German
--------
+..
+
 :file: hitchwiki-org-de-20141201.slob
 :size: 1.6 MB
 :url: https://mega.co.nz/#!jBpHzQhR!vwNPpB7E1aXLyQEzHXLVPYemY1HnUCwOd34tAyOLZ9Q
+
+Trashwiki
+-------
+
+:file: trashwiki-org-20210130.slob
+:size: 1.6 MB
+:url: https://drive.infomaniak.com/app/share/170550/73bfa9fd-0d07-442e-bb94-2eef5bd0ad0f/preview/unknown/15
+
+Nomadwiki
+-------
+
+:file: nomadwiki-org-20210130.slob
+:size: 1.8 MB
+:url: https://drive.infomaniak.com/app/share/170550/73bfa9fd-0d07-442e-bb94-2eef5bd0ad0f/preview/unknown/14
 
 Wikispecies
 ===========

@@ -1120,7 +1120,7 @@ CC-CEDICT Chinese-English dictionary
 ECDICT English-Chinese dictionary
 ===========================================================
 
-:file: ecdict.slob
+:file: ecdict-ultimate.slob
 :size: 297468332
 :sha1: 5bfa3d214ba9c4f4030aa9c12870cc1c86176a88
 :date: 2021-01-30

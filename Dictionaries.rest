@@ -1076,6 +1076,12 @@ The Jargon File
 :sha1: 2c4800dfc9bd4b26bd626af7ae57be2d27c3fb66
 :url: https://drive.google.com/file/d/0By20YRvn1kWxNzM1MXM0S2RlOFU/view?usp=sharing
 
+:file: jargon-4.4.7-3.slob
+:size: 684040
+:sha1: 9756a9019aecf5330ee30638f85e3c888f41fe6b
+:note: This version is converted from dict-jargon v4.4.7-3.1 deb package by using pyglossary, and its content styles are a bit more polished than the above one.
+:url: https://drive.google.com/file/d/1KrsdRLweeR1wfhzDLpj7fmw9e3R-j5y-/view?usp=sharing
+
 Koch-Wiki
 =========
 :file: kochwiki-20151010.slob

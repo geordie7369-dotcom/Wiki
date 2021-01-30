@@ -1115,3 +1115,14 @@ CC-CEDICT Chinese-English dictionary
 :sha1: 2d8919781f5296ef4aa395efd5f8f482059a65c2
 :date: 2021-01-29
 :url: https://drive.google.com/file/d/1fGtsguzjXbaglKMe6WiriSPiMb7BVgkg/view?usp=sharing
+
+
+ECDICT English-Chinese dictionary
+===========================================================
+
+:file: ecdict.slob
+:size: 297468332
+:sha1: 5bfa3d214ba9c4f4030aa9c12870cc1c86176a88
+:date: 2021-01-30
+:site: https://github.com/skywind3000/ECDICT and https://github.com/skywind3000/ECDICT-ultimate
+:url: https://drive.google.com/file/d/1WFCD60JDuK8L8-iGqZT4xY9n60_xVrCO/view?usp=sharing

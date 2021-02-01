@@ -1156,4 +1156,5 @@ ECDICT English-Chinese dictionary
 :size: 297468332
 :sha1: 5bfa3d214ba9c4f4030aa9c12870cc1c86176a88
 :site: https://github.com/skywind3000/ECDICT-ultimate
+:notes: The "ultimate" version provides more words, but its license is not sure for now, while the "enhanced" version above is licensed under MIT. 
 :url: https://drive.google.com/file/d/1WFCD60JDuK8L8-iGqZT4xY9n60_xVrCO/view?usp=sharing

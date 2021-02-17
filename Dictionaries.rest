@@ -968,14 +968,12 @@ Russian
 Hitchwiki, Nomadwiki and Trashwiki
 =========
 
-As of now, all these wikis are available every semester in slob at <https://mashi.neocities.org/hitchwiki.html>.
-
 Hitchwiki
 -------
 :file: hitchwiki-org-en-20210130.slob
 :size: 5.4 MB
 :url: https://drive.infomaniak.com/app/share/170550/73bfa9fd-0d07-442e-bb94-2eef5bd0ad0f/preview/unknown/13
-
+:note: Latest version at https://mashi.neocities.org/aard.html.
 ..
 
 :file: hitchwiki-en-20181205.slob
@@ -1000,6 +998,7 @@ Trashwiki
 :file: trashwiki-org-20210130.slob
 :size: 1.6 MB
 :url: https://drive.infomaniak.com/app/share/170550/73bfa9fd-0d07-442e-bb94-2eef5bd0ad0f/preview/unknown/15
+:note: Latest version at https://mashi.neocities.org/aard.html.
 
 Nomadwiki
 -------
@@ -1007,6 +1006,7 @@ Nomadwiki
 :file: nomadwiki-org-20210130.slob
 :size: 1.8 MB
 :url: https://drive.infomaniak.com/app/share/170550/73bfa9fd-0d07-442e-bb94-2eef5bd0ad0f/preview/unknown/14
+:note: Latest version at https://mashi.neocities.org/aard.html.
 
 Wikispecies
 ===========
@@ -1023,6 +1023,13 @@ Wikispecies
 :sha1: b24ce5fc7b792604e0910208ad18914b5901f419
 :sha256: 268e3c1b9d9ad03e035183f2960143d3b65ac62c38b2fec82c5558ee9e2e51ae
 :url: https://mega.nz/#!wokEHThK!C_lNmbTF_zMpnDsMJ6kadQGZ0tGalNJLgqhic83OZXA
+
+PsychonautWiki
+===========
+
+:file: psychonautwiki-org-20210217.slob
+:size: 6 MB
+:url: https://mashi.neocities.org/aard.html#Download
 
 Lurkmore
 ========

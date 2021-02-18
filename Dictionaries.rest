@@ -853,6 +853,14 @@ Wikivoyage
 English
 -------
 
+:name: en-wikivoyage-org-w-20210218.slob
+:size: 148.2 MB
+:sha1: 13fbf4ff5494d76e5a2c5b0b61e825ee65e6b1ee
+:url: :url: https://mashi.neocities.org/aard.html
+:note: First time for maintainer compiling a bigger wiki, theoretically no errors, but who knows.
+
+..
+
 :file: enwikivoyage-20190626.slob
 :size: 121 MiB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
@@ -862,6 +870,7 @@ English
 :note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 
+..
 
 :name: enwikivoyage-20150822.slob
 :size: 93716009
@@ -881,7 +890,6 @@ German
 :url: https://mega.co.nz/#!KN5g0AxL!U8UitqlxFGV9h09W_lSTgNHU4rSeIxK21QZYIJbK9pY
 
 ..
-..
 
 :file: dewikivoyage-20200426.slob
 :size: 85 MB
@@ -892,7 +900,6 @@ German
 :note: Maintainer: AardFeed at web.de
 :note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-
 
 Italian
 ----------
@@ -942,7 +949,6 @@ Italian
 :url: https://mega.nz/#!ZMIUUSRL!OIJb1u0tHce3xhopkhlOMSmj1R_4IriYiSn5yLPuAxA
 
 ..
-..
 
 :file: itwikisource-20141023.lzma2.slob
 :size: 135000711
@@ -970,10 +976,17 @@ Hitchwiki, Nomadwiki and Trashwiki
 
 Hitchwiki
 -------
+
+:file: hitchwiki-org-en-20210217.slob
+:size: 5.6 MB
+:url: https://mashi.neocities.org/aard.html
+
+..
+
 :file: hitchwiki-org-en-20210130.slob
-:size: 5.4 MB
+:size: 5.6 MB
 :url: https://drive.infomaniak.com/app/share/170550/73bfa9fd-0d07-442e-bb94-2eef5bd0ad0f/preview/unknown/13
-:note: Latest version at https://mashi.neocities.org/aard.html.
+
 ..
 
 :file: hitchwiki-en-20181205.slob
@@ -995,18 +1008,28 @@ Hitchwiki
 Trashwiki
 -------
 
+:file: trashwiki-org-w-20210217.slob
+:size: 1.63 MB
+:url: https://mashi.neocities.org/aard.html
+
+..
+
 :file: trashwiki-org-20210130.slob
 :size: 1.6 MB
 :url: https://drive.infomaniak.com/app/share/170550/73bfa9fd-0d07-442e-bb94-2eef5bd0ad0f/preview/unknown/15
-:note: Latest version at https://mashi.neocities.org/aard.html.
 
 Nomadwiki
 -------
 
+:file: nomadwiki-org-w-20210217.slob
+:size: 1.88 MB
+:url: https://mashi.neocities.org/aard.html
+
+..
+
 :file: nomadwiki-org-20210130.slob
 :size: 1.8 MB
 :url: https://drive.infomaniak.com/app/share/170550/73bfa9fd-0d07-442e-bb94-2eef5bd0ad0f/preview/unknown/14
-:note: Latest version at https://mashi.neocities.org/aard.html.
 
 Wikispecies
 ===========
@@ -1027,9 +1050,9 @@ Wikispecies
 PsychonautWiki
 ===========
 
-:file: psychonautwiki-org-20210217.slob
-:size: 6 MB
-:url: https://mashi.neocities.org/aard.html#Download
+:file: psychonautwiki-org-w-20210217.slob
+:size: 6.33 MB
+:url: https://mashi.neocities.org/aard.html
 
 Lurkmore
 ========

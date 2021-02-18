@@ -856,7 +856,7 @@ English
 :name: en-wikivoyage-org-w-20210218.slob
 :size: 148.2 MB
 :sha1: 13fbf4ff5494d76e5a2c5b0b61e825ee65e6b1ee
-:url: :url: https://mashi.neocities.org/aard.html
+:url: https://mashi.neocities.org/aard.html
 :note: First time for maintainer compiling a bigger wiki, theoretically no errors, but who knows.
 
 ..

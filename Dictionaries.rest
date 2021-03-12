@@ -406,10 +406,10 @@ Polish
 Dutch
 -----
 
-:file: nlwiki-20200602.slob
-:size: 2232600771
+:file: nlwiki-20201025
+:size: 2.1 Gb
 :md5: 1d204da795957ae701df17ddf4026b7e
-:url: http://ftp.halifax.rwth-aachen.de/aarddict/nlwiki/nlwiki-20200602.slob
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/nlwiki/nlwiki-20201025.slob
 
 ..
 

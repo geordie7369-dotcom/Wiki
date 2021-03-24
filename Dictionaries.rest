@@ -559,7 +559,7 @@ Portuguese
 
 Greek
 -----
-:file:elwiktionary-20210323.slob
+:file: elwiktionary-20210323.slob
 :size: 172692138
 :sha1: fe9de539070007d6f7ec1166b2604d01a02dfaeb
 :url: https://drive.google.com/file/d/1Z4-N6sNm1tWeNSRseORwi4Qx91U1nh9v/view?usp=sharing

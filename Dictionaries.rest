@@ -441,10 +441,10 @@ Vietnamese
 
 Greek
 -----
-:file: elwiki-20150424.slob
-:size: 276134243
-:sha1: f27c610bd0f020c994cdd04562925a7f7ef51add
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8SzN2RjFDZlRNOW8/view?usp=sharing
+:file: elwiki-20210324.slob
+:size: 638716027
+:sha1: d638fb0c0557521aa64bb8ab9a2a954cc83ee438
+:url: https://drive.google.com/file/d/1yprpxSZfgAGL6yhcYGZxUiTWX3lY160L/view?usp=sharing
 
 Khmer (Cambodia)
 ------

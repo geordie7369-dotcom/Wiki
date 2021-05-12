@@ -203,7 +203,7 @@ Ukrainian
 :url: https://drive.google.com/file/d/1lDyIY1ljcIbneq6vxyPej42pE7UXOFIu/view?usp=sharing
 
 Russian
--------
+~~~~~~~
 :file:	ruwiki-20210512.lzma2.slob
 :size:	4,0 GiB
 :sha1:	3822367b15abdccefbaa7f2057cdedb1eeab2f7e
@@ -212,7 +212,6 @@ Russian
 
 ..
 
--------
 :file:	ruwikipedia-20200504.lzma2.slob
 :size:	5,20 GiB
 :sha1:	476285eeab8090dca43299034bef8f86ce1b0484

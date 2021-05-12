@@ -204,6 +204,15 @@ Ukrainian
 
 Russian
 -------
+:file:	ruwiki-20210512.lzma2.slob
+:size:	4,0 GiB
+:sha1:	3822367b15abdccefbaa7f2057cdedb1eeab2f7e
+:url: https://drive.google.com/file/d/1VYhpbmGHGk_7Tq0aK0Tz3QqenYQDXn9D/view
+:url: magnet:?xt=urn:btih:cdc3c6d9ef4af0bf58b4e90a713c9d967f1de33a&dn=ruwiki-20210512.lzma2.slob
+
+..
+
+-------
 :file:	ruwikipedia-20200504.lzma2.slob
 :size:	5,20 GiB
 :sha1:	476285eeab8090dca43299034bef8f86ce1b0484

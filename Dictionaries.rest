@@ -207,7 +207,7 @@ Russian
 :file:	ruwiki-20210515.lzma2.slob
 :size:	5,8 GiB
 :sha1:	27de4f9d0dab9b98412eefd58b6286ef67b49702
-:url: https://drive.google.com/file/d/1_-m8aXFsjZKWr_eZeA-TY4aLMi5VQtDn/view?usp=sharing
+:url: https://drive.google.com/file/d/18KRc_t2liQzXgQv9-KTW62qBOj_E-3mi/view?usp=sharing
 
 ..
 

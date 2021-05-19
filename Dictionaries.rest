@@ -208,7 +208,6 @@ Russian
 :size:	5,8 GiB
 :sha1:	27de4f9d0dab9b98412eefd58b6286ef67b49702
 :url: https://drive.google.com/file/d/18KRc_t2liQzXgQv9-KTW62qBOj_E-3mi/view?usp=sharing
-:url: magnet:?xt=urn:btih:ff58cf0db6fea59e587eac71cc8e2f9d1b9507c2&dn=ruwiki-20210515.lzma2.slob
 
 ..
 
@@ -574,6 +573,14 @@ Greek
 
 Russian
 -------
+
+:file: ruwiktionary-20210517.slob
+:size: 441 MiB
+:sha1: 9e4cac7832d63f782dceff61e4efb1a8b6aa480a
+:url: https://drive.google.com/file/d/1LVV4rc_SfsfqWsdWB8Z0tpKTpBWeh21x/view?usp=sharing
+
+..
+
 :file: ruwiktionary-20200505.lzma2.slob
 :size: 355 MiB
 :sha1: 49bd058e5f739bd5b6fb5806c0d1e9b68e035dfe

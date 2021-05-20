@@ -208,6 +208,8 @@ Russian
 :size:	5,8 GiB
 :sha1:	27de4f9d0dab9b98412eefd58b6286ef67b49702
 :url: https://drive.google.com/file/d/18KRc_t2liQzXgQv9-KTW62qBOj_E-3mi/view?usp=sharing
+:torrent: magnet:?xt=urn:btih:80455A441D2D5D171152DC78510B842E750511A6&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet
+:note: Torrent includes other Russian dictionaries
 
 ..
 
@@ -578,6 +580,8 @@ Russian
 :size: 441 MiB
 :sha1: 9e4cac7832d63f782dceff61e4efb1a8b6aa480a
 :url: https://drive.google.com/file/d/1LVV4rc_SfsfqWsdWB8Z0tpKTpBWeh21x/view?usp=sharing
+:torrent: magnet:?xt=urn:btih:80455A441D2D5D171152DC78510B842E750511A6&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet
+:note: Torrent includes other Russian dictionaries
 
 ..
 

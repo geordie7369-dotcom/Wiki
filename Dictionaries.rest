@@ -714,9 +714,9 @@ Sindhi
 
 Tamil
 -----
-:file: tawiktionary-20201205.slob
-:size: 0.54 GiB
-:sha1: in tawiktionary-20201205.slob.sha
+:file: tawiktionary-20210401.slob
+:size: 52 MB
+:sha1: in tawiktionary-20210401.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/tawiki/
 :note: There may be a more recent version in the url folder as mentioned here
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.

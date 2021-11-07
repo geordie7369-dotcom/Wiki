@@ -779,6 +779,11 @@ Italian
 
 Spanish
 -------
+:file: eswiktionary-20211107.slob
+:size: 134844578
+:sha1: bb638edffd0256c802750b745feceb28be187705
+:url: https://drive.google.com/file/d/1bKmg2oc8N6r_7TfQaQWTW_xlPd_msQM3/view?usp=sharing
+
 
 :file: eswiktionary-20170130.slob
 :size: 114882865

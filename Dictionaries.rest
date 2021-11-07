@@ -1,8 +1,5 @@
 **These are dictionaries for** `Aard 2`_ **.  
 
-Dictionaries for the old Aard dictionary software are at** http://aarddict.org/1/
-and you may check http://ftp.halifax.rwth-aachen.de/aarddict/zzOldVersions-aar/ as well.
-
 **Please report issues with dictionaries and downloads at** http://aarddict.org/forum
 
 When adding new download links:

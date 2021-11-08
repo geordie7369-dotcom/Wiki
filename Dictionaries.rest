@@ -600,7 +600,7 @@ Swedish
 :file: svwiktionary-20211108.slob
 :size: 96591258
 :sha1: d9fb843897d5f16ca34ecebb5010b222a912ecbe
-:url: https://drive.google.com/file/d/1xxi9VNonMc49QevkcbYYEadbxZNP2sJ_/view?usp=sharing
+:url: `<https://drive.google.com/file/d/1xxi9VNonMc49QevkcbYYEadbxZNP2sJ_/view?usp=sharing>`_
 
 Japanese
 --------

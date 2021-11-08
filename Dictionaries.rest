@@ -1132,7 +1132,7 @@ The Collaborative International Dictionary of English V0.51
 :file: gcide-0.51.slob
 :size: 16695606
 :sha1: ec2188ba2747234a56b7b247e64c876ce3907c65
-:url: https://drive.google.com/file/d/0By20YRvn1kWxdHNibmdZRmRTcTQ/view?usp=sharing
+:url: https://drive.google.com/file/d/0By20YRvn1kWxdHNibmdZRmRTcTQ/view?usp=sharing&resourcekey=0-6Ly30ddB6ji8uzAvL6u_xA
 
 :file: gcide-0.52.lzma2.slob
 :size: 34709651
@@ -1147,7 +1147,7 @@ The Jargon File
 :file: jargon-4.4.7-1.lzma2.slob
 :size: 457961
 :sha1: 2c4800dfc9bd4b26bd626af7ae57be2d27c3fb66
-:url: https://drive.google.com/file/d/0By20YRvn1kWxNzM1MXM0S2RlOFU/view?usp=sharing
+:url: https://drive.google.com/file/d/0By20YRvn1kWxNzM1MXM0S2RlOFU/view?usp=sharing&resourcekey=0-PSXnrD3oevQ-jGNyVmB-Kg
 
 :file: jargon-4.4.7-3.slob
 :size: 684040

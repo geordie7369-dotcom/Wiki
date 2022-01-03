@@ -59,8 +59,7 @@ WordNet
 :file: wordnet-3.1.slob
 :size: 25216912
 :sha1: 622e697cb00420cb25c4f070b33fed3068889864
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8REVrM3QzSUE0MXc/view?usp=sharing
-
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8REVrM3QzSUE0MXc/view?usp=sharing&resourcekey=0-mAo2G3EQRhDplXPEOJUypw
 
 FreeDict
 ========

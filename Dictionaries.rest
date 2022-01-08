@@ -97,28 +97,28 @@ freedict-spa-eng-0.2.slob_         244K cedc0f01d24267c8ff735712ad0fc7cb1a129487
 freedict-tur-eng-0.2.1.slob_       56K  497ada5bf8cb2fc8b3b74e5f761c9dd201fb227d
 =================================  ==== ========================================
 
-.. _freedict-bre-fra-0.6.4.slob: https://drive.google.com/open?id=0B8ENyWhpePB8R29kSlJGRFFCTU0
-.. _freedict-deu-eng-0.3.4.slob: https://drive.google.com/open?id=0B8ENyWhpePB8RVp6TjQwa0s3OEU
-.. _freedict-deu-fra-2015-07-19.slob: https://drive.google.com/open?id=0B8ENyWhpePB8NDhCNENoSkd2MXc
-.. _freedict-deu-ita-0.1.1.slob: https://drive.google.com/open?id=0B8ENyWhpePB8aE1DX0NhNVhVV2M
-.. _freedict-eng-deu-0.3.6.slob: https://drive.google.com/open?id=0B8ENyWhpePB8dHlVcTF4cVkwVzA
-.. _freedict-eng-ell-0.1.slob: https://drive.google.com/open?id=0B8ENyWhpePB8TlBlQnU2U0tocU0
-.. _freedict-eng-fra-0.1.4.slob: https://drive.google.com/open?id=0B8ENyWhpePB8Q3RfbjE5VkRucWc
-.. _freedict-eng-ita-0.1.1.slob: https://drive.google.com/open?id=0B8ENyWhpePB8MDVSVTV2NnVOMjg
-.. _freedict-eng-nld-0.1.1.slob: https://drive.google.com/open?id=0B8ENyWhpePB8RGNvU1BNYjUtclE
-.. _freedict-eng-rus-0.3.slob: https://drive.google.com/open?id=0B8ENyWhpePB8b3YwZTdBVjBOVFk
-.. _freedict-eng-spa-0.2.1.slob: https://drive.google.com/open?id=0B8ENyWhpePB8YkFsMVNMT2YxblE
-.. _freedict-eng-tur-0.2.1.slob: https://drive.google.com/open?id=0B8ENyWhpePB8Y3BfQ0hrRkNVQXM
-.. _freedict-fra-bre-0.2.5.slob: https://drive.google.com/open?id=0B8ENyWhpePB8WGZWNHhjU1dSTkk
-.. _freedict-fra-eng-0.3.5.slob: https://drive.google.com/open?id=0B8ENyWhpePB8WmZCWnVtVlZoNzg
-.. _freedict-fra-nld-0.1.2.slob: https://drive.google.com/open?id=0B8ENyWhpePB8aW5DZXNMV0poTEk
-.. _freedict-ita-deu-0.1.1.slob: https://drive.google.com/open?id=0B8ENyWhpePB8bU9ZU2Q1Mjktekk
-.. _freedict-ita-eng-0.1.1.slob: https://drive.google.com/open?id=0B8ENyWhpePB8anNhWjdBUERfOW8
-.. _freedict-lat-deu-0.4.slob: https://drive.google.com/open?id=0B8ENyWhpePB8cTZBYjFqV29Vdms
-.. _freedict-lat-eng-0.1.1.slob: https://drive.google.com/open?id=0B8ENyWhpePB8b3Q0bTBZSHdTc2s
-.. _freedict-nld-eng-0.1.3.slob: https://drive.google.com/open?id=0B8ENyWhpePB8eDN2TVZmWjlGZTg
-.. _freedict-spa-eng-0.2.slob: https://drive.google.com/open?id=0B8ENyWhpePB8Sld6UGtzdnNac0k
-.. _freedict-tur-eng-0.2.1.slob: https://drive.google.com/open?id=0B8ENyWhpePB8WjZEcEFoakhWWFk
+.. _freedict-bre-fra-0.6.4.slob: https://drive.google.com/file/d/0B8ENyWhpePB8R29kSlJGRFFCTU0/view?usp=sharing&resourcekey=0-As75c-RWqtjUx7QqolFP-Q
+.. _freedict-deu-eng-0.3.4.slob: https://drive.google.com/file/d/0B8ENyWhpePB8RVp6TjQwa0s3OEU/view?usp=sharing&resourcekey=0-lZs8LxCsyUGrOwYed-bZ2g
+.. _freedict-deu-fra-2015-07-19.slob: https://drive.google.com/file/d/0B8ENyWhpePB8R29kSlJGRFFCTU0/view?usp=sharing&resourcekey=0-As75c-RWqtjUx7QqolFP-Q
+.. _freedict-deu-ita-0.1.1.slob: https://drive.google.com/file/d/0B8ENyWhpePB8aE1DX0NhNVhVV2M/view?usp=sharing&resourcekey=0-4gQAvOC7VyO__1s-qYXewg
+.. _freedict-eng-deu-0.3.6.slob: https://drive.google.com/file/d/0B8ENyWhpePB8dHlVcTF4cVkwVzA/view?usp=sharing&resourcekey=0-VRe7JjEjIZm2Y-AzMrhgmQ
+.. _freedict-eng-ell-0.1.slob: https://drive.google.com/file/d/0B8ENyWhpePB8TlBlQnU2U0tocU0/view?usp=sharing&resourcekey=0-U6KL73GeDqE6IC2erfZXqA
+.. _freedict-eng-fra-0.1.4.slob: https://drive.google.com/file/d/0B8ENyWhpePB8Q3RfbjE5VkRucWc/view?usp=sharing&resourcekey=0-plyElQly6JS7V_NqjUKT8g
+.. _freedict-eng-ita-0.1.1.slob: https://drive.google.com/file/d/0B8ENyWhpePB8MDVSVTV2NnVOMjg/view?usp=sharing&resourcekey=0-oRL9evs8wRXg3FI-dE2atw
+.. _freedict-eng-nld-0.1.1.slob: https://drive.google.com/file/d/0B8ENyWhpePB8RGNvU1BNYjUtclE/view?usp=sharing&resourcekey=0-6y_ChzgfFk0cTg6KUMfykA
+.. _freedict-eng-rus-0.3.slob: https://drive.google.com/file/d/0B8ENyWhpePB8b3YwZTdBVjBOVFk/view?usp=sharing&resourcekey=0-h8f2LFm0Wu68-_lmsMopyw
+.. _freedict-eng-spa-0.2.1.slob: https://drive.google.com/file/d/0B8ENyWhpePB8YkFsMVNMT2YxblE/view?usp=sharing&resourcekey=0-svL3IDicyiZfNBE149s99w
+.. _freedict-eng-tur-0.2.1.slob: https://drive.google.com/file/d/0B8ENyWhpePB8Y3BfQ0hrRkNVQXM/view?usp=sharing&resourcekey=0-VsWXnoZLZv-uDdHtjdTBCw
+.. _freedict-fra-bre-0.2.5.slob: https://drive.google.com/file/d/0B8ENyWhpePB8WGZWNHhjU1dSTkk/view?usp=sharing&resourcekey=0-Vsu1YxaIa20K_-yUPKzinQ
+.. _freedict-fra-eng-0.3.5.slob: https://drive.google.com/file/d/0B8ENyWhpePB8WmZCWnVtVlZoNzg/view?usp=sharing&resourcekey=0-H9uEQ-7H7e5RbX6MlTfw9A
+.. _freedict-fra-nld-0.1.2.slob: https://drive.google.com/file/d/0B8ENyWhpePB8aW5DZXNMV0poTEk/view?usp=sharing&resourcekey=0-wjHBd9qLp28jP_rZNDakeQ
+.. _freedict-ita-deu-0.1.1.slob: https://drive.google.com/file/d/0B8ENyWhpePB8bU9ZU2Q1Mjktekk/view?usp=sharing&resourcekey=0-ZeskqLBlQBh3xXe1MyPVyQ
+.. _freedict-ita-eng-0.1.1.slob: https://drive.google.com/file/d/0B8ENyWhpePB8anNhWjdBUERfOW8/view?usp=sharing&resourcekey=0-4j7AhoKOP4i9eektGteyHQ
+.. _freedict-lat-deu-0.4.slob: https://drive.google.com/file/d/0B8ENyWhpePB8cTZBYjFqV29Vdms/view?usp=sharing&resourcekey=0-BpO5LvG-l7jnQnMT2gyPGw
+.. _freedict-lat-eng-0.1.1.slob: https://drive.google.com/file/d/0B8ENyWhpePB8b3Q0bTBZSHdTc2s/view?usp=sharing&resourcekey=0-LXHw7ollLWbPpcs1TEkY2w
+.. _freedict-nld-eng-0.1.3.slob: https://drive.google.com/file/d/0B8ENyWhpePB8eDN2TVZmWjlGZTg/view?usp=sharing&resourcekey=0-P7FHdrtePaN_G8RqyfFjJA
+.. _freedict-spa-eng-0.2.slob: https://drive.google.com/file/d/0B8ENyWhpePB8Sld6UGtzdnNac0k/view?usp=sharing&resourcekey=0-515CYXo5m6eJY61-zdWLLw
+.. _freedict-tur-eng-0.2.1.slob: https://drive.google.com/file/d/0B8ENyWhpePB8WjZEcEFoakhWWFk/view?usp=sharing&resourcekey=0-0RS__R1tPmVkUrUQb_nv7Q
 
 
 Wikipedia

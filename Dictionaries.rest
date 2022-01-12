@@ -373,7 +373,7 @@ Turkish
 :file: trwiki-20141227.ext_img.lzma2.slob
 :size: 406506672
 :sha1: ecf79c94c56c642658f32b06d784e05e2f285587
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8QngzZ1pUQWNnWEk/view?usp=sharing&resourcekey=0-O5M3ssT2zTQ_D5vbhwJv1A
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8T3ltVnVLM1BOakE/view?usp=sharing&resourcekey=0-NLRgKeeVYFCkqdZMnfO8LQ
 
 Italian
 -------

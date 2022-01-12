@@ -6,7 +6,7 @@ When adding new download links:
 
 - Verify that each of your links is working. 
 
-- Check again, once in a while, and update or remove your own links, if they are broken. 
+- Check again, once in a while, and update or remove your own links, if they are broqken. 
 
 - Do not remove links added by others, even if you compiled newer version of the same content.  Chances are, that e.g. older torrents are seeded by more people and hence are easier to download. 
 
@@ -373,7 +373,7 @@ Turkish
 :file: trwiki-20141227.ext_img.lzma2.slob
 :size: 406506672
 :sha1: ecf79c94c56c642658f32b06d784e05e2f285587
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8T3ltVnVLM1BOakE/view?usp=sharing
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8QngzZ1pUQWNnWEk/view?usp=sharing&resourcekey=0-O5M3ssT2zTQ_D5vbhwJv1A
 
 Italian
 -------

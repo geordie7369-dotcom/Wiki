@@ -145,10 +145,10 @@ Multi-volume English
 This is version for SD card users with devices that only support FAT32
 and can't read files larger than 4G.
 
-:files: enwiki-20210616*
-:size: 18.9 GB
+:files: enwiki-20210924*
+:size: 19 GB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
-:torrent: magnet:?xt=urn:btih:26t2j45hi4dwzvplirxavlo5frp3mg6t&dn=enwiki20210616-vol&xl=20335234026&fc=7&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent: magnet:?xt=urn:btih:ln7ckt3udj53agn65otnysl3n4aohiwk&dn=enwiki20210924-vol&xl=20888808832&fc=7&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 :note: There may be a more recent version in the url folder as mentioned here
 :note: enwikiYYYYMMDD-slob has all data in one file. 
 :note: enwikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G.
@@ -178,10 +178,10 @@ Simple English
 
 German
 ------
-:files: dewiki-20210618*
-:size: 5.9 GiB
+:files: dewiki-20220126*
+:size: 6.1 GiB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
-:torrent: magnet:?xt=urn:btih:eedrbdsbgqaavk4c5as4i5ky6t53tc7o&dn=dewiki20210618-vol&xl=6297754646&fc=4&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent: magnet:?xt=urn:btih:xnwstf6x4sbytokicg3ngyf5zdztxbbv&dn=dewiki20220126-vol&xl=6543998797&fc=4&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 :note: There may be a more recent version in the url folder as mentioned here
 :note: dewikiYYYYMMDD-slob brings all data in one file. 
 :note: dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G. 

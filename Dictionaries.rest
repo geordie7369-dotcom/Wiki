@@ -337,26 +337,13 @@ Arabic
 
 :file: arwiki-20200808.slob
 :size: 1,9 GB
-:sha1: in arwiki-20200808.slob.sha
+:sha1: in arwiki-20200808.slob.sha1
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/arwiki/
 :note: There may be a more recent version in the url folder as mentioned here
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: Maintainer: AardFeed at web.de
 :note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-
-
-:file: arwiki-20170201.slob
-:size: 978472423
-:sha1: cc3686d527eaa5157f3c2f5e08b32805798c6fc2
-:url: https://drive.google.com/open?id=0B8ENyWhpePB8bkk0WWprbXlqYU0
-
-..
-
-:file: arwiki-20141222.ext_img.lzma2.slob
-:size: 546367327
-:sha1: 40bd57a9edb97fd82f5bb6ffffddf576c9d605ed
-:url: magnet:?xt=urn:btih:c922e3fff70883b8645ff13fcc59ae90e5b17aca&dn=arwiki-20141222.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 Turkish
 -------

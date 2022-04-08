@@ -208,6 +208,13 @@ Ukrainian
 
 Russian
 -------
+:file: ruwiki-NS0-20220401-ENTERPRISE-HTML.slob
+:size: 6404088772
+:sha1: 318c0209ff9f238dffbccf7fec273453870b226e
+:url: https://drive.google.com/file/d/1d1wpqZrnBs3sM3bo4wNtUGfDYzwcDEdG/view?usp=sharing
+
+..
+
 :file:	ruwiki-20210515.lzma2.slob
 :size:	5,8 GiB
 :sha1:	27de4f9d0dab9b98412eefd58b6286ef67b49702

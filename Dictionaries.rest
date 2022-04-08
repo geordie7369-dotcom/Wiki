@@ -6,13 +6,13 @@ When adding new download links:
 
 - Verify that each of your links is working. 
 
-- Check again, once in a while, and update or remove your own links, if they are broqken. 
+- Check again, once in a while, and update or remove your own links, if they are broken. 
 
 - Do not remove links added by others, even if you compiled newer version of the same content.  Chances are, that e.g. older torrents are seeded by more people and hence are easier to download. 
 
 - Please do not use link shorteners (e.g. *bit.ly* or *goo.gl*), as they are of no practical use here, but conceal the real download location. 
 
-- When choosing a download location for your slob- (or aar-) file(s), please keep in mind that Aard is available for a variety of platforms.  Hence users of Aard shall be able to conveniently download your file(s) directly on their devices, e.g. under Android. 
+- When choosing a download location for your slob file(s), please keep in mind that Aard is available for a variety of platforms.  Hence users of Aard shall be able to conveniently download your file(s) directly on their devices, e.g. under Android. 
 
   + Thus simple http(s) download locations are preferable, as files can be easily downloaded with any browser. 
 

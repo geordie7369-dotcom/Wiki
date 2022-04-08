@@ -774,13 +774,6 @@ Spanish
 :sha1: bb638edffd0256c802750b745feceb28be187705
 :url: https://drive.google.com/file/d/1bKmg2oc8N6r_7TfQaQWTW_xlPd_msQM3/view?usp=sharing
 
-
-:file: eswiktionary-20170130.slob
-:size: 114882865
-:sha1: ab751089f29dd82525fd1e948d1cd994c1597d4a
-:url: https://drive.google.com/open?id=0B8ENyWhpePB8ZEJUNjJmTmg2b1U
-
-
 Polish
 ------
 :file: plwiktionary-20200914.slob

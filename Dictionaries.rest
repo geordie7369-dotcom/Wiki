@@ -354,10 +354,8 @@ Arabic
 
 Turkish
 -------
-:file: trwiki-20141227.ext_img.lzma2.slob
-:size: 406506672
-:sha1: ecf79c94c56c642658f32b06d784e05e2f285587
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8T3ltVnVLM1BOakE/view?usp=sharing&resourcekey=0-NLRgKeeVYFCkqdZMnfO8LQ
+:url: https://dl.aarddict.org/trwiki-NS0-20220401-ENTERPRISE-HTML.slob
+:sha1: https://dl.aarddict.org/trwiki-NS0-20220401-ENTERPRISE-HTML.slob.sha1
 
 Italian
 -------

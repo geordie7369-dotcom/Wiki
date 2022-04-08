@@ -453,10 +453,8 @@ Korean
 
 Indonesian
 ----------
-:file: idwiki-20150428.slob
-:size: 383624075
-:sha1: 0c389985090044bbb4509aea0310e3b8ccf29ce0
-:url: https://drive.google.com/file/d/0B8ENyWhpePB8SVU5cDVDRTFUS0k/view?usp=sharing
+:url: https://dl.aarddict.org/idwiki-NS0-20220401-ENTERPRISE-HTML.slob
+:sha1: https://dl.aarddict.org/idwiki-NS0-20220401-ENTERPRISE-HTML.slob.sha1
 
 Tamil
 -----

@@ -198,6 +198,7 @@ Ukrainian
 :size: 3357936875
 :sha1: 27dca59bfdcfc39a0389e1a075013de2df90daa2
 :url: https://drive.google.com/file/d/1Z-_9AnrAqkHBiq3wvsXA4mwr-jxtn3l2/view?usp=sharing
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/ukwiki/ukwiki-20220401-NS0-ENTERPRISE-HTML.slob
 
 ..
 
@@ -212,6 +213,7 @@ Russian
 :size: 6404088772
 :sha1: 318c0209ff9f238dffbccf7fec273453870b226e
 :url: https://drive.google.com/file/d/1d1wpqZrnBs3sM3bo4wNtUGfDYzwcDEdG/view?usp=sharing
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/ruwiki/ruwiki-20220401-NS0-ENTERPRISE-HTML.slob
 
 ..
 

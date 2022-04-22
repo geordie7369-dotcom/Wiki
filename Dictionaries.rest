@@ -431,6 +431,7 @@ Vietnamese
 Greek
 -----
 :url: https://drive.google.com/file/d/1xxEpluWFw6nMDyR395TOrEOafzAlEuSe/view?usp=sharing
+:url: https://dl.aarddict.org/elwiki-NS0-20220420-ENTERPRISE-HTML.slob
 :file: elwiki-NS0-20220420-ENTERPRISE-HTML.slob
 :size: 707372686
 :sha1: f971d449fac240f96b922074f12ee33945f3f3ac

@@ -552,7 +552,7 @@ Greek
 :size: 220642654
 :sha1: 123148e6d7333d21b0b93580e7f74695d8383d3a
 :url: https://drive.google.com/file/d/1smOliVW6uACTjx-ROrKQVmSTIT3oCROn/view?usp=sharing
-:url: https://dl.aardedict.org/elwiktionary-NS0-20220420-ENTERPRISE-HTML.slob
+:url: https://dl.aarddict.org/elwiktionary-NS0-20220420-ENTERPRISE-HTML.slob
 
 Russian
 -------

@@ -554,10 +554,11 @@ Portuguese
 
 Greek
 -----
-:file: elwiktionary-20210323.slob
-:size: 172692138
-:sha1: fe9de539070007d6f7ec1166b2604d01a02dfaeb
-:url: https://drive.google.com/file/d/1Z4-N6sNm1tWeNSRseORwi4Qx91U1nh9v/view?usp=sharing
+:file: elwiktionary-NS0-20220420-ENTERPRISE-HTML.slob
+:size: 220642654
+:sha1: 123148e6d7333d21b0b93580e7f74695d8383d3a
+:url: https://drive.google.com/file/d/1smOliVW6uACTjx-ROrKQVmSTIT3oCROn/view?usp=sharing
+:url: https://dl.aardedict.org/elwiktionary-NS0-20220420-ENTERPRISE-HTML.slob
 
 Russian
 -------

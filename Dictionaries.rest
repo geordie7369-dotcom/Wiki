@@ -215,10 +215,17 @@ Ukrainian
 
 Russian
 -------
+
+:file: ruwiki-NS0-20220420-ENTERPRISE-HTML.slob
+:size: 6630072618
+:sha1: c01fdaaf512ef0b9d5bdabcdbe807d5bf1e31305
+:url: https://drive.google.com/file/d/1OfvpSro_CCmDyv_5aa4J2KxQpCcd_C18/view?usp=sharing
+
+..
+
 :file: ruwiki-NS0-20220401-ENTERPRISE-HTML.slob
 :size: 6404088772
 :sha1: 318c0209ff9f238dffbccf7fec273453870b226e
-:url: https://drive.google.com/file/d/1d1wpqZrnBs3sM3bo4wNtUGfDYzwcDEdG/view?usp=sharing
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/ruwiki/ruwiki-20220401-NS0-ENTERPRISE-HTML.slob
 
 ..

@@ -126,9 +126,9 @@ Wikipedia
 
 Alemannic
 -------
-:file: alswiki-20201028.slob
+:file: alswiki-20220501.slob
 :size: 76 MB
-:sha1: in alswiki-20201028.slob.sha
+:sha1: in alswiki-20220501.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/alswiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
 :note: The *.vol version is identical with 4GB parts for FAT32 on devices not supporting larger file size.
@@ -145,10 +145,10 @@ Multi-volume English
 This is version for SD card users with devices that only support FAT32
 and can't read files larger than 4G.
 
-:files: enwiki-20210924*
+:files: enwiki-20220501*
 :size: 19 GB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
-:torrent: magnet:?xt=urn:btih:ln7ckt3udj53agn65otnysl3n4aohiwk&dn=enwiki20210924-vol&xl=20888808832&fc=7&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent: 
 :note: There may be a more recent version in the url folder as mentioned here
 :note: enwikiYYYYMMDD-slob has all data in one file. 
 :note: enwikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G.
@@ -178,10 +178,10 @@ Simple English
 
 German
 ------
-:files: dewiki-20220126*
-:size: 6.1 GiB
+:files: dewiki-20220501*
+:size: 6.2 GiB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
-:torrent: magnet:?xt=urn:btih:xnwstf6x4sbytokicg3ngyf5zdztxbbv&dn=dewiki20220126-vol&xl=6543998797&fc=4&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent: 
 :note: There may be a more recent version in the url folder as mentioned here
 :note: dewikiYYYYMMDD-slob brings all data in one file. 
 :note: dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G. 
@@ -270,9 +270,9 @@ and can't read files larger than 4G.
 Persian
 -------
 
-:file: fawiki-20201204.slob
-:size: 940 MiB
-:sha1: in fawiki-20201204.slob.sha
+:file: fawiki-20220501.slob
+:size: 1 GB
+:sha1: in fawiki-20220501.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/fawiki/
 :note: There may be a more recent version in the url folder as mentioned here
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
@@ -303,7 +303,7 @@ Spanish
 
 French
 ------
-:file: frwiki_2021-02-13.slob
+:file: frwiki_20220407.slob
 :url: http://7fw.de/download/wiki/fr/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: splitted files for FAT32 are there too. All files under download url could be newer than mentioned here, as they are updated automatically, not like this wiki here.

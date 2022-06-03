@@ -36,14 +36,12 @@ Some of the download links below are BitTorrent_ magnet_ resource
 identifiers. Use a BitTorrent_ client with magnet link support, such
 as
 
-- µTorrent_
 - Deluge_
 - QBittorrent_
 - Transmission_
 
 .. _BitTorrent: https://en.wikipedia.org/wiki/BitTorrent
 .. _magnet: https://en.wikipedia.org/wiki/Magnet_URI_scheme
-.. _µTorrent: https://www.utorrent.com
 .. _Deluge: http://deluge-torrent.org/
 .. _QBittorrent: http://qbittorrent.org/
 .. _Transmission: http://www.transmissionbt.com/

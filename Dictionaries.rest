@@ -146,7 +146,7 @@ and can't read files larger than 4G.
 :files: enwiki-20220501*
 :size: 19 GB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
-:torrent: 
+:torrent: magnet:?xt=urn:btih:tdkrfyfv52ddmewasut5udanr6bpcpdu&dn=enwiki20220601-slob&xl=19760365658&fc=3&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 :note: There may be a more recent version in the url folder as mentioned here
 :note: enwikiYYYYMMDD-slob has all data in one file. 
 :note: enwikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G.
@@ -179,7 +179,7 @@ German
 :files: dewiki-20220501*
 :size: 6.2 GiB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
-:torrent: 
+:torrent: magnet:?xt=urn:btih:jppr46hsdclpzzglqqbiblcq5isnuehz&dn=dewiki20220601-slob&xl=6999027395&fc=4&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 :note: There may be a more recent version in the url folder as mentioned here
 :note: dewikiYYYYMMDD-slob brings all data in one file. 
 :note: dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G. 
@@ -293,7 +293,7 @@ French
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: splitted files for FAT32 are there too. All files under download url could be newer than mentioned here, as they are updated automatically, not like this wiki here.
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-:torrent: magnet:?xt=urn:btih:d5supphvwyzko5mmozutwhbdybzc3bpm&dn=frwiki20210213-vol&xl=7092650524&fc=7&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent: magnet:?xt=urn:btih:gn3vukuffojl7hlergt6dpzdmie5rfpu&dn=frwiki20220602-vol&xl=8033627779&fc=6&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
 ..
 

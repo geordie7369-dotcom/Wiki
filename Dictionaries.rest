@@ -192,6 +192,12 @@ German
 Ukrainian
 ---------
 
+:url: https://dl.aarddict.org/ukwiki-NS0-20220720-ENTERPRISE-HTML.slob
+:sha1: 96334c47b9dedcae373052777ae9ecc80a02581f
+:size: 3.3G
+
+..
+
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/ukwiki/ukwiki20220520-slob/
 
 ..
@@ -210,6 +216,12 @@ Ukrainian
 
 Russian
 -------
+
+:url: https://dl.aarddict.org/ruwiki-NS0-20220720-ENTERPRISE-HTML.slob
+:sha1: 2a2072c140b03b2282239b703d75b89e9472a27a
+:size: 6.4G
+
+..
 
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/ruwiki/ruwiki20220520-slob/
 

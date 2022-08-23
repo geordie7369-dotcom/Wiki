@@ -1191,3 +1191,13 @@ ECDICT English-Chinese dictionary
 :site: https://github.com/skywind3000/ECDICT-ultimate
 :notes: The "ultimate" version provides more words, but its license is not sure for now, while the "enhanced" version above is licensed under MIT. 
 :url: https://drive.google.com/file/d/1WFCD60JDuK8L8-iGqZT4xY9n60_xVrCO/view?usp=sharing
+
+Digital Pāḷi Dictionary
+===========================================================
+:file: dpd-2022-08-12.slob
+:size: 56129900
+:sha1: 5e8a22498dbd172ee0fa8fbe46c45a37922154f1
+:sha256: 38de1340a5541653e79aba8e3807c0f581cf9f92d560acbd2f6292b9775a5cbe
+:site: https://digitalpalidictionary.github.io
+:url: https://cloud.disroot.org/s/9SwSZYxaeGyQKxx
+:notes: Bilingual Pāli-English dictionary converted from GoldenDict (stardict) with pyglossary

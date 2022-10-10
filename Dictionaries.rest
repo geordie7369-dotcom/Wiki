@@ -217,6 +217,12 @@ Ukrainian
 Russian
 -------
 
+:url: https://dl.aarddict.org/ruwiki-NS0-20221001-ENTERPRISE-HTML.slob
+:sha1: d6d6697b0d9a71c3f4cf480915bbe087f2b69097
+:size: 6.6G
+
+..
+
 :url: https://dl.aarddict.org/ruwiki-NS0-20220720-ENTERPRISE-HTML.slob
 :sha1: 2a2072c140b03b2282239b703d75b89e9472a27a
 :size: 6.4G

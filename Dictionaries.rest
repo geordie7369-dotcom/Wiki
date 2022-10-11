@@ -192,6 +192,12 @@ German
 Ukrainian
 ---------
 
+:url: https://dl.aarddict.org/ukwiki-NS0-20221001-ENTERPRISE-HTML.slob
+:sha1: 6c3b2e6313cc019fde897b2fea2980774153890c
+:size: 3.4G
+
+..
+
 :url: https://dl.aarddict.org/ukwiki-NS0-20220720-ENTERPRISE-HTML.slob
 :sha1: 96334c47b9dedcae373052777ae9ecc80a02581f
 :size: 3.3G

@@ -1213,3 +1213,13 @@ Digital Pāḷi Dictionary
 :site: https://digitalpalidictionary.github.io
 :url: https://cloud.disroot.org/s/9SwSZYxaeGyQKxx
 :notes: Bilingual Pāli-English dictionary converted from GoldenDict (stardict) with pyglossary
+
+Digital Pāḷi Dictionary
+===========================================================
+:file: ru-pali-dictionary-2022-08-26.slob
+:size: 10011253
+:sha1: 5da6dfaa465ecc481c30b2c1b541bb5366540f9a
+:sha256: 8e9dd852f27fe3738bf47306a93fcf46b2e30bd31fed7d6296181ce711bedbf1
+:site: https://sasanarakkha.github.io/study-tools/ru-pali-dictionary.html
+:url: https://cloud.disroot.org/s/wnzk6S3rGgM9sqk
+:notes: Bilingual Pāli-Russian dictionary converted from GoldenDict (stardict) with pyglossary

@@ -1214,7 +1214,7 @@ Digital Pāḷi Dictionary
 :url: https://cloud.disroot.org/s/9SwSZYxaeGyQKxx
 :notes: Bilingual Pāli-English dictionary converted from GoldenDict (stardict) with pyglossary
 
-Digital Pāḷi Dictionary
+SBS Pāḷi-Russian Dictionary
 ===========================================================
 :file: ru-pali-dictionary-2022-08-26.slob
 :size: 10011253

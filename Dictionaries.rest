@@ -1198,3 +1198,11 @@ SBS Pāḷi-Russian Dictionary
 :site: https://sasanarakkha.github.io/study-tools/ru-pali-dictionary.html
 :url: https://cloud.disroot.org/s/wnzk6S3rGgM9sqk
 :notes: Bilingual Pāli-Russian dictionary converted from GoldenDict (stardict) with pyglossary
+
+ArchWiki
+========
+:file: archwiki-20221126.slob
+:size: 19081737
+:sha1: 00395dd60861cd85cd99573a843a040bec6fdc88
+:sha256: 00439085149ac8be26054e3c086027a861d9709252d854a6c56b37a5dc771f80
+:url: https://github.com/aisuneko/dicts_for_aard2/raw/master/archwiki-20221126.slob

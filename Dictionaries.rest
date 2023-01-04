@@ -306,12 +306,14 @@ Spanish
 
 French
 ------
-:file: frwiki_20220407.slob
+The torrent provides a folder with 4GB limited slobs.
+
+:file: frwiki_20221208.slob
 :url: http://7fw.de/download/wiki/fr/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: splitted files for FAT32 are there too. All files under download url could be newer than mentioned here, as they are updated automatically, not like this wiki here.
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-:torrent: magnet:?xt=urn:btih:gn3vukuffojl7hlergt6dpzdmie5rfpu&dn=frwiki20220602-vol&xl=8033627779&fc=6&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent: magnet:?xt=urn:btih:rgrfgfz27ltca6wkflkwxqcclnjd6gqs&dn=frwiki20221208-vol&xl=8447241776&fc=10&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
 ..
 

@@ -175,10 +175,10 @@ Simple English
 
 German
 ------
-:files: dewiki-20221020*
+:files: dewiki-20221220*
 :size: 6.3 GiB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
-:torrent: magnet:?xt=urn:btih:in22nbgqkhqt4rsrjdhx652afq6ictqw&dn=dewiki20221020-slob&xl=7177947679&fc=3&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent: magnet:?xt=urn:btih:cllaewpvbagepbeus7e2j5yfyu2o6vbw&dn=dewiki-20221220.slob&xl=7262837017&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 :note: There may be a more recent version in the url folder as mentioned here
 :note: dewikiYYYYMMDD-slob brings all data in one file. 
 :note: dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G. 

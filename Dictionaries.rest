@@ -143,6 +143,7 @@ Multi-volume English
 ~~~~~~~~~~~~~~~~~~~~
 This is version for SD card users with devices that only support FAT32
 and can't read files larger than 4G.
+The torrent download provides a single slob file only, though.
 
 :files: enwiki-20221220*
 :size: 19 GB

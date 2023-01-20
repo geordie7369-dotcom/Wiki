@@ -268,7 +268,7 @@ and can't read files larger than 4G.
 :file:	ruwikipedia-20200504_split-02.slob (file 2 of 2)
 :size:	1,20 GiB
 :sha1:	7d31d65d887e40d66e85a811a1de0530564bb8b0
-:torrent:	magnet:?xt=urn:btih:88CE1B848A4AFE9F8175087F6DBADEDC4BC0E66A&dn=ruwikipedia-20200504_split&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a1337%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
+:torrent: magnet:?xt=urn:btih:88CE1B848A4AFE9F8175087F6DBADEDC4BC0E66A&dn=ruwikipedia-20200504_split&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a1337%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
 
 Persian
 -------
@@ -318,7 +318,7 @@ Chinese
 :file: zhwiki-20141129.ext_img.lzma2.slob
 :size: 1399691637
 :sha1: bd5899bd203ed4444921d30ecea8f9fad2440598
-:url: magnet:?xt=urn:btih:f511d64be1f5368f5cf267dcaed708f5a9d8d471&dn=zhwiki-20141129.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+:torrent: magnet:?xt=urn:btih:f511d64be1f5368f5cf267dcaed708f5a9d8d471&dn=zhwiki-20141129.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 Portuguese
 ----------
@@ -368,21 +368,21 @@ Italian
 :file: itwiki-20170210.slob
 :size: 3092157625 
 :sha1: 7e45631e2e97d46906549fe12da8e3c65b831343
-:url: magnet:?xt=urn:btih:0b7b8a4d50f8be4cf150a6d2d88812fb6ef5e439&dn=itwiki-20170210.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+:torrent: magnet:?xt=urn:btih:0b7b8a4d50f8be4cf150a6d2d88812fb6ef5e439&dn=itwiki-20170210.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 ..
 
 :file: itwiki-20150317.slob
 :size: 2538016017
 :sha1: 935120ae3c95a4a8ecb739ca895ffe657f190d02
-:url: magnet:?xt=urn:btih:39823318e9021a8d7568652edcc1420379fe2de8&dn=itwiki-20150317.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+:torrent: magnet:?xt=urn:btih:39823318e9021a8d7568652edcc1420379fe2de8&dn=itwiki-20150317.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 Polish
 ------
 :file: plwiki-20201002.slob
 :size: 3501164221
 :sha1: 057152835ed08f452f99dd8c20f2344512706308
-:url: magnet:?xt=urn:btih:ac25dca746b01c816ed8f74558716efe9156918a&dn=plwiki-20201002.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
+:torrent: magnet:?xt=urn:btih:ac25dca746b01c816ed8f74558716efe9156918a&dn=plwiki-20201002.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
 
 ..
 
@@ -393,38 +393,26 @@ Polish
 Dutch
 -----
 
-:file: nlwiki-20221001.slob
-:size: 2,5 GB
-:sha1: in nlwiki-20221001.slob.sha1
+:file: nlwiki-20230101.slob
+:size: 2.5GB
+:sha1: 932874044561614b8254379e582c13f7aff8190d
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/nlwiki/
 
 ..
-
-:file: nlwiki-20190809.slob
-:size: 2228837607
-:sha1: 0f8534df6273591346ba3db27616ec26aa27d6ef
-:url: magnet:?xt=urn:btih:8942f4159bfd26b70f783b7af68f4e2e22f30714&dn=nlwiki-20190809.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce
-
-..
-
-:file: nlwiki-20150331.slob
-:size: 1684591363
-:sha1: 03afc207de1096d4754977d27e88e618ed60eb66
-:url: magnet:?xt=urn:btih:ee400893001be824aaab102c394801731b760173&dn=nlwiki-20150331.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 Swedish
 -------
 :file: svwiki-20150415.slob
 :size: 1322174822
 :sha1: f0bb0c29adc22c04efe287c5f403645ed7351127
-:url: magnet:?xt=urn:btih:91bf8f86fb32514cbf302e437883ab9f681575da&dn=svwiki-20150415.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+:torrent: magnet:?xt=urn:btih:91bf8f86fb32514cbf302e437883ab9f681575da&dn=svwiki-20150415.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 Vietnamese
 ----------
 :file: viwiki-20150421.slob
 :size: 672331337
 :sha1: bd0446e044d8a83c0f69920a0529fea2e3071581
-:url: magnet:?xt=urn:btih:635fabd6a659ce71a0252f2810ca039876d6b7b9&dn=viwiki-20150421.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+:torrent: magnet:?xt=urn:btih:635fabd6a659ce71a0252f2810ca039876d6b7b9&dn=viwiki-20150421.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 Greek
 -----

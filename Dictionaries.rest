@@ -245,7 +245,7 @@ Russian
 :file:	ruwikipedia-20200504.lzma2.slob
 :size:	5,20 GiB
 :sha1:	476285eeab8090dca43299034bef8f86ce1b0484
-:url: magnet:?xt=urn:btih:F61856455F16513AC6CC42ABC3F26FD90C23B571&dn=ruwikipedia-20200504.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a1337%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
+:torrent: magnet:?xt=urn:btih:F61856455F16513AC6CC42ABC3F26FD90C23B571&dn=ruwikipedia-20200504.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a1337%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
 
 ..
 
@@ -253,7 +253,7 @@ Russian
 :size:	4,96 GiB
 :sha1:	c0f3ba9be1560f0323c27580e51eeca445422f75
 :url: https://drive.google.com/open?id=1O5f_m8qrz-NnrPbH3SSsjuQvORi-PJfl
-:url: magnet:?xt=urn:btih:681EEB0C186417A9A2DB7D57FB2411A38A4730B8&dn=ruwikipedia-20191209.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=http%3a%2f%2fretracker.hq.ertelecom.ru%2fannounce
+:torrent: magnet:?xt=urn:btih:681EEB0C186417A9A2DB7D57FB2411A38A4730B8&dn=ruwikipedia-20191209.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=http%3a%2f%2fretracker.hq.ertelecom.ru%2fannounce
 
 ..
 
@@ -268,7 +268,7 @@ and can't read files larger than 4G.
 :file:	ruwikipedia-20200504_split-02.slob (file 2 of 2)
 :size:	1,20 GiB
 :sha1:	7d31d65d887e40d66e85a811a1de0530564bb8b0
-:url:	magnet:?xt=urn:btih:88CE1B848A4AFE9F8175087F6DBADEDC4BC0E66A&dn=ruwikipedia-20200504_split&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a1337%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
+:torrent:	magnet:?xt=urn:btih:88CE1B848A4AFE9F8175087F6DBADEDC4BC0E66A&dn=ruwikipedia-20200504_split&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a1337%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
 
 Persian
 -------
@@ -296,7 +296,7 @@ Spanish
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/eswiki/
 :size: 4.6GB
 :sha1: 831d110988b183895c3dcfbee4cb333608194489
-:url: magnet:?xt=urn:btih:tgvrhjiywgir4ctpjk647ymbxxjsrxpq&dn=eswiki-20230101.slob&xl=4911560912&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+:torrent: magnet:?xt=urn:btih:tgvrhjiywgir4ctpjk647ymbxxjsrxpq&dn=eswiki-20230101.slob&xl=4911560912&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 ..
 
@@ -326,7 +326,6 @@ Portuguese
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/ptwiki/
 :size: 2.5GB
 :sha1: 4dac93a68c643ad9839b6f18032ee6a1e3ca579b
-:url: magnet broken
 
 ..
 

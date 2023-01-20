@@ -292,17 +292,13 @@ Belarusian
 
 Spanish
 -------
-:file: eswiki-20170128.slob
-:size: 3357837325
-:sha1: 250a5e6f0a37fc490f89c4293593b0550220718f
-:url: magnet:?xt=urn:btih:4405092035c1fdefc455643a1cde7bab9d72ccc8&dn=eswiki-20170128.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+:file: eswiki-20230101*
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/eswiki/
+:size: 4.6GB
+:sha1: 831d110988b183895c3dcfbee4cb333608194489
+:url: magnet:?xt=urn:btih:tgvrhjiywgir4ctpjk647ymbxxjsrxpq&dn=eswiki-20230101.slob&xl=4911560912&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 ..
-
-:file: eswiki-20141020.ext_img.lzma2.slob
-:size: 2445797397
-:sha1: 97a2598bbcc276bcd17f58d8407ffdabe3ff0596
-:url: magnet:?xt=urn:btih:4731cf18b3a7f48225682239690477e403073064&dn=eswiki-20141020.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 French
 ------
@@ -326,17 +322,13 @@ Chinese
 
 Portuguese
 ----------
-:file: ptwiki-20170205.slob
-:size: 1904136070
-:sha1: 5d6db36a157e81500dfbf57bffda3cb9a837a8f3
-:url: magnet:?xt=urn:btih:655676fc05fb5b56e9b5553f8b6c8be81e5ba29f&dn=ptwiki-20170205.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+:file: ptwiki-20230101*
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/ptwiki/
+:size: 2.5GB
+:sha1: 4dac93a68c643ad9839b6f18032ee6a1e3ca579b
+:url: magnet broken
 
 ..
-
-:file: ptwiki-20141206.ext_img.lzma2.slob
-:size: 1436401374
-:sha1: 75141306f165e5562356250c689a4236a6bc4f05
-:url: magnet:?xt=urn:btih:396cd89edd120e9ce19cb0c01aa2877751fa02e3&dn=ptwiki-20141206.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 Japanese
 --------
@@ -347,8 +339,6 @@ Japanese
 :note: There may be a more recent version in the folder
 
 ..
-
-
 
 Arabic
 ------

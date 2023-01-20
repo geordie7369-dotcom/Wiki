@@ -145,10 +145,10 @@ This is version for SD card users with devices that only support FAT32
 and can't read files larger than 4G.
 The torrent download provides a single slob file only, though.
 
-:files: enwiki-20221220*
+:files: enwiki-20230101*
 :size: 19 GB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
-:torrent: magnet:?xt=urn:btih:gvchvaqtr6rybr5fcg5hiotne43iqmj3&dn=enwiki-20221220.slob&xl=20791351310&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent: magnet:?xt=urn:btih:emixsoahp3x73ysgfgbddxyv5zd7rdld&dn=enwiki-20230101.slob&xl=20834530734&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
 :note: There may be a more recent version in the url folder as mentioned here
 :note: enwikiYYYYMMDD-slob has all data in one file. 
@@ -176,10 +176,10 @@ Simple English
 
 German
 ------
-:files: dewiki-20221220*
+:files: dewiki-20230101*
 :size: 6.3 GiB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
-:torrent: magnet:?xt=urn:btih:cllaewpvbagepbeus7e2j5yfyu2o6vbw&dn=dewiki-20221220.slob&xl=7262837017&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent: magnet:?xt=urn:btih:mw5krj4pedqika7eqw33n56wdh4yaz66&dn=dewiki-20230101.slob&xl=7275335825&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 :note: There may be a more recent version in the url folder as mentioned here
 :note: dewikiYYYYMMDD-slob brings all data in one file. 
 :note: dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G. 
@@ -308,12 +308,12 @@ French
 ------
 The torrent provides a folder with 4GB limited slobs.
 
-:file: frwiki_20221208.slob
+:file: frwiki_20230101*
 :url: http://7fw.de/download/wiki/fr/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: splitted files for FAT32 are there too. All files under download url could be newer than mentioned here, as they are updated automatically, not like this wiki here.
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-:torrent: magnet:?xt=urn:btih:rgrfgfz27ltca6wkflkwxqcclnjd6gqs&dn=frwiki20221208-vol&xl=8447241776&fc=10&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent: magnet:?xt=urn:btih:n7jsg234weblgij5q7gwb4djvyotripq&dn=frwiki-20230101.slob&xl=8183916162&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
 ..
 

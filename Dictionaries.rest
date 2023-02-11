@@ -1228,6 +1228,16 @@ English-Sinhala Dictionary
 :url: https://cloud.disroot.org/s/8TQrFDxQPgmEQcF
 :notes: Sinhala script dictionary made with ucsc.cmb.ac.lk data, converted from stardict with pyglossary
 
+Sinhala-English Dictionary
+===========================================================
+:file: sinhala-english-120908.slob
+:size: 2423892
+:sha1: dc7c54942cf5dd86620b74afa6e1426ac03d0636
+:sha256: ea1e20d348e5d3a47acc6d38032fa91193c6c4c40ced75df7d696d7802e13061
+:site: http://www.sinhalenfoss.org/static/2008/09/stardict-%E0%B7%81%E0%B6%B6%E0%B7%8A%E0%B6%AF%E0%B6%9A%E0%B7%9D%E0%B7%81%E0%B6%BA%E0%B6%A7-%E0%B7%83%E0%B7%92%E0%B6%82%E0%B7%84%E0%B6%BD-%E0%B6%89%E0%B6%82%E0%B6%9C%E0%B7%8A%E2%80%8D%E0%B6%BB%E0%B7%93/
+:url: https://cloud.disroot.org/s/ebxe6HFqBH3rbJ5
+:notes: Sinhala script dictionary made with ucsc.cmb.ac.lk data, converted from stardict with pyglossary
+
 ArchWiki
 ========
 :file: archwiki-20221126.slob

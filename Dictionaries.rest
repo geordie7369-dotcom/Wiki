@@ -1183,7 +1183,6 @@ CC-CEDICT Chinese-English dictionary
 :date: 2021-01-29
 :url: https://drive.google.com/file/d/1fGtsguzjXbaglKMe6WiriSPiMb7BVgkg/view?usp=sharing
 
-
 ECDICT English-Chinese dictionary
 ===========================================================
 :file: ecdict-enhanced.slob
@@ -1218,6 +1217,16 @@ SBS Pāḷi-Russian Dictionary
 :site: https://sasanarakkha.github.io/study-tools/ru-pali-dictionary.html
 :url: https://cloud.disroot.org/s/wnzk6S3rGgM9sqk
 :notes: Bilingual Pāli-Russian dictionary converted from GoldenDict (stardict) with pyglossary
+
+English-Sinhala Dictionary
+===========================================================
+:file: english-sinhala-120908.slob
+:size: 2333074
+:sha1: d410048fa8496db4198783b0c7a02e9896f4d1ff
+:sha256: 8ea7edc7daea17057a50cc0b485bd94172d39ff918c05248f9bb5c27ec142798
+:site: http://www.sinhalenfoss.org/static/2008/09/stardict-%E0%B7%81%E0%B6%B6%E0%B7%8A%E0%B6%AF%E0%B6%9A%E0%B7%9D%E0%B7%81%E0%B6%BA%E0%B6%A7-%E0%B7%83%E0%B7%92%E0%B6%82%E0%B7%84%E0%B6%BD-%E0%B6%89%E0%B6%82%E0%B6%9C%E0%B7%8A%E2%80%8D%E0%B6%BB%E0%B7%93/
+:url: https://cloud.disroot.org/s/8TQrFDxQPgmEQcF
+:notes: Sinhala script dictionary made with ucsc.cmb.ac.lk data, converted from stardict with pyglossary
 
 ArchWiki
 ========

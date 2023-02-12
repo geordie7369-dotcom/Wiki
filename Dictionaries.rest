@@ -1245,3 +1245,11 @@ ArchWiki
 :sha1: 00395dd60861cd85cd99573a843a040bec6fdc88
 :sha256: 00439085149ac8be26054e3c086027a861d9709252d854a6c56b37a5dc771f80
 :url: https://github.com/aisuneko/dicts_for_aard2/raw/master/archwiki-20221126.slob
+
+NIST Dictionary of Algorithms and Data Structures (DADS)
+========================================================
+:file: dads.slob
+:size: 363KB
+:sha1: dd1cf68704caece0ecf2454442f2b1b1837b1827
+:sha256: 3b69a315c1144d0259c3167625881c5cdd8f391e3826cbe7fe8697486e18f008
+:url: https://github.com/benrosenberg/nist-dads-slob-dict/raw/main/dads.slob

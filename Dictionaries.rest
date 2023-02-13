@@ -1238,6 +1238,26 @@ Sinhala-English Dictionary
 :url: https://cloud.disroot.org/s/ebxe6HFqBH3rbJ5
 :notes: Sinhala script dictionary made with ucsc.cmb.ac.lk data, converted from stardict with pyglossary
 
+English-Sinhala (Roman) Dictionary
+===========================================================
+:file: english-sinhala_roman-120908.slob
+:size: 2202388
+:sha1: 918ca86bae3c944f79e7cc3847c597d7b9ea7983
+:sha256: ddb25d030cb835cb59e012257e99169c27613fcad0531caeea95c40f9ed4c0af
+:site: https://gitlab.com/-/snippets/2498894
+:url: https://cloud.disroot.org/s/Nc8pAw6GnrJnEPi
+:notes: Romanized Sinhala dictionary
+
+Sinhala (Roman)-English Dictionary
+===========================================================
+:file: english-sinhala-iast-120908.slob
+:size: 1856200
+:sha1: de47906b4590c83f4aa20da348793453827637d7
+:sha256: b67230770d0fe23ced055b19d8fff0d02ab85377af5c526b0b7413d1a3870502
+:site: https://gitlab.com/-/snippets/2498894
+:url: https://cloud.disroot.org/s/zAWdMpL43NkAEEn
+:notes: Romanized Sinhala dictionary
+
 ArchWiki
 ========
 :file: archwiki-20221126.slob

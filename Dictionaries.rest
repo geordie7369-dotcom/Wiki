@@ -1,24 +1,22 @@
-**These are dictionaries for** `Aard 2`_ **.  
-
 **Please report issues with dictionaries and downloads at** http://aarddict.org/forum
 
 When adding new download links:
 
-- Verify that each of your links is working. 
+- Verify that each of your links is working.
 
-- Check again, once in a while, and update or remove your own links, if they are broken. 
+- Check again, once in a while, and update or remove your own links, if they are broken.
 
-- Do not remove links added by others, even if you compiled newer version of the same content.  Chances are, that e.g. older torrents are seeded by more people and hence are easier to download. 
+- Do not remove links added by others, even if you compiled newer version of the same content.  Chances are, that e.g. older torrents are seeded by more people and hence are easier to download.
 
-- Please do not use link shorteners (e.g. *bit.ly* or *goo.gl*), as they are of no practical use here, but conceal the real download location. 
+- Please do not use link shorteners (e.g. *bit.ly* or *goo.gl*), as they are of no practical use here, but conceal the real download location.
 
-- When choosing a download location for your slob file(s), please keep in mind that Aard is available for a variety of platforms.  Hence users of Aard shall be able to conveniently download your file(s) directly on their devices, e.g. under Android. 
+- When choosing a download location for your slob file(s), please keep in mind that Aard is available for a variety of platforms.  Hence users of Aard shall be able to conveniently download your file(s) directly on their devices, e.g. under Android.
 
-  + Thus simple http(s) download locations are preferable, as files can be easily downloaded with any browser. 
+  + Thus simple http(s) download locations are preferable, as files can be easily downloaded with any browser.
 
-  + Torrents require a client for the BitTorrent protocol, but many such clients are available for all common platforms, so this also constitutes an easily accessible way for most Aard users. 
+  + Torrents require a client for the BitTorrent protocol, but many such clients are available for all common platforms, so this also constitutes an easily accessible way for most Aard users.
 
-  + File hosters using JavaScript heavily (e.g. for captchas) can be problematic for users of older browsers (e.g. when a mobile device only offers a WebKit based browser).  Google Drive seems to invest some effort into supporting older browsers (but is still problematic depending on the specific browser), while most other file hosters (which use JavaScript heavily) simply do not work with older browsers.  
+  + File hosters using JavaScript heavily (e.g. for captchas) can be problematic for users of older browsers (e.g. when a mobile device only offers a WebKit based browser).  Google Drive seems to invest some effort into supporting older browsers (but is still problematic depending on the specific browser), while most other file hosters (which use JavaScript heavily) simply do not work with older browsers.
 
   + File hosters demanding to download and execute a binary file for x86 processors or alternatively to install an app for Android  (e.g. *mega.nz* or *mega.co.nz*) should be avoided for security reasons alone, but also limit the ability to download files to the few platforms (rsp. versions of Windows and Android) the file hoster actively supports.
 
@@ -123,18 +121,17 @@ Wikipedia
 =========
 
 Alemannic
--------
+---------
 :file: alswiki-20230101.slob
 :size: 76 MB
 :sha1: in alswiki-20230101.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/alswiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
-:note: The *.vol version is identical with 4GB parts for FAT32 on devices not supporting larger file size.
+:note: The \*.vol version is identical with 4GB parts for FAT32 on devices not supporting larger file size.
 :note: Maintainer: AardFeeder at web.de
 :note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 :note: A more recent version may be available in the folder
-..
 
 English
 -------
@@ -150,7 +147,7 @@ The torrent download provides a single slob file only, though.
 :torrent 2023-02: magnet:?xt=urn:btih:ufrgf7phlerbd6z74zhvvzivmxdl7d7k&dn=enwiki-20230201.slob&xl=20955777701&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
 :note: There may be a more recent version in the url folder as mentioned here
-:note: enwikiYYYYMMDD-slob has all data in one file. 
+:note: enwikiYYYYMMDD-slob has all data in one file.
 :note: enwikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G.
 :note: Maintainer: AardFeeder at web.de
 :note: Questions: https://groups.google.com/forum/#!forum/aarddict
@@ -176,7 +173,7 @@ Simple English
 :files: simplewiki-20230101.slob
 :size: 265 MB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/simplewiki/
-note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
 :note: There may be a more recent version in the url folder as mentioned here
 :note: Maintainer: AardFeeder at web.de
 :note: Questions: https://groups.google.com/forum/#!forum/aarddict
@@ -188,8 +185,8 @@ German
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
 :torrent 2023-02: magnet:?xt=urn:btih:bdoxfavdueiveddsjatgemporwx2f5ki&dn=dewiki-20230201.slob&xl=7321073329&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 :note: There may be a more recent version in the url folder as mentioned here
-:note: dewikiYYYYMMDD-slob brings all data in one file. 
-:note: dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G. 
+:note: dewikiYYYYMMDD-slob brings all data in one file.
+:note: dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G.
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
 :note: Maintainer: AardFeeder at web.de
 :note: Questions: https://groups.google.com/forum/#!forum/aarddict
@@ -373,7 +370,6 @@ Japanese
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/jawiki/
 :note: There may be a more recent version in the folder
 :note: multi volume version in the same folder
-..
 
 Arabic
 ------
@@ -402,7 +398,7 @@ Italian
 ..
 
 :file: itwiki-20170210.slob
-:size: 3092157625 
+:size: 3092157625
 :sha1: 7e45631e2e97d46906549fe12da8e3c65b831343
 :torrent: magnet:?xt=urn:btih:0b7b8a4d50f8be4cf150a6d2d88812fb6ef5e439&dn=itwiki-20170210.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
@@ -460,8 +456,7 @@ Greek
 
 
 Khmer (Cambodia)
-------
-
+----------------
 
 
 Korean
@@ -505,6 +500,7 @@ English
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 
 ..
+
 :file: enwiktionary-20170108.slob
 :size: 896839219
 :sha1: fcccf6fb829c0beeb29b2c247dce861e4e73ec33
@@ -524,7 +520,6 @@ Simple English
 :sha1: f49ab9bb5462817f36999cf7fb73a70ed044610a
 :url: https://drive.google.com/file/d/14gdYLVwvq1cyirIxUvQNuUULWAapC0g6/view?usp=sharing
 
-..
 Arabic
 ------
 :file: arwiktionary-20200103.slob
@@ -549,7 +544,7 @@ French
 ------
 :file: frwiktionary_2021-02-13.slob
 :size: http://7fw.de/download/wiki/fr/frwiktionary_2021-02-13.size.txt
-:sha1: http://7fw.de/download/wiki/fr/frwiktionary_2021-02-13.sha.txt 
+:sha1: http://7fw.de/download/wiki/fr/frwiktionary_2021-02-13.sha.txt
 :url:  http://7fw.de/download/wiki/fr/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: files under download url could be newer than mentioned here
@@ -978,10 +973,10 @@ Russian
 :url: https://drive.google.com/file/d/1F08GDy-SWgIq2DKzY6xbG6UTJ3IthGst/view?usp=sharing
 
 Hitchwiki, Nomadwiki and Trashwiki
-=========
+==================================
 
 Hitchwiki
--------
+---------
 
 :file: hitchwiki-org-en-20210217.slob
 :size: 5.6 MB
@@ -1012,7 +1007,7 @@ Hitchwiki
 :url: https://mega.co.nz/#!jBpHzQhR!vwNPpB7E1aXLyQEzHXLVPYemY1HnUCwOd34tAyOLZ9Q
 
 Trashwiki
--------
+---------
 
 :file: trashwiki-org-w-20210217.slob
 :size: 1.63 MB
@@ -1025,7 +1020,7 @@ Trashwiki
 :url: https://drive.infomaniak.com/app/share/170550/73bfa9fd-0d07-442e-bb94-2eef5bd0ad0f/preview/unknown/15
 
 Nomadwiki
--------
+---------
 
 :file: nomadwiki-org-w-20210217.slob
 :size: 1.88 MB
@@ -1054,7 +1049,7 @@ Wikispecies
 :url: https://mega.nz/#!wokEHThK!C_lNmbTF_zMpnDsMJ6kadQGZ0tGalNJLgqhic83OZXA
 
 PsychonautWiki
-===========
+==============
 
 :file: psychonautwiki-org-w-20210217.slob
 :size: 6.33 MB
@@ -1069,7 +1064,7 @@ Lurkmore
 :url: https://drive.google.com/file/d/12ehpFoG7wUvlZlgGkaR58bq8KrPPjMjg/view?usp=sharing
 
 imfdb.org (the Internet Movie Firearms Database)
-========
+================================================
 
 :file: www-imfdb-org-20181116.lzma2.slob
 :size: 41.2 MiB
@@ -1077,7 +1072,7 @@ imfdb.org (the Internet Movie Firearms Database)
 :url: https://drive.google.com/file/d/1O0s28GmUMFp0QSNDuYhPtJtJlM4WS9Fn/view?usp=sharing
 
 cppreference.com (C++ reference)
-=========
+================================
 
 English
 -------
@@ -1160,7 +1155,7 @@ Koch-Wiki
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 
 English-Tagalog Dictionary
-=========
+==========================
 - based on Diccionario Ingles-Español-Tagalog by Sofronio G. Calderón (https://www.gutenberg.org/ebooks/20738)
 
 =================================  ======== =============================================================
@@ -1191,7 +1186,7 @@ ECDICT English-Chinese dictionary
 :size: 297468332
 :sha1: 5bfa3d214ba9c4f4030aa9c12870cc1c86176a88
 :site: https://github.com/skywind3000/ECDICT-ultimate
-:notes: The "ultimate" version provides more words, but its license is not sure for now, while the "enhanced" version above is licensed under MIT. 
+:notes: The "ultimate" version provides more words, but its license is not sure for now, while the "enhanced" version above is licensed under MIT.
 :url: https://drive.google.com/file/d/1WFCD60JDuK8L8-iGqZT4xY9n60_xVrCO/view?usp=sharing
 
 Digital Pāḷi Dictionary

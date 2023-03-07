@@ -24,10 +24,6 @@ When adding new download links:
 .. _Aard 2: http://aarddict.org
 
 
-.. contents:: **Table of Contents**
-   :depth: 2
-
-
 How To Download?
 ================
 Some of the download links below are BitTorrent_ magnet_ resource

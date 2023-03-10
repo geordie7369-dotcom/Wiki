@@ -207,6 +207,17 @@ Ukrainian
 Russian
 -------
 
+:files: ruwiki-20230301.slob
+:size: 6.2 GB
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/ruwiki/
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+..
+
 :url: https://dl.aarddict.org/ruwiki-NS0-20221001-ENTERPRISE-HTML.slob
 :sha1: d6d6697b0d9a71c3f4cf480915bbe087f2b69097
 :size: 6.6G
@@ -234,17 +245,7 @@ Russian
 :sha1:	c0f3ba9be1560f0323c27580e51eeca445422f75
 :url: https://drive.google.com/open?id=1O5f_m8qrz-NnrPbH3SSsjuQvORi-PJfl
 :torrent: magnet:?xt=urn:btih:681EEB0C186417A9A2DB7D57FB2411A38A4730B8&dn=ruwikipedia-20191209.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=http%3a%2f%2fretracker.hq.ertelecom.ru%2fannounce
-
-:files: ruwiki-20230101.slob
-:size: 6.1 GB
-:url: http://ftp.halifax.rwth-aachen.de/aarddict/ruwiki/
-:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
-:note: There may be a more recent version in the url folder as mentioned here
-:note: Maintainer: AardFeeder at web.de
-:note: Questions: https://groups.google.com/forum/#!forum/aarddict
-:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
-
-..
+.
 
 Multi-volume Russian
 ~~~~~~~~~~~~~~~~~~~~

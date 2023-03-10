@@ -48,10 +48,23 @@ On Android platform TotalCommander offers an addin for FTP with resume capabilit
 
 WordNet
 =======
+
+`Open English Wordnet`_
+-----------------------
+:file: open-english-wordnet-2022.slob
+:size: 17478253
+:sha1: dd762dd894b84abf117a34b3a875127f6dafe310
+:url: https://drive.google.com/file/d/1stA-e9Cq6Ioo4Umc0C3hq4tSwH_FD2B3/view?usp=sharing
+
+`Princeton`_
+------------
 :file: wordnet-3.1.slob
 :size: 25216912
 :sha1: 622e697cb00420cb25c4f070b33fed3068889864
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8REVrM3QzSUE0MXc/view?usp=sharing&resourcekey=0-mAo2G3EQRhDplXPEOJUypw
+
+.. _Open English Wordnet: https://en-word.net/
+.. _Princenton: https://wordnet.princeton.edu/
 
 FreeDict
 ========
@@ -245,7 +258,7 @@ Russian
 :sha1:	c0f3ba9be1560f0323c27580e51eeca445422f75
 :url: https://drive.google.com/open?id=1O5f_m8qrz-NnrPbH3SSsjuQvORi-PJfl
 :torrent: magnet:?xt=urn:btih:681EEB0C186417A9A2DB7D57FB2411A38A4730B8&dn=ruwikipedia-20191209.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=http%3a%2f%2fretracker.hq.ertelecom.ru%2fannounce
-.
+
 
 Multi-volume Russian
 ~~~~~~~~~~~~~~~~~~~~

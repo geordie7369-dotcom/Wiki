@@ -134,6 +134,7 @@ Alemannic
 :file: alswiki-20230101.slob
 :size: 76 MB
 :sha1: in alswiki-20230101.slob.sha
+:note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/alswiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
 :note: The \*.vol version is identical with 4GB parts for FAT32 on devices not supporting larger file size.
@@ -152,6 +153,7 @@ and can't read files larger than 4G.
 The torrent download provides a single slob file only, though.
 
 :files: enwiki-<date>
+:note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
 :torrent 2023-02: magnet:?xt=urn:btih:ufrgf7phlerbd6z74zhvvzivmxdl7d7k&dn=enwiki-20230201.slob&xl=20955777701&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
@@ -175,6 +177,7 @@ Simple English
 ~~~~~~~~~~~~~~
 :files: simplewiki-20230101.slob
 :size: 265 MB
+:note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/simplewiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
 :note: There may be a more recent version in the url folder as mentioned here
@@ -185,6 +188,7 @@ Simple English
 German
 ------
 :files: dewiki-<date>
+:note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
 :torrent 2023-02: magnet:?xt=urn:btih:bdoxfavdueiveddsjatgemporwx2f5ki&dn=dewiki-20230201.slob&xl=7321073329&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 :note: There may be a more recent version in the url folder as mentioned here
@@ -210,6 +214,7 @@ Ukrainian
 
 :files: ukwiki-20230101.slob
 :size: 3.1 GB
+:note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/ukwiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
 :note: There may be a more recent version in the url folder as mentioned here
@@ -222,6 +227,7 @@ Russian
 
 :files: ruwiki-20230301.slob
 :size: 6.2 GB
+:note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/ruwiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
 :note: There may be a more recent version in the url folder as mentioned here
@@ -276,6 +282,7 @@ and can't read files larger than 4G.
 
 :files: ruwiki-20230101-vol.slob
 :size: 6.1 GB
+:note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/ruwiki/
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
 :note: There may be a more recent version in the url folder as mentioned here
@@ -289,6 +296,7 @@ Persian
 
 :file: fawiki-20230101.slob
 :size: 1.2 GB
+:note: see updated version at
 :sha1: in fawiki-20230101.slob.sha
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/fawiki/
 :note: There may be a more recent version in the url folder as mentioned here
@@ -301,6 +309,7 @@ Persian
 Spanish
 -------
 :file: eswiki-<date>
+:note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/eswiki/
 :torrent 2023-02: magnet:?xt=urn:btih:s3qc76vmkgnx3tmtwfbyx4qgkc7bcqbx&dn=eswiki-20230201.slob&xl=4947198935&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
@@ -311,6 +320,7 @@ French
 The torrent provides a folder with 4GB limited slobs.
 
 :file: frwiki_<date>
+:note: see updated version at
 :url: http://7fw.de/download/wiki/fr/
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
 :note: splitted files for FAT32 are there too. All files under download url could be newer than mentioned here, as they are updated automatically.
@@ -326,9 +336,23 @@ Chinese
 :sha1: bd5899bd203ed4444921d30ecea8f9fad2440598
 :torrent: magnet:?xt=urn:btih:f511d64be1f5368f5cf267dcaed708f5a9d8d471&dn=zhwiki-20141129.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
+
+:file: zhwiki-20230301.slob
+:size: 3,1 G
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/zhwiki
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+
 Portuguese
 ----------
 :file: ptwiki-20230101*
+:note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/ptwiki/
 :size: 2.5GB
 :sha1: 4dac93a68c643ad9839b6f18032ee6a1e3ca579b
@@ -339,6 +363,7 @@ Japanese
 --------
 :file: jawiki-20230101.slob
 :size: 4,7 GB
+:note: see updated version at
 :sha1: jawiki-20220601.slob.sha1
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/jawiki/
 :note: There may be a more recent version in the folder
@@ -401,6 +426,7 @@ Dutch
 :file: nlwiki-20230101.slob
 :size: 2.5GB
 :sha1: 932874044561614b8254379e582c13f7aff8190d
+:note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/nlwiki/
 
 ..
@@ -450,6 +476,7 @@ Tamil
 :file: tawiki-20230101.slob
 :size: 264 MB
 :sha1: in tawiki-20230101.slob.sha1
+:note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/arwiki/
 :note: There may be a more recent version in the url folder as mentioned here
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
@@ -462,9 +489,10 @@ Wiktionary
 
 English
 -------
-:file: enwiktionary-20221020.slob
-:size: 2.4 GiB
-:sha1: in enwiktionary-20221020.slob.sha
+:file: enwiktionary-20230301.slob
+:size: 2.5 GiB
+:sha1: in enwiktionary-20230301.slob.sha
+:note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
 :note: There may be a more recent version in the url folder as mentioned here
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
@@ -476,6 +504,7 @@ Arabic
 ------
 :file: arwiktionary-20200103.slob
 :size: 11 MB
+:note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/arwiki
 :note: There may be a more recent version in the url folder as mentioned here
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
@@ -721,8 +750,9 @@ Wikibooks
 
 German
 ------
-:file: dewikibook-20210123.slob
-:size: 94 MB
+:file: dewikibooks-20230301.slob
+:size: 124 MB
+:note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
 :note: There may be a more recent version in the url folder as mentioned here
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
@@ -743,8 +773,9 @@ Wikiquote
 
 German
 ------
-:file: dewikiquote-20210123.slob
-:size: 8,5 MB
+:file: dewikiquote-20230301.slob
+:size: 7.6 MB
+:note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
 :note: There may be a more recent version in the url folder as mentioned here
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
@@ -804,8 +835,8 @@ German
 
 ..
 
-:file: dewikivoyage-20210124.slob
-:size: 85 MB
+:file: dewikivoyage-20230301.slob
+:size: 94 MB
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
 :note: There may be a more recent version in the url folder as mentioned here
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
@@ -846,6 +877,18 @@ Italian
 
 Wikiversity
 ===========
+
+German
+----------
+:file: dewikiversity-20230301.slob
+:size: 21 MB
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 
 Italian
 ----------

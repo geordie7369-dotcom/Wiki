@@ -1140,11 +1140,11 @@ Sinhala (Roman)-English Dictionary
 
 ArchWiki
 ========
-:file: archwiki-20221126.slob
-:size: 19081737
-:sha1: 00395dd60861cd85cd99573a843a040bec6fdc88
-:sha256: 00439085149ac8be26054e3c086027a861d9709252d854a6c56b37a5dc771f80
-:url: https://github.com/aisuneko/dicts_for_aard2/raw/master/archwiki-20221126.slob
+:file: archwiki-20230415.slob
+:size: 190634173
+:sha1: 3e681bd4cb2482973aec5462296db6902f370723
+:sha256: c1795e772d124e753181dc22fe5863c03b2c879c0e5dd669ac446130a895ecb1
+:url: https://github.com/aisuneko/dicts_for_aard2/raw/master/archwiki-20230415.slob
 
 NIST Dictionary of Algorithms and Data Structures (DADS)
 ========================================================

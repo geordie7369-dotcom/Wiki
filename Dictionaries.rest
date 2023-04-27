@@ -1,4 +1,5 @@
 **Please report issues with dictionaries and downloads at** http://aarddict.org/forum
+!!! Currently the RWTH ftp storage for Aard2 is down/empty. The Feb 2023 versions for EN, ES, FR and DE are available via Torrent download. !!!
 
 When adding new download links:
 

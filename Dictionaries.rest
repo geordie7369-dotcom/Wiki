@@ -1169,3 +1169,13 @@ NIST Dictionary of Algorithms and Data Structures (DADS)
 :sha1: dd1cf68704caece0ecf2454442f2b1b1837b1827
 :sha256: 3b69a315c1144d0259c3167625881c5cdd8f391e3826cbe7fe8697486e18f008
 :url: https://github.com/benrosenberg/nist-dads-slob-dict/raw/main/dads.slob
+
+Chinese Moegirlpedia (萌娘百科)
+===========================================================
+:file: zhmoegirl-20230507-alpha.slob
+:size: 1382718297
+:sha1: 4192e5712e9727865381c37a4edeb410923eb18c
+:sha256: 75e246cf8e601e389ff72edfe0ced2ded5095347f103316b282883c707af36f8
+:site: https://zh.moegirl.org.cn
+:url: https://github.com/aisuneko/dicts_for_aard2/releases/download/moegirl-alpha/zhmoegirl-20230507-alpha.slob
+:notes: **Alpha version**. **Images might fail to load**; other bugs might also exist.

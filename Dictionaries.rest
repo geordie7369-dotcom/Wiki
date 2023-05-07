@@ -1179,3 +1179,12 @@ Chinese Moegirlpedia (萌娘百科)
 :site: https://zh.moegirl.org.cn
 :url: https://github.com/aisuneko/dicts_for_aard2/releases/download/moegirl-alpha/zhmoegirl-20230507-alpha.slob
 :notes: **Alpha version**. **Images might fail to load**; other bugs might also exist.
+
+linux-sunxi wiki
+========
+:file: linux-sunxi-wiki-20230507.slob
+:size: 2502415
+:sha1: 28430ab758028bd17325b305825d3069043716da
+:sha256: 6510c05b1fb9d6d3710bc7497994bde8df506d76f2e58fab6480b45962941cca
+:site: https://linux-sunxi.org
+:url: https://github.com/aisuneko/dicts_for_aard2/raw/master/linux-sunxi-wiki-20230507.slob

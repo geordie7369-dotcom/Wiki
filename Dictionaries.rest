@@ -335,7 +335,6 @@ Spanish
 
 French
 ------
-The torrent provides a folder with 4GB limited slobs.
 
 :file: frwiki_<date>
 :note: see updated version at
@@ -346,6 +345,7 @@ The torrent provides a folder with 4GB limited slobs.
 
 :torrent 2023-02: magnet:?xt=urn:btih:dgkdpkxbbgmrgy7g4xibgp44jesxmux2&dn=frwiki_2023-02-02.slob&xl=5752655427&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
+This torrent provides a folder with 4GB limited slobs:
 :torrent 2023-03: magnet:?xt=urn:btih:ydvlihd5ovoyevwhelv2yjtnmi47yigx&dn=frwiki_2023-03-02_vol&xl=8620008632&fc=3&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
 

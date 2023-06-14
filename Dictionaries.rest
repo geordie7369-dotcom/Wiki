@@ -37,6 +37,8 @@ as
 - Transmission_
 - LibreTorrent_ (Android)
 
+For EN, ES, DE there are magnet links in the respective language section of below list. In addition, in the laguage sub-folder of http://ftp.halifax.rwth-aachen.de/aarddict/, there are .torrent files that include web seed links to RWTH as a backup (as magnets cannot carry this additional information).
+
 .. _BitTorrent: https://en.wikipedia.org/wiki/BitTorrent
 .. _magnet: https://en.wikipedia.org/wiki/Magnet_URI_scheme
 .. _Deluge: http://deluge-torrent.org/

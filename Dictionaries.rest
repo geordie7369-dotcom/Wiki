@@ -147,6 +147,7 @@ Alemannic
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 :note: A more recent version may be available in the folder
 
+
 English
 -------
 
@@ -172,7 +173,6 @@ The torrent download provides a single slob file only, though.
 :note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 
-
 Popular Articles
 ~~~~~~~~~~~~~~~~
 :name: enwiki-popular
@@ -193,6 +193,7 @@ Simple English
 :note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 
+
 German
 ------
 
@@ -200,11 +201,9 @@ German
 :note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
 
-:torrent 2023-02: magnet:?xt=urn:btih:bdoxfavdueiveddsjatgemporwx2f5ki&dn=dewiki-20230201.slob&xl=7321073329&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
-
-:torrent 2023-03: magnet:?xt=urn:btih:m55kwcbi6plrsemnf5l6ywn6gxuz4o4d&dn=dewiki-20230301.slob&xl=7361242961&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
-
 :torrent 2023-04: magnet:?xt=urn:btih:nv63kmz6ncoqvfzlwmkqtqyf4yrgiads&dn=dewiki-20230401.slob&xl=7400812683&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+
+:torrent 2023-06: magnet:?xt=urn:btih:djozgl4rtirytil54r3mfmjlp2rj6l3m&dn=dewiki-20230601.slob&xl=8688522751&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
 :note: There may be a more recent version in the url folder as mentioned here
 :note: dewikiYYYYMMDD-slob brings all data in one file.
@@ -213,6 +212,7 @@ German
 :note: Maintainer: AardFeeder at web.de
 :note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
 
 Ukrainian
 ---------
@@ -236,6 +236,7 @@ Ukrainian
 :note: Maintainer: AardFeeder at web.de
 :note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
 
 Russian
 -------
@@ -279,7 +280,6 @@ Russian
 :sha1:	c0f3ba9be1560f0323c27580e51eeca445422f75
 :url: https://drive.google.com/open?id=1O5f_m8qrz-NnrPbH3SSsjuQvORi-PJfl
 :torrent: magnet:?xt=urn:btih:681EEB0C186417A9A2DB7D57FB2411A38A4730B8&dn=ruwikipedia-20191209.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=http%3a%2f%2fretracker.hq.ertelecom.ru%2fannounce
-
 
 Multi-volume Russian
 ~~~~~~~~~~~~~~~~~~~~
@@ -328,11 +328,10 @@ Spanish
 :note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/eswiki/
 
-:torrent 2023-02: magnet:?xt=urn:btih:s3qc76vmkgnx3tmtwfbyx4qgkc7bcqbx&dn=eswiki-20230201.slob&xl=4947198935&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
-
-:torrent 2023-03: magnet:?xt=urn:btih:nxjnjigzspgltukjeez3dev5xek74z4y&dn=eswiki-20230301.slob&xl=4978831520&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
-
 :torrent 2023-04: magnet:?xt=urn:btih:ketd2mmjujtb4rlb7qteni2yjqn5yfn7&dn=eswiki-20230401.slob&xl=5014622491&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+:torrent 2023-06: magnet:?xt=urn:btih:casbwjvmi5mgqdr2rbsquw5vmppa66wr&dn=eswiki-20230601.slob&xl=6068800674&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
 
 French
 ------

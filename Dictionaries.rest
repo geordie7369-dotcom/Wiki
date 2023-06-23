@@ -223,8 +223,6 @@ Ukrainian
 
 ..
 
-:url: http://ftp.halifax.rwth-aachen.de/aarddict/ukwiki/ukwiki20221020-slob/
-
 ..
 
 :files: ukwiki-20230101.slob
@@ -294,6 +292,7 @@ and can't read files larger than 4G.
 :sha1:	7d31d65d887e40d66e85a811a1de0530564bb8b0
 :torrent: magnet:?xt=urn:btih:88CE1B848A4AFE9F8175087F6DBADEDC4BC0E66A&dn=ruwikipedia-20200504_split&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a1337%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
 
+..
 
 :files: ruwiki-20230101-vol.slob
 :size: 6.1 GB
@@ -411,9 +410,7 @@ Turkish
 
 Italian
 -------
-:file: itwiki-20190302.slob
-:size: 3.26 GB
-:url: https://mega.nz/#!dVwyiajZ!OO7jf53M-MDyq_pRnGjpd6ooElH_q-2G_89rt-TUSkk
+
 
 ..
 

@@ -346,6 +346,8 @@ French
 
 :torrent 2023-03: magnet:?xt=urn:btih:oloue7b3kgue4xmoenuo3gcmzk4tr7m7&dn=frwiki_2023-03-02.slob&xl=8620002588&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
+:torrent 2023-06: magnet:?xt=urn:btih:sqnasb222vvif3nsxwznh6gd3jd5svdd&dn=frwiki-20230601.slob&xl=9355473141&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+
 :note: This torrent provides a folder with 4GB limited slobs:
 :torrent 2023-03: magnet:?xt=urn:btih:ydvlihd5ovoyevwhelv2yjtnmi47yigx&dn=frwiki_2023-03-02_vol&xl=8620008632&fc=3&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 

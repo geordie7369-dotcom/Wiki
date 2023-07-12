@@ -437,10 +437,10 @@ Italian
 
 Polish
 ------
-:file: plwiki-20201002.slob
-:size: 3501164221
-:sha1: 057152835ed08f452f99dd8c20f2344512706308
-:torrent: magnet:?xt=urn:btih:ac25dca746b01c816ed8f74558716efe9156918a&dn=plwiki-20201002.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
+:file: plwiki-20230619.slob
+:size: 2.52 GiB
+:sha1: aee1b2ac4a58f64d6861e65e2a005baccece2636
+:torrent: magnet:?xt=urn:btih:8f7afb4a854c781378502b122161e3716cfeca29&dn=plwiki-20230619.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
 
 ..
 
@@ -769,10 +769,12 @@ Spanish
 
 Polish
 ------
-:file: plwiktionary-20200914.slob
-:size: 291877587
-:sha1: 4f310912d292887698042f5bf7a8f304e2d9e97b
-:url: magnet:?xt=urn:btih:d07ab828d3ceec09d0f7ce8c1e8de1c37df16191&dn=plwiktionary-20200914.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
+:file: plwiktionary-20230610.slob
+:size: 250 MiB
+:sha1: 0e3e0fded3f56d364ec5ec63d2eea3ea2a46e005
+:url: magnet:?xt=urn:btih:0245ece9e24864f1d734e0698d7ee7ab1362beda&dn=plwiktionary-20230610.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
+
+
 
 Wikibooks
 =========

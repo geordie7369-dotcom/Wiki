@@ -513,6 +513,15 @@ Tamil
 :note: Questions: https://groups.google.com/forum/#!forum/aarddict
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 
+Georgian (Kartuli)
+------
+:file: kawiki-20230523.slob
+:size: 284 MiB
+:sha1: 69a3786c4dd51fdc97f57fa525bbbd6b571f6a4c
+:url: magnet:?xt=urn:btih:a936090b614775ef862be12e92b54de6b8944ca2&dn=kawiki-20230523.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
+
+
+
 Wiktionary
 ==========
 
@@ -774,6 +783,12 @@ Polish
 :sha1: 0e3e0fded3f56d364ec5ec63d2eea3ea2a46e005
 :url: magnet:?xt=urn:btih:0245ece9e24864f1d734e0698d7ee7ab1362beda&dn=plwiktionary-20230610.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
 
+Georgian (Kartuli)
+------
+:file: kawiktionary-20230521.slob
+:size: 4.5 MiB
+:sha1: 514e6518c59eebaeb93d84ef795a48864a0be365
+:url: magnet:?xt=urn:btih:d9bfbe211daad5a50055ab0cd61a3e58f7911468&dn=kawiktionary-20230521.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
 
 
 Wikibooks

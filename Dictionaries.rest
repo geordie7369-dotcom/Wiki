@@ -331,7 +331,7 @@ Spanish
 
 :torrent 2023-06: magnet:?xt=urn:btih:casbwjvmi5mgqdr2rbsquw5vmppa66wr&dn=eswiki-20230601.slob&xl=6068800674&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
-:torrent 2023-10: magnet:?xt=urn:btih:e2i5h2xtkqw4ihcfwqneyqf2aiy6iy4g&dn=frwiki-20231001.slob&xl=9614246372&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+:torrent 2023-10: magnet:?xt=urn:btih:jx4cmrp5jso3mid3dntu2l3r6m7zlw4q&dn=eswiki-20231001.slob&xl=6155818238&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 
 French

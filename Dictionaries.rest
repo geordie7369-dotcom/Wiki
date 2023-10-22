@@ -164,7 +164,7 @@ The torrent download provides a single slob file only, though.
 
 :torrent 2023-06: magnet:?xt=urn:btih:yw747q44nmskawxuyqfcj5etmwxff6dz&dn=enwiki-20230601.slob&xl=22176736999&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
-:torrent 2023-09: magnet:?xt=urn:btih:ysl4zv2abdoslabpaj4k7w4i2syubktm&dn=enwiki-20230901.slob&xl=22535979809&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent 2023-10: magnet:?xt=urn:btih:hnupsixoqmpu3a53dexxnlfl7t7u6vib&dn=enwiki-20231001.slob&xl=23045561864&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
 
 :note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
@@ -205,7 +205,7 @@ German
 
 :torrent 2023-06: magnet:?xt=urn:btih:djozgl4rtirytil54r3mfmjlp2rj6l3m&dn=dewiki-20230601.slob&xl=8688522751&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
-:torrent 2023-09: magnet:?xt=urn:btih:gq5635jmirtv2jl3vogfqxbgeagz234x&dn=dewiki-20230901.slob&xl=7717010575&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent 2023-10: magnet:?xt=urn:btih:v4jnqxog6gzdryh3nmvchwbiekbta4jo&dn=dewiki-20231001.slob&xl=8890225570&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
 :note: There may be a more recent version in the url folder as mentioned here
 :note: dewikiYYYYMMDD-slob brings all data in one file.
@@ -331,7 +331,7 @@ Spanish
 
 :torrent 2023-06: magnet:?xt=urn:btih:casbwjvmi5mgqdr2rbsquw5vmppa66wr&dn=eswiki-20230601.slob&xl=6068800674&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
-:torrent 2023-09: magnet:?xt=urn:btih:dsd456rmgphxgdv2nqiw2anamivprzjz&dn=eswiki-20230901.slob&xl=5712245914&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+:torrent 2023-10: magnet:?xt=urn:btih:e2i5h2xtkqw4ihcfwqneyqf2aiy6iy4g&dn=frwiki-20231001.slob&xl=9614246372&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 
 French
@@ -344,12 +344,9 @@ French
 :note: splitted files for FAT32 are there too. All files under download url could be newer than mentioned here, as they are updated automatically.
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 
-:torrent 2023-03: magnet:?xt=urn:btih:oloue7b3kgue4xmoenuo3gcmzk4tr7m7&dn=frwiki_2023-03-02.slob&xl=8620002588&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent 2023-06: magnet:?xt=urn:btih:sqnasb222vvif3nsxwznh6gd3jd5svdd&dn=frwiki-20230601.slob&xl=9355473141&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
-:torrent 2023-09: magnet:?xt=urn:btih:gsm44bakfnitql4euanfwossuuspzkpv&dn=frwiki-20230901.slob&xl=8866856595&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
-
-:note: This torrent provides a folder with 4GB limited slobs:
-:torrent 2023-03: magnet:?xt=urn:btih:ydvlihd5ovoyevwhelv2yjtnmi47yigx&dn=frwiki_2023-03-02_vol&xl=8620008632&fc=3&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent 2023-10: magnet:?xt=urn:btih:e2i5h2xtkqw4ihcfwqneyqf2aiy6iy4g&dn=frwiki-20231001.slob&xl=9614246372&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
 
 Chinese

@@ -575,11 +575,10 @@ Greek
 Russian
 -------
 
-:file: ruwiktionary-20210517.slob
+:file: ru-wiktionary-org-20231101.lzma2
 :size: 441 MiB
-:sha1: 9e4cac7832d63f782dceff61e4efb1a8b6aa480a
-:url: https://drive.google.com/file/d/1LVV4rc_SfsfqWsdWB8Z0tpKTpBWeh21x/view?usp=sharing
-:torrent: magnet:?xt=urn:btih:80455A441D2D5D171152DC78510B842E750511A6&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet
+:sha1: 3515f04ce63603644acbd0cb230b5297edcc9483
+:torrent: magnet:?xt=urn:btih:A35C12876FDE6F48DEC229A3B6C6D34B786A7F0A&dn=Aard&tr=http%3a%2f%2fbt4.t-ru.org%2fann%3fpk%3d10b4816ea2ec8e9dc2bed8fbd853c15d&tr=http%3a%2f%2fretracker.local%2fannounce&tr=http%3a%2f%2fretracker.hq.ertelecom.ru%2fannounce
 :note: Torrent includes other Russian dictionaries
 
 

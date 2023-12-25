@@ -1129,12 +1129,12 @@ ECDICT English-Chinese dictionary
 
 Digital Pāḷi Dictionary
 ===========================================================
-:file: dpd-2022-08-12.slob
-:size: 56129900
-:sha1: 5e8a22498dbd172ee0fa8fbe46c45a37922154f1
-:sha256: 38de1340a5541653e79aba8e3807c0f581cf9f92d560acbd2f6292b9775a5cbe
-:site: https://digitalpalidictionary.github.io
-:url: https://cloud.disroot.org/s/9SwSZYxaeGyQKxx
+:file: dpd-2023-11-27.slob
+:size: 459260485
+:sha1: 0dc66b2f49251a1a91cbab4c0ebfa261ffb8a5cd
+:sha256: d6670e104a66a7e9f34a0a6b170304ffe5492ec2a25e11c18fd3fe5fa1fd1acd
+:site: https://github.com/digitalpalidictionary/digitalpalidictionary/releases/tag/2023-11-27
+:url: https://mega.nz/file/1tthxZ6C#H1wdxy2g9gMhvOxtO89wSshqPEB2uvd8EqTfh6d1a3U
 :notes: Bilingual Pāli-English dictionary converted from GoldenDict (stardict) with pyglossary
 
 SBS Pāḷi-Russian Dictionary

@@ -1,1 +1,1 @@
-lol
+goto https://github.com/itkach/slob/wiki/newpage-bcz-older-one-isnt-working

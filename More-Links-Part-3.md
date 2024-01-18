@@ -1,0 +1,291 @@
+
+Wiktionary
+==========
+
+English
+-------
+:file: enwiktionary-20230301.slob
+:size: 2.5 GiB
+:sha1: in enwiktionary-20230301.slob.sha
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+Arabic
+------
+:file: arwiktionary-20200103.slob
+:size: 11 MB
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/arwiki
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeed at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+German
+------
+:url: http://7fw.de/download/wiki/de/
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
+
+French
+------
+:url: http://7fw.de/download/wiki/fr/
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
+
+Portuguese
+----------
+:file: ptwiktionary-20191227.slob
+:size: 108069902 bytes
+:sha1:  984545611e7d0ede09928784ab73d55b50896eaa
+:url: https://drive.google.com/file/d/10gqjRKhAXo1RSiAbr4hvkzO8UGu0BPhy/view?usp=sharing
+
+Greek
+-----
+:file: elwiktionary-NS0-20220420-ENTERPRISE-HTML.slob
+:size: 220642654
+:sha1: 123148e6d7333d21b0b93580e7f74695d8383d3a
+:url: https://drive.google.com/file/d/1smOliVW6uACTjx-ROrKQVmSTIT3oCROn/view?usp=sharing
+:url: https://dl.aarddict.org/elwiktionary-NS0-20220420-ENTERPRISE-HTML.slob
+
+Russian
+-------
+
+:file: ru-wiktionary-org-20231101.lzma2
+:size: 441 MiB
+:sha1: 3515f04ce63603644acbd0cb230b5297edcc9483
+:torrent: magnet:?xt=urn:btih:A35C12876FDE6F48DEC229A3B6C6D34B786A7F0A&dn=Aard&tr=http%3a%2f%2fbt4.t-ru.org%2fann%3fpk%3d10b4816ea2ec8e9dc2bed8fbd853c15d&tr=http%3a%2f%2fretracker.local%2fannounce&tr=http%3a%2f%2fretracker.hq.ertelecom.ru%2fannounce
+:note: Torrent includes other Russian dictionaries
+
+
+Korean
+------
+:file: ko-m-wiktionary-org-20150123.lzma2.slob
+:size: 50MB
+:sha1: 5be33c1e8c8b5ab4702098b3f0678c1adb750e3e
+:url: https://bit.ly/1Lj73eT
+
+Swedish
+-------
+
+:file: svwiktionary-20211108.slob
+:size: 96591258
+:sha1: d9fb843897d5f16ca34ecebb5010b222a912ecbe
+:url: `<https://drive.google.com/file/d/1xxi9VNonMc49QevkcbYYEadbxZNP2sJ_/view?usp=sharing>`_
+
+Japanese
+--------
+:file: ja-m-wiktionary-org-20150129.lzma2.slob
+:size: 32MB
+:sha1: 8ce03ce5d5ed955babd83419979865fe4fd17fcc
+:url: https://bit.ly/18CpagJ
+
+Dutch
+----------
+:file: nlwiktionary-20201009.slob
+:size: 176557571
+:sha1: eb1a6e9e2d8020e01cc26ed3c27d8e302a47ef0f
+:url: magnet:?xt=urn:btih:ea0e702a2d605f27a10c36d9c972cf287ae1480a&dn=nlwiktionary-20201009.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
+
+..
+
+:file: nlwiktionary-20160129.slob
+:size: 88884389
+:sha1: 643499307839959490d26ee867023f3ac67e0e19
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8UXZKamQwUWduMTA/view?usp=sharing
+
+Bengali
+-------
+:file: bnwiktionary-20160526.lzma2.slob
+:size: 0.6MB
+:sha1: 1b10406f4f3bf683120f9f471bf48f1d0dbeb524
+:url: https://goo.gl/rEJ6yT
+
+Gujarathi
+----------
+:file: guwiktionary-20160526.lzma2.slob
+:size: 0.3MB
+:sha1: 158c4e53c82ed18748e3d7973a1ff69ceeefa790
+:url: https://goo.gl/HRO7eb
+
+Hindi
+-------
+:file: hiwiktionary-20160526.lzma2.slob
+:size: 30MB
+:sha1: 37162fc1f937bc8e01d8bdbcfa6b26efabdbfefa
+:url: https://goo.gl/EsWJb4
+
+:file: hindiwiktionary_2021-01-17.slob
+:size: 43794135 Bytes
+:sha1: fad72724ef9f856442c94edea0174fc924eb0a38
+:url: https://7fw.de/download/wiki/hi/hindiwiktionary_2021-01-17.slob
+
+Kannada
+-------
+:file: knwiktionary-20160526.lzma2.slob
+:size: 26MB
+:sha1: 03987082916b2d1e29b96174dedfbdf5b6ac86e8
+:url: https://goo.gl/n6aI4i
+
+Malayalam
+---------
+:file: mlwiktionary-20160526.lzma2.slob
+:size: 16MB
+:sha1: 4ff6a4ec140b20e722a62d4c9e9d746e6ecbbd71
+:url: https://goo.gl/9sME7W
+
+:file: malayalamwiktionary_2021-01-17.slob
+:size: 16307648 Bytes
+:sha1: 92b6f35cd5126b8a8d8620f9d7ac2b0368f94290
+:url: https://7fw.de/download/wiki/ml/malayalamwiktionary_2021-01-17.slob
+
+Marathi
+----------
+:file: mrwiktionary-20160526.lzma2.slob
+:size: 0.6MB
+:sha1: 46579f008147ebca1916f94885f237eab736bd16
+:url: https://goo.gl/UFnl87
+
+Nepali
+-------
+:file: newiktionary-20160526.lzma2.slob
+:size: 3MB
+:sha1: fa61965233fb34b59262ae8e776cf69ee26e3747
+:url: https://goo.gl/frwhqe
+
+Odiya
+-------
+:file: orwiktionary-20160526.lzma2.slob
+:size: 20MB
+:sha1: 6481d956b183ee0486fc9e0bc763dd5c011ab497
+:url: https://goo.gl/eevj2z
+
+Punjabi
+-------
+:file: pawiktionary-20160526.lzma2.slob
+:size: 0.1MB
+:sha1: 2689f4c8148b1a4ef1e2489f2657bdee0cafed4c
+:url: https://goo.gl/7IUjt2
+
+Sanskrit
+--------
+:file: sawiktionary-20160526.lzma2.slob
+:size: 52MB
+:sha1: 915a194ef4e45a7ade25154afa3db651d471b29a
+:url: https://goo.gl/yuidre
+
+Sindhi
+------
+:file: sdwiktionary-20160526.lzma2.slob
+:size: 0.7MB
+:sha1: fc209551e6ddada681ae2189bad5fee16d4f7459
+:url: https://goo.gl/U51mkp
+
+Tamil
+-----
+:file: tawiktionary-20210401.slob
+:size: 52 MB
+:sha1: in tawiktionary-20210401.slob.sha
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/tawiki/
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+..
+
+:file: tawiktionary_2017-05-09.slob
+:size: 51504846
+:sha1: c86f80f5287a87413560aa6953562e9677fd69df
+:url: https://7fw.de/download/wiki/ta/tawiktionary_2017-05-09.slob
+
+Telugu
+-------
+:file: tewiktionary-20160526.lzma2.slob
+:size: 18MB
+:sha1: a0f40e2e0c6e460f108489ff7d52361996227eeb
+:url: https://goo.gl/32ctR9
+
+Urdu
+----
+:file: urwiktionary-20160526.lzma2.slob
+:size: 1MB
+:sha1: e7c06f2245ad5b403d10066c5145e2c3101a2723
+:url: https://goo.gl/uqqnsA
+
+Hebrew
+------
+:file: hewiktionary-20160327.slob
+:size: 10634229
+:sha1: dc16508ce32cb40c01296a3a74a52ff2974fd318
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8b2ZlOFZSejlfb0k/view?usp=sharing
+
+
+Italian
+-------
+:file: itwiktionary-20190823.slob
+:size: 81.1 MB
+:url: https://mega.nz/#!IQJhWApZ!SQJJVOQJkkqtx6bkTNa025q7inhsMQ9T0p9H2zf54cY
+
+..
+
+:file: itwiktionary-20181126.slob
+:size: 71.0 MB
+:url: https://mega.nz/#!5IZ0gCSZ!pG_g82BEmyJ9nZ7n9_UsSnP5ypYZG_N6aKRLvUXeIE8
+
+..
+
+:file: itwiktionary-20170116.slob
+:size: 63175771
+:sha1: 83a8636143a69f06a889baa04b209a43c3473185
+:url: https://drive.google.com/open?id=0B8ENyWhpePB8M1M4UWZnR2dxaG8
+
+Spanish
+-------
+:file: eswiktionary-20211107.slob
+:size: 134844578
+:sha1: bb638edffd0256c802750b745feceb28be187705
+:url: https://drive.google.com/file/d/1bKmg2oc8N6r_7TfQaQWTW_xlPd_msQM3/view?usp=sharing
+
+Polish
+------
+:file: plwiktionary-20230610.slob
+:size: 250 MiB
+:sha1: 0e3e0fded3f56d364ec5ec63d2eea3ea2a46e005
+:url: magnet:?xt=urn:btih:0245ece9e24864f1d734e0698d7ee7ab1362beda&dn=plwiktionary-20230610.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
+
+Georgian (Kartuli)
+------
+:file: kawiktionary-20230521.slob
+:size: 4.5 MiB
+:sha1: 514e6518c59eebaeb93d84ef795a48864a0be365
+:url: magnet:?xt=urn:btih:d9bfbe211daad5a50055ab0cd61a3e58f7911468&dn=kawiktionary-20230521.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
+
+
+Wikibooks
+=========
+
+German
+------
+:file: dewikibooks-20230301.slob
+:size: 124 MB
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+
+Italian
+-------
+:file: itwikibooks-20181117.slob
+:size: 30.1 MB
+:url: https://mega.nz/#!1dQi2Qra!AvJ987Vgr3PeQxwJebhmxeC9TiMW8t4vDkEGw99TGIo
+

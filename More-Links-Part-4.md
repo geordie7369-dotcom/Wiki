@@ -1,0 +1,406 @@
+
+Wikiquote
+=========
+
+German
+------
+:file: dewikiquote-20230301.slob
+:size: 7.6 MB
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+
+Italian
+-------
+:file: itwikiquote-20181118.slob
+:size: 61.2 MB
+:url: https://mega.nz/#!NUJklIzY!bZyfxTPXhdLstNni5gqWkcNK185Qg44YEcFRmuxeJAg
+
+
+English
+-------
+:file: enwikiquote-20150214.slob
+:size: 95819062
+:sha1: 4c4cf4ad3bb5673858cc13125b5bbcd8b92de5bf
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8VjdMZHNFN29wS2s/view?usp=sharing
+
+Simple English
+--------------
+:file: simple-wikiquote-org-20200727.lzma2.slob
+:size: 750 kiB
+:sha1: aca2f4e0d98579e14bc9b41e846b780c3a04541b
+:url: https://drive.google.com/file/d/1o1X5CFd7XcVsmQNBvAFAneroI8M-EiyK/view?usp=sharing
+
+Wikivoyage
+==========
+
+English
+-------
+
+:name: en-wikivoyage-org-w-20210218.slob
+:size: 148.2 MB
+:sha1: 13fbf4ff5494d76e5a2c5b0b61e825ee65e6b1ee
+:url: https://mashi.neocities.org/aard.html
+:note: First time for maintainer compiling a bigger wiki, theoretically no errors, but who knows.
+
+..
+
+
+..
+
+:name: enwikivoyage-20150822.slob
+:size: 93716009
+:sha1: e2e09dd0b94758410b83b794e743ba302156d804
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8Vkp4VE1EbHc0TzA/view?usp=sharing
+
+German
+-------
+:name: de-m-wikivoyage-org-20141125.lzma2.slob
+:size: 43.5 MB
+:url: https://mega.co.nz/#!KN5g0AxL!U8UitqlxFGV9h09W_lSTgNHU4rSeIxK21QZYIJbK9pY
+
+..
+
+:file: dewikivoyage-20230301.slob
+:size: 94 MB
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+Italian
+----------
+:name: itwikivoyage-20181113.slob
+:size: 27.0 MB
+:url: https://mega.nz/#!EUB0DQCL!SrXGaNBP9qnERVwTA00vtAzauEpBf0cuTatp2J_p2q4
+
+Portuguese
+----------
+:name: pt-m-wikivoyage-org-20141124.lzma2.slob
+:size: 5.5 MB
+:url: https://mega.co.nz/#!KB5jiRxL!W6XFaBtfRv-gNX90vL4jnxuhCi1wtfgNQah5H2YOyFY
+
+
+Wikisource
+==========
+
+Italian
+-------
+
+:file: itwikisource-20181201.slob
+:size: 236.1 MB
+:url: https://mega.nz/#!ZMIUUSRL!OIJb1u0tHce3xhopkhlOMSmj1R_4IriYiSn5yLPuAxA
+
+..
+
+:file: itwikisource-20141023.lzma2.slob
+:size: 135000711
+:sha1: cdd24505c58c6482663176cf4f50beab2a1ba259
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8Z21FSHNQSm50aG8/view?usp=sharing
+
+Wikiversity
+===========
+
+German
+----------
+:file: dewikiversity-20230301.slob
+:size: 21 MB
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+Italian
+----------
+:name: itwikiversity-20181115.slob
+:size: 16.9 MB
+:url: https://mega.nz/#!4AJGEIzS!dlVxNyZaeV3-xSyH8JNbWp5NKW2OSX3tbgwgsz4Eao8
+
+
+Hitchwiki, Nomadwiki and Trashwiki
+==================================
+
+Hitchwiki
+---------
+
+:file: hitchwiki-org-en-20210217.slob
+:size: 5.6 MB
+:url: https://mashi.neocities.org/aard.html
+
+..
+
+:file: hitchwiki-org-en-20210130.slob
+:size: 5.6 MB
+:url: https://drive.infomaniak.com/app/share/170550/73bfa9fd-0d07-442e-bb94-2eef5bd0ad0f/preview/unknown/13
+
+..
+
+:file: hitchwiki-en-20181205.slob
+:size: 4.8 MB
+:url: https://mega.nz/#!EVRxVA7D!P46HAP52xsvYLvJFAbq57IkqsTAaiCPuKJGrPXGtnbw
+
+..
+
+:file: hitchwiki-org-en-20141201.slob
+:size: 4.1 MB
+:url: https://mega.co.nz/#!rI4kRb6b!HF2N54vr5r0tBxkm1_q57LfKpdhRBZCZqn3l3NPUHsw
+
+..
+
+:file: hitchwiki-org-de-20141201.slob
+:size: 1.6 MB
+:url: https://mega.co.nz/#!jBpHzQhR!vwNPpB7E1aXLyQEzHXLVPYemY1HnUCwOd34tAyOLZ9Q
+
+Trashwiki
+---------
+
+:file: trashwiki-org-w-20210217.slob
+:size: 1.63 MB
+:url: https://mashi.neocities.org/aard.html
+
+..
+
+:file: trashwiki-org-20210130.slob
+:size: 1.6 MB
+:url: https://drive.infomaniak.com/app/share/170550/73bfa9fd-0d07-442e-bb94-2eef5bd0ad0f/preview/unknown/15
+
+Nomadwiki
+---------
+
+:file: nomadwiki-org-w-20210217.slob
+:size: 1.88 MB
+:url: https://mashi.neocities.org/aard.html
+
+..
+
+:file: nomadwiki-org-20210130.slob
+:size: 1.8 MB
+:url: https://drive.infomaniak.com/app/share/170550/73bfa9fd-0d07-442e-bb94-2eef5bd0ad0f/preview/unknown/14
+
+Wikispecies
+===========
+
+:file: specieswiki-20170212-lzma.slob
+:size: 151.5 MB
+:sha1: b24ce5fc7b792604e0910208ad18914b5901f419
+:sha256: 268e3c1b9d9ad03e035183f2960143d3b65ac62c38b2fec82c5558ee9e2e51ae
+:url: https://mega.nz/#!wokEHThK!C_lNmbTF_zMpnDsMJ6kadQGZ0tGalNJLgqhic83OZXA
+
+PsychonautWiki
+==============
+
+:file: psychonautwiki-org-w-20210217.slob
+:size: 6.33 MB
+:url: https://mashi.neocities.org/aard.html
+
+
+cppreference.com (C++ reference)
+================================
+
+Wikihow
+========
+
+:file: ru-wikihow-com-20200724.lzma2.slob
+:size: 158 MiB
+:sha1: 9d3f2fa4814647982afeacc2fef8d0e7532ed8ba
+:url: https://drive.google.com/file/d/1zrLPgOR_PjANbMRv7iTu_fJBKdWd8v4n/view?usp=sharing
+
+Uncyclopedia
+============
+
+:file: enuncyclopedia-20150308-2.slob
+:size: 69605051
+:sha1: 4c10254b484590b156a79c3462d425ff63ce57d3
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8NGV3SVZ3MGotTWM/view?usp=sharing
+
+
+The Collaborative International Dictionary of English V0.51
+===========================================================
+
+:file: gcide-0.51.slob
+:size: 16695606
+:sha1: ec2188ba2747234a56b7b247e64c876ce3907c65
+:url: https://drive.google.com/file/d/0By20YRvn1kWxdHNibmdZRmRTcTQ/view?usp=sharing&resourcekey=0-6Ly30ddB6ji8uzAvL6u_xA
+
+:file: gcide-0.52.lzma2.slob
+:size: 34709651
+:note: This is an updated version, converted from a v0.52 dictd package from AUR https://aur.archlinux.org/packages/dict-gcide/ by using pyglossary. Although it contains latest contents, it does not look as beautiful as the above v0.51 one, which is prefered for most people.
+:sha1: 8d277bbcee53af613897d7ba773bcbd15751391f
+:url: https://drive.google.com/file/d/1JwZ2JvO-s_wNmZsH5ItfuJPT_PIXNfku/view?usp=sharing
+
+
+The Jargon File
+===============
+
+:file: jargon-4.4.7-1.lzma2.slob
+:size: 457961
+:sha1: 2c4800dfc9bd4b26bd626af7ae57be2d27c3fb66
+:url: https://drive.google.com/file/d/0By20YRvn1kWxNzM1MXM0S2RlOFU/view?usp=sharing&resourcekey=0-PSXnrD3oevQ-jGNyVmB-Kg
+
+:file: jargon-4.4.7-3.slob
+:size: 684040
+:sha1: 9756a9019aecf5330ee30638f85e3c888f41fe6b
+:note: This version is converted from dict-jargon v4.4.7-3.1 deb package by using pyglossary, and its content styles are a bit more polished than the above one.
+:url: https://drive.google.com/file/d/1KrsdRLweeR1wfhzDLpj7fmw9e3R-j5y-/view?usp=sharing
+
+Koch-Wiki
+=========
+:file: kochwiki-20151010.slob
+:size: 12159876
+:sha1: 6c2fa788a0b2bb517fd70a81d1b57c106f735cae
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8cGNLekhWaHpra2M/view?usp=sharing
+
+:file: kochwiki_2017-11-08.slob
+:url: http://7fw.de/download/wiki/
+:note: files under download url could be newer than mentioned here. The kochwiki is in German.
+
+:file: kochwiki-20210124.slob
+:size: 21 MB
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+English-Tagalog Dictionary
+==========================
+- based on Diccionario Ingles-Español-Tagalog by Sofronio G. Calderón (https://www.gutenberg.org/ebooks/20738)
+
+=================================  ======== =============================================================
+File                               Size     URL
+=================================  ======== =============================================================
+English-Tagalog_Calderon1915.slob  745.18kB https://drive.google.com/open?id=0B5OqJWq3HuDeUURLcnpvS1dfNGc
+Tagalog-English_Calderon1915.slob  582.85kB https://drive.google.com/open?id=0B5OqJWq3HuDeZ2k3b0ZJUVcwX1k
+=================================  ======== =============================================================
+
+CC-CEDICT Chinese-English dictionary
+===========================================================
+
+:file: cedict.slob
+:size: 21134808
+:sha1: 2d8919781f5296ef4aa395efd5f8f482059a65c2
+:date: 2021-01-29
+:url: https://drive.google.com/file/d/1fGtsguzjXbaglKMe6WiriSPiMb7BVgkg/view?usp=sharing
+
+ECDICT English-Chinese dictionary
+===========================================================
+:file: ecdict-enhanced.slob
+:size: 216729395
+:sha1: ffeb1beff3ea6e21f7505197dc468f7f566078bb
+:site: https://github.com/skywind3000/ECDICT
+:url: https://drive.google.com/file/d/1mSNrIxim8yc2c9SP51r4q7FC0YK8lzqk/view?usp=sharing
+
+:file: ecdict-ultimate.slob
+:size: 297468332
+:sha1: 5bfa3d214ba9c4f4030aa9c12870cc1c86176a88
+:site: https://github.com/skywind3000/ECDICT-ultimate
+:notes: The "ultimate" version provides more words, but its license is not sure for now, while the "enhanced" version above is licensed under MIT.
+:url: https://drive.google.com/file/d/1WFCD60JDuK8L8-iGqZT4xY9n60_xVrCO/view?usp=sharing
+
+Digital Pāḷi Dictionary
+===========================================================
+:file: dpd-2023-11-27.slob
+:size: 459260485 (438M)
+:sha1: 0dc66b2f49251a1a91cbab4c0ebfa261ffb8a5cd
+:sha256: d6670e104a66a7e9f34a0a6b170304ffe5492ec2a25e11c18fd3fe5fa1fd1acd
+:site: https://github.com/digitalpalidictionary/digitalpalidictionary/releases/tag/2023-11-27
+:url: https://mega.nz/file/1tthxZ6C#H1wdxy2g9gMhvOxtO89wSshqPEB2uvd8EqTfh6d1a3U
+:notes: Bilingual Pāli-English dictionary converted from GoldenDict (stardict) with pyglossary
+
+SBS Pāḷi-Russian Dictionary
+===========================================================
+:file: ru-pali-dictionary-2022-08-26.slob
+:size: 10011253
+:sha1: 5da6dfaa465ecc481c30b2c1b541bb5366540f9a
+:sha256: 8e9dd852f27fe3738bf47306a93fcf46b2e30bd31fed7d6296181ce711bedbf1
+:site: https://sasanarakkha.github.io/study-tools/ru-pali-dictionary.html
+:url: https://cloud.disroot.org/s/wnzk6S3rGgM9sqk
+:notes: Bilingual Pāli-Russian dictionary converted from GoldenDict (stardict) with pyglossary
+
+English-Sinhala Dictionary
+===========================================================
+:file: english-sinhala-120908.slob
+:size: 2333074
+:sha1: d410048fa8496db4198783b0c7a02e9896f4d1ff
+:sha256: 8ea7edc7daea17057a50cc0b485bd94172d39ff918c05248f9bb5c27ec142798
+:site: http://www.sinhalenfoss.org/static/2008/09/stardict-%E0%B7%81%E0%B6%B6%E0%B7%8A%E0%B6%AF%E0%B6%9A%E0%B7%9D%E0%B7%81%E0%B6%BA%E0%B6%A7-%E0%B7%83%E0%B7%92%E0%B6%82%E0%B7%84%E0%B6%BD-%E0%B6%89%E0%B6%82%E0%B6%9C%E0%B7%8A%E2%80%8D%E0%B6%BB%E0%B7%93/
+:url: https://cloud.disroot.org/s/8TQrFDxQPgmEQcF
+:notes: Sinhala script dictionary made with ucsc.cmb.ac.lk data, converted from stardict with pyglossary
+
+Sinhala-English Dictionary
+===========================================================
+:file: sinhala-english-120908.slob
+:size: 2423892
+:sha1: dc7c54942cf5dd86620b74afa6e1426ac03d0636
+:sha256: ea1e20d348e5d3a47acc6d38032fa91193c6c4c40ced75df7d696d7802e13061
+:site: http://www.sinhalenfoss.org/static/2008/09/stardict-%E0%B7%81%E0%B6%B6%E0%B7%8A%E0%B6%AF%E0%B6%9A%E0%B7%9D%E0%B7%81%E0%B6%BA%E0%B6%A7-%E0%B7%83%E0%B7%92%E0%B6%82%E0%B7%84%E0%B6%BD-%E0%B6%89%E0%B6%82%E0%B6%9C%E0%B7%8A%E2%80%8D%E0%B6%BB%E0%B7%93/
+:url: https://cloud.disroot.org/s/ebxe6HFqBH3rbJ5
+:notes: Sinhala script dictionary made with ucsc.cmb.ac.lk data, converted from stardict with pyglossary
+
+English-Sinhala (Roman) Dictionary
+===========================================================
+:file: english-sinhala_roman-120908.slob
+:size: 2202388
+:sha1: 918ca86bae3c944f79e7cc3847c597d7b9ea7983
+:sha256: ddb25d030cb835cb59e012257e99169c27613fcad0531caeea95c40f9ed4c0af
+:site: https://gitlab.com/-/snippets/2498894
+:url: https://cloud.disroot.org/s/Nc8pAw6GnrJnEPi
+:notes: Romanized Sinhala dictionary
+
+Sinhala (Roman)-English Dictionary
+===========================================================
+:file: english-sinhala-iast-120908.slob
+:size: 1856200
+:sha1: de47906b4590c83f4aa20da348793453827637d7
+:sha256: b67230770d0fe23ced055b19d8fff0d02ab85377af5c526b0b7413d1a3870502
+:site: https://gitlab.com/-/snippets/2498894
+:url: https://cloud.disroot.org/s/zAWdMpL43NkAEEn
+:notes: Romanized Sinhala dictionary
+
+ArchWiki
+========
+:file: archwiki-20230415.slob
+:size: 190634173
+:sha1: 3e681bd4cb2482973aec5462296db6902f370723
+:sha256: c1795e772d124e753181dc22fe5863c03b2c879c0e5dd669ac446130a895ecb1
+:site: https://wiki.archlinux.org
+:url: https://github.com/aisuneko/dicts_for_aard2/raw/master/archwiki-20230415.slob
+
+NIST Dictionary of Algorithms and Data Structures (DADS)
+========================================================
+:file: dads.slob
+:size: 363KB
+:sha1: dd1cf68704caece0ecf2454442f2b1b1837b1827
+:sha256: 3b69a315c1144d0259c3167625881c5cdd8f391e3826cbe7fe8697486e18f008
+:url: https://github.com/benrosenberg/nist-dads-slob-dict/raw/main/dads.slob
+
+Chinese Moegirlpedia (萌娘百科)
+===========================================================
+:file: zhmoegirl-20230507-alpha.slob
+:size: 1382718297
+:sha1: 4192e5712e9727865381c37a4edeb410923eb18c
+:sha256: 75e246cf8e601e389ff72edfe0ced2ded5095347f103316b282883c707af36f8
+:site: https://zh.moegirl.org.cn
+:url: https://github.com/aisuneko/dicts_for_aard2/releases/download/moegirl-alpha/zhmoegirl-20230507-alpha.slob
+:notes: **Alpha version**. **Images might fail to load**; other bugs might also exist.
+
+linux-sunxi wiki
+========
+:file: linux-sunxi-wiki-20230507.slob
+:size: 2502415
+:sha1: 28430ab758028bd17325b305825d3069043716da
+:sha256: 6510c05b1fb9d6d3710bc7497994bde8df506d76f2e58fab6480b45962941cca
+:site: https://linux-sunxi.org
+:url: https://github.com/aisuneko/dicts_for_aard2/raw/master/linux-sunxi-wiki-20230507.slob

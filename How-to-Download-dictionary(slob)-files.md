@@ -1,5 +1,3 @@
-Downloading dictionary files. ( the .slob files ) 
-================
 ### Grab some .slob files from 
 * http://ftp.halifax.rwth-aachen.de/aarddict ( Multiple Languages ), maintained by AardFeeder at web.de
 * https://7fw.de/download/wiki/ ( Multiple Languages ), maintained by AardFeeder at web.de

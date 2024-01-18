@@ -1,0 +1,395 @@
+
+Wikipedia
+=========
+
+Alemannic
+---------
+:file: alswiki-20230101.slob
+:size: 76 MB
+:sha1: in alswiki-20230101.slob.sha
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/alswiki/
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
+:note: The \*.vol version is identical with 4GB parts for FAT32 on devices not supporting larger file size.
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+:note: A more recent version may be available in the folder
+
+
+English
+-------
+
+Multi-volume English
+~~~~~~~~~~~~~~~~~~~~
+This is version for SD card users with devices that only support FAT32
+and can't read files larger than 4G.
+The torrent download provides a single slob file only, though.
+
+:files: enwiki-<date>
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
+
+:torrent 2023-06: magnet:?xt=urn:btih:yw747q44nmskawxuyqfcj5etmwxff6dz&dn=enwiki-20230601.slob&xl=22176736999&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+
+:torrent 2023-10: magnet:?xt=urn:btih:hnupsixoqmpu3a53dexxnlfl7t7u6vib&dn=enwiki-20231001.slob&xl=23045561864&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+
+:torrent 2023-12: magnet:?xt=urn:btih:o6stcichq545zguiusqbjgg7v4j3kpja&dn=enwiki-20231201.slob&xl=22727935591&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
+:note: There may be a more recent version in the url folder as mentioned here
+:note: enwikiYYYYMMDD-slob has all data in one file.
+:note: enwikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G.
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+Popular Articles
+~~~~~~~~~~~~~~~~
+:name: enwiki-popular
+:size: 2.39 - 5 GB
+:refcount: 500 000 - 2 000 000
+:url: https://mega.co.nz/#F!qURRVZrY!WPFgTDCCMivj_7EPEff1TA
+:note: Doesn't contain references and infoboxes, popular article list generated from http://dumps.wikimedia.org/other/pagecounts-ez/
+
+Simple English
+~~~~~~~~~~~~~~
+:files: simplewiki-20230101.slob
+:size: 265 MB
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/simplewiki/
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+
+German
+------
+
+:files: dewiki-<date>
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
+
+:torrent 2023-06: magnet:?xt=urn:btih:djozgl4rtirytil54r3mfmjlp2rj6l3m&dn=dewiki-20230601.slob&xl=8688522751&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+
+:torrent 2023-10: magnet:?xt=urn:btih:v4jnqxog6gzdryh3nmvchwbiekbta4jo&dn=dewiki-20231001.slob&xl=8890225570&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+
+:torrent 2023-12: magnet:?xt=urn:btih:hqvicvixtcfa4gatllyawwdezjmaxqqh&dn=dewiki-20231201.slob&xl=8232094447&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+
+:note: There may be a more recent version in the url folder as mentioned here
+:note: dewikiYYYYMMDD-slob brings all data in one file.
+:note: dewikiYYYYMMDD-vol is for SD card users with devices that only support FAT32 and can't read files larger than 4G.
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+
+Ukrainian
+---------
+
+:url: https://dl.aarddict.org/ukwiki-NS0-20221001-ENTERPRISE-HTML.slob
+:sha1: 6c3b2e6313cc019fde897b2fea2980774153890c
+:size: 3.4G
+
+..
+
+..
+
+:files: ukwiki-20230101.slob
+:size: 3.1 GB
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/ukwiki/
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+
+Russian
+-------
+
+:files: ruwiki-20230301.slob
+:size: 6.2 GB
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/ruwiki/
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+..
+
+:url: https://dl.aarddict.org/ruwiki-NS0-20221001-ENTERPRISE-HTML.slob
+:sha1: d6d6697b0d9a71c3f4cf480915bbe087f2b69097
+:size: 6.6G
+
+..
+
+:file:	ruwiki-20210515.lzma2.slob
+:size:	5,8 GiB
+:sha1:	27de4f9d0dab9b98412eefd58b6286ef67b49702
+:url: https://drive.google.com/file/d/18KRc_t2liQzXgQv9-KTW62qBOj_E-3mi/view?usp=sharing
+:torrent: magnet:?xt=urn:btih:80455A441D2D5D171152DC78510B842E750511A6&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet
+:note: Torrent includes other Russian dictionaries
+
+..
+
+:file:	ruwikipedia-20200504.lzma2.slob
+:size:	5,20 GiB
+:sha1:	476285eeab8090dca43299034bef8f86ce1b0484
+:torrent: magnet:?xt=urn:btih:F61856455F16513AC6CC42ABC3F26FD90C23B571&dn=ruwikipedia-20200504.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a1337%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
+
+..
+
+:file:	ruwikipedia-20191209.lzma2.slob
+:size:	4,96 GiB
+:sha1:	c0f3ba9be1560f0323c27580e51eeca445422f75
+:url: https://drive.google.com/open?id=1O5f_m8qrz-NnrPbH3SSsjuQvORi-PJfl
+:torrent: magnet:?xt=urn:btih:681EEB0C186417A9A2DB7D57FB2411A38A4730B8&dn=ruwikipedia-20191209.lzma2.slob&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=http%3a%2f%2fretracker.hq.ertelecom.ru%2fannounce
+
+Multi-volume Russian
+~~~~~~~~~~~~~~~~~~~~
+This is version for SD card users with devices that only support FAT32
+and can't read files larger than 4G.
+
+:file:	ruwikipedia-20200504_split-01.slob (file 1 of 2)
+:size:	3,99 GiB
+:sha1:	46313f3b1f27685d190b62aa3b657c9467b173d0
+:file:	ruwikipedia-20200504_split-02.slob (file 2 of 2)
+:size:	1,20 GiB
+:sha1:	7d31d65d887e40d66e85a811a1de0530564bb8b0
+:torrent: magnet:?xt=urn:btih:88CE1B848A4AFE9F8175087F6DBADEDC4BC0E66A&dn=ruwikipedia-20200504_split&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a1337%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
+
+..
+
+:files: ruwiki-20230101-vol.slob
+:size: 6.1 GB
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/ruwiki/
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+
+Persian
+-------
+
+:file: fawiki-20230101.slob
+:size: 1.2 GB
+:note: see updated version at
+:sha1: in fawiki-20230101.slob.sha
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/fawiki/
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links, table of contents.
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+
+Spanish
+-------
+
+:file: eswiki-<date>
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/eswiki/
+
+:torrent 2023-06: magnet:?xt=urn:btih:casbwjvmi5mgqdr2rbsquw5vmppa66wr&dn=eswiki-20230601.slob&xl=6068800674&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+:torrent 2023-10: magnet:?xt=urn:btih:jx4cmrp5jso3mid3dntu2l3r6m7zlw4q&dn=eswiki-20231001.slob&xl=6155818238&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+:torrent 2023-12: magnet:?xt=urn:btih:4425kpu37k6ywhrmakz3erfhuo45owlt&dn=eswiki-20231201.slob&xl=5909305599&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+
+French
+------
+
+:file: frwiki_<date>
+:note: see updated version at
+:url: http://7fw.de/download/wiki/fr/
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/frwiki/
+:note: splitted files for FAT32 are there too. All files under download url could be newer than mentioned here, as they are updated automatically.
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+:torrent 2023-06: magnet:?xt=urn:btih:sqnasb222vvif3nsxwznh6gd3jd5svdd&dn=frwiki-20230601.slob&xl=9355473141&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+
+:torrent 2023-10: magnet:?xt=urn:btih:e2i5h2xtkqw4ihcfwqneyqf2aiy6iy4g&dn=frwiki-20231001.slob&xl=9614246372&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+
+:torrent 2023-12: magnet:?xt=urn:btih:is2ipzd2ueex3gfnv5l2pyz42rpoy4d6&dn=frwiki-20231201.slob&xl=9416245759&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+
+
+Chinese
+-------
+:file: zhwiki-20141129.ext_img.lzma2.slob
+:size: 1399691637
+:sha1: bd5899bd203ed4444921d30ecea8f9fad2440598
+:torrent: magnet:?xt=urn:btih:f511d64be1f5368f5cf267dcaed708f5a9d8d471&dn=zhwiki-20141129.ext_img.lzma2.slob&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+..
+
+:file: zhwiki-20230601.slob
+:size: 2.5 G
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/zhwiki
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+
+Portuguese
+----------
+:file: ptwiki-20230601.slob
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/ptwiki/
+:size: 2.9GB
+:sha1: ptwiki-20230601.slob.sha1
+:note: There may be a more recent version in the folder
+
+..
+
+Japanese
+--------
+:file: jawiki-20230101.slob
+:size: 4,7 GB
+:sha1: jawiki-20220601.slob.sha1
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/jawiki/
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+
+Arabic
+------
+
+:file: arwiki-20230601.slob
+:size: 2,5 GB
+:sha1: in arwiki-20230601.slob.sha1
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/arwiki/
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+Turkish
+-------
+:url: https://dl.aarddict.org/trwiki-NS0-20220401-ENTERPRISE-HTML.slob
+:sha1: https://dl.aarddict.org/trwiki-NS0-20220401-ENTERPRISE-HTML.slob.sha1
+
+Italian
+-------
+
+
+..
+
+:file: itwiki-20170210.slob
+:size: 3092157625
+:sha1: 7e45631e2e97d46906549fe12da8e3c65b831343
+:torrent: magnet:?xt=urn:btih:0b7b8a4d50f8be4cf150a6d2d88812fb6ef5e439&dn=itwiki-20170210.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+..
+
+:file: itwiki-20150317.slob
+:size: 2538016017
+:sha1: 935120ae3c95a4a8ecb739ca895ffe657f190d02
+:torrent: magnet:?xt=urn:btih:39823318e9021a8d7568652edcc1420379fe2de8&dn=itwiki-20150317.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+..
+
+Polish
+------
+:file: plwiki-20230619.slob
+:size: 2.52 GiB
+:sha1: aee1b2ac4a58f64d6861e65e2a005baccece2636
+:torrent: magnet:?xt=urn:btih:8f7afb4a854c781378502b122161e3716cfeca29&dn=plwiki-20230619.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
+
+..
+
+
+:file: pl-m-wikipedia-org_23.03.2015.lzma2.slob
+:size: 1.95 Gb
+:url: https://mega.co.nz/#F!cN5TCQLS!4oJj1knwdgBfOVASfAauow
+
+Dutch
+-----
+
+:file: nlwiki-20230101.slob
+:size: 2.5GB
+:sha1: 932874044561614b8254379e582c13f7aff8190d
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/nlwiki/
+
+..
+
+Swedish
+-------
+:file: svwiki-20150415.slob
+:size: 1322174822
+:sha1: f0bb0c29adc22c04efe287c5f403645ed7351127
+:torrent: magnet:?xt=urn:btih:91bf8f86fb32514cbf302e437883ab9f681575da&dn=svwiki-20150415.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+Vietnamese
+----------
+:file: viwiki-20150421.slob
+:size: 672331337
+:sha1: bd0446e044d8a83c0f69920a0529fea2e3071581
+:torrent: magnet:?xt=urn:btih:635fabd6a659ce71a0252f2810ca039876d6b7b9&dn=viwiki-20150421.slob&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+
+Greek
+-----
+:url: https://drive.google.com/file/d/1xxEpluWFw6nMDyR395TOrEOafzAlEuSe/view?usp=sharing
+:url: https://dl.aarddict.org/elwiki-NS0-20220420-ENTERPRISE-HTML.slob
+:file: elwiki-NS0-20220420-ENTERPRISE-HTML.slob
+:size: 707372686
+:sha1: f971d449fac240f96b922074f12ee33945f3f3ac
+
+
+Khmer (Cambodia)
+----------------
+
+
+Korean
+------
+:file: kowiki-20150426.slob
+:size: 542051420
+:sha1: 5efe9c0ce9d0483862984aecc3d81d442887adc9
+:url: https://drive.google.com/file/d/0B8ENyWhpePB8LTc0eGRHZlU1Mms/view?usp=sharing
+
+Indonesian
+----------
+:url: https://dl.aarddict.org/idwiki-NS0-20220401-ENTERPRISE-HTML.slob
+:sha1: https://dl.aarddict.org/idwiki-NS0-20220401-ENTERPRISE-HTML.slob.sha1
+
+Tamil
+-----
+
+:file: tawiki-20230101.slob
+:size: 264 MB
+:sha1: in tawiki-20230101.slob.sha1
+:note: see updated version at
+:url: http://ftp.halifax.rwth-aachen.de/aarddict/arwiki/
+:note: There may be a more recent version in the url folder as mentioned here
+:note: Dictionary does support LZMA2 compression, external picture download, language links, geo links.
+:note: Maintainer: AardFeeder at web.de
+:note: Questions: https://groups.google.com/forum/#!forum/aarddict
+:note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
+
+Georgian (Kartuli)
+------
+:file: kawiki-20230523.slob
+:size: 284 MiB
+:sha1: 69a3786c4dd51fdc97f57fa525bbbd6b571f6a4c
+:url: magnet:?xt=urn:btih:a936090b614775ef862be12e92b54de6b8944ca2&dn=kawiki-20230523.slob&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce
+
+

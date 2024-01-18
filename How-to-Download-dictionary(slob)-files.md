@@ -1,7 +1,8 @@
 ### Grab some .slob files from 
-* http://ftp.halifax.rwth-aachen.de/aarddict ( Multiple Languages ), maintained by AardFeeder at web.de
+* https://ftp.halifax.rwth-aachen.de/aarddict ( Multiple Languages ), maintained by AardFeeder at web.de
+* https://github.com/aisuneko/dicts_for_aard2/
 * https://7fw.de/download/wiki/ ( Multiple Languages ), maintained by AardFeeder at web.de
-* more links available in further pages.
+* much more links available in further pages.
 
 ### suggestion: Use these apps  
 #### for torrent  

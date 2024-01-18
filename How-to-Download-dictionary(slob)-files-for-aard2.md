@@ -5,8 +5,7 @@ https://7fw.de/download/wiki/ ( Multiple Languages ), maintained by AardFeeder a
 [much more links available in further pages.](https://github.com/itkach/slob/wiki) 
 ### suggestion: Use these apps to download ftp and torrents 
 
-[Easiest Way to Download : Video Explanation]  
-(https://rickroll.it/rickroll.mp4)
+[Easiest Way to Download : Video Explanation](https://rickroll.it/rickroll.mp4)  
 QBittorrent(desktop) http://qbittorrent.org/  
 LibreTorrent (android): https://f-droid.org/en/packages/org.proninyaroslav.libretorrent/  
 IDM( windows ) https://www.internetdownloadmanager.com/  

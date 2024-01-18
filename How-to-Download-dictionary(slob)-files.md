@@ -2,7 +2,7 @@
 https://ftp.halifax.rwth-aachen.de/aarddict ( Multiple Languages ), maintained by AardFeeder at web.de  
 https://github.com/aisuneko/dicts_for_aard2/  
 https://7fw.de/download/wiki/ ( Multiple Languages ), maintained by AardFeeder at web.de  
-much more links available in further pages.  
+[much more links available in further pages.](https://github.com/itkach/slob/wiki) 
 ### suggestion: Use these apps to download ftp and torrents 
 
 QBittorrent(desktop) http://qbittorrent.org/  

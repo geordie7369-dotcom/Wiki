@@ -7,4 +7,6 @@
 	* [more links part 2](https://github.com/itkach/slob/wiki/More-Links-Part-2)
 	* [more links part 3](https://github.com/itkach/slob/wiki/More-Links-Part-4)
 	* [more links part 4](https://github.com/itkach/slob/wiki/More-Links-Part-4)
-> this is done because github is showing rendering errors when file is too big.
+  
+  
+> this("divide into parts") is done because github is showing rendering errors when file is too big.

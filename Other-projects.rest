@@ -397,7 +397,7 @@ Chinese Moegirlpedia (萌娘百科)
 :notes: **Alpha version**. **Images might fail to load**; other bugs might also exist.
 
 linux-sunxi wiki
-========
+========================
 :file: linux-sunxi-wiki-20230507.slob
 :size: 2502415
 :sha1: 28430ab758028bd17325b305825d3069043716da

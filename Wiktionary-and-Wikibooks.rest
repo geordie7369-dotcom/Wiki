@@ -4,9 +4,9 @@ Wiktionary
 
 English
 -------
-:file: enwiktionary-20230301.slob
-:size: 2.5 GiB
-:sha1: in enwiktionary-20230301.slob.sha
+:file: enwiktionary-20241001.slob
+:size: 2.9 GiB
+:sha1: in 	enwiktionary-20241001.slob.sha1
 :note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
 :note: There may be a more recent version in the url folder as mentioned here

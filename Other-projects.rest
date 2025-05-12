@@ -1,3 +1,39 @@
+The Collaborative International Dictionary of English V0.51
+===========================================================
+
+:file: gcide-0.51.slob
+:size: 16695606
+:sha1: ec2188ba2747234a56b7b247e64c876ce3907c65
+:url: https://drive.google.com/file/d/0By20YRvn1kWxdHNibmdZRmRTcTQ/view?usp=sharing&resourcekey=0-6Ly30ddB6ji8uzAvL6u_xA
+
+:file: gcide-0.52.lzma2.slob
+:size: 34709651
+:note: This is an updated version, converted from a v0.52 dictd package from AUR https://aur.archlinux.org/packages/dict-gcide/ by using pyglossary. Although it contains latest contents, it does not look as beautiful as the above v0.51 one, which is prefered for most people.
+:sha1: 8d277bbcee53af613897d7ba773bcbd15751391f
+:url: https://drive.google.com/file/d/1JwZ2JvO-s_wNmZsH5ItfuJPT_PIXNfku/view?usp=sharing
+
+Moby Thesaurus 1.0-3
+====================
+
+:file: moby-thesaurus.slob
+:size: 11.1 MB
+:sha1: df2be0f19e74d8fb4c78637e6a4e74709508f21e
+:url: https://drive.google.com/file/d/114kTLbYOsrjv5EFB1wKAmueovcKfnvS2/view?usp=drivesdk
+:note: I got this from the arch wiki, and converted it from dict to slob format using pyglossary.
+
+The Jargon File
+===============
+
+:file: jargon-4.4.7-1.lzma2.slob
+:size: 457961
+:sha1: 2c4800dfc9bd4b26bd626af7ae57be2d27c3fb66
+:url: https://drive.google.com/file/d/0By20YRvn1kWxNzM1MXM0S2RlOFU/view?usp=sharing&resourcekey=0-PSXnrD3oevQ-jGNyVmB-Kg
+
+:file: jargon-4.4.7-3.slob
+:size: 684040
+:sha1: 9756a9019aecf5330ee30638f85e3c888f41fe6b
+:note: This version is converted from dict-jargon v4.4.7-3.1 deb package by using pyglossary, and its content styles are a bit more polished than the above one.
+:url: https://drive.google.com/file/d/1KrsdRLweeR1wfhzDLpj7fmw9e3R-j5y-/view?usp=sharing
 
 Wikiquote
 =========
@@ -223,36 +259,6 @@ Uncyclopedia
 :size: 69605051
 :sha1: 4c10254b484590b156a79c3462d425ff63ce57d3
 :url: https://drive.google.com/file/d/0B8ENyWhpePB8NGV3SVZ3MGotTWM/view?usp=sharing
-
-
-The Collaborative International Dictionary of English V0.51
-===========================================================
-
-:file: gcide-0.51.slob
-:size: 16695606
-:sha1: ec2188ba2747234a56b7b247e64c876ce3907c65
-:url: https://drive.google.com/file/d/0By20YRvn1kWxdHNibmdZRmRTcTQ/view?usp=sharing&resourcekey=0-6Ly30ddB6ji8uzAvL6u_xA
-
-:file: gcide-0.52.lzma2.slob
-:size: 34709651
-:note: This is an updated version, converted from a v0.52 dictd package from AUR https://aur.archlinux.org/packages/dict-gcide/ by using pyglossary. Although it contains latest contents, it does not look as beautiful as the above v0.51 one, which is prefered for most people.
-:sha1: 8d277bbcee53af613897d7ba773bcbd15751391f
-:url: https://drive.google.com/file/d/1JwZ2JvO-s_wNmZsH5ItfuJPT_PIXNfku/view?usp=sharing
-
-
-The Jargon File
-===============
-
-:file: jargon-4.4.7-1.lzma2.slob
-:size: 457961
-:sha1: 2c4800dfc9bd4b26bd626af7ae57be2d27c3fb66
-:url: https://drive.google.com/file/d/0By20YRvn1kWxNzM1MXM0S2RlOFU/view?usp=sharing&resourcekey=0-PSXnrD3oevQ-jGNyVmB-Kg
-
-:file: jargon-4.4.7-3.slob
-:size: 684040
-:sha1: 9756a9019aecf5330ee30638f85e3c888f41fe6b
-:note: This version is converted from dict-jargon v4.4.7-3.1 deb package by using pyglossary, and its content styles are a bit more polished than the above one.
-:url: https://drive.google.com/file/d/1KrsdRLweeR1wfhzDLpj7fmw9e3R-j5y-/view?usp=sharing
 
 Koch-Wiki
 =========

@@ -29,7 +29,7 @@ Rhyming dictionary
 :size: 12 MB
 :sha1: 5347d155799836e76bc0098726cf3329c54b8920
 :url: https://drive.google.com/file/d/1Fk8IvnoRIJK4YGxigI1NVhvyUz8nDtoS/view?usp=sharing
-:note: this comes from `This old sourceforge project <https://sourceforge.net/projects/rhyme/files/rhyme/0.9/>`_ - I used a bash script to convert the gnu databases to a csv file, then used pyglossary and the slob commandline to convert it to compressed slob format
+:note: This comes from `this old sourceforge project <https://sourceforge.net/projects/rhyme/files/rhyme/0.9/>`_ - I used a bash script to convert the gnu databases to a csv file, then used pyglossary and the slob commandline to convert it to compressed slob format
 
 The Jargon File
 ===============

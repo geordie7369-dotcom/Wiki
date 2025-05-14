@@ -15,11 +15,21 @@ The Collaborative International Dictionary of English V0.51
 Moby Thesaurus 1.0-3
 ====================
 
-:file: moby-thesaurus.slob
-:size: 11.1 MB
-:sha1: df2be0f19e74d8fb4c78637e6a4e74709508f21e
-:url: https://drive.google.com/file/d/114kTLbYOsrjv5EFB1wKAmueovcKfnvS2/view?usp=drivesdk
-:note: I got this from the arch wiki, and converted it from dict to slob format using pyglossary.
+:file: moby-thesaurus.lzma2.slob
+:size: 9.2 MB
+:sha1: 68c01180036d0c55f57b683f90fc7eea38d5c760
+:url: https://drive.google.com/file/d/1QZ5MOJr_oVz61FfpSuUUHhFrMGrkWg5x/view?usp=sharing
+:note: I got this from the arch wiki, and converted it from dict to slob format using pyglossary, and then compressed it and gave it a friendlier label using the slob commandline
+
+
+Rhyming dictionary
+====================
+
+:file: rhymes.lzma2.slob
+:size: 12 MB
+:sha1: 5347d155799836e76bc0098726cf3329c54b8920
+:url: https://drive.google.com/file/d/1Fk8IvnoRIJK4YGxigI1NVhvyUz8nDtoS/view?usp=sharing
+:note: this comes from [this old sourceforge project](https://sourceforge.net/projects/rhyme/files/rhyme/0.9/) - I used a bash script to convert the gnu databases to a csv file, then used pyglossary and the slob commandline to convert it to compressed slob format
 
 The Jargon File
 ===============

@@ -61,6 +61,12 @@ Russian
 :torrent: magnet:?xt=urn:btih:A35C12876FDE6F48DEC229A3B6C6D34B786A7F0A&dn=Aard&tr=http%3a%2f%2fbt4.t-ru.org%2fann%3fpk%3d10b4816ea2ec8e9dc2bed8fbd853c15d&tr=http%3a%2f%2fretracker.local%2fannounce&tr=http%3a%2f%2fretracker.hq.ertelecom.ru%2fannounce
 :note: Torrent includes other Russian dictionaries
 
+Konkani
+------
+:file: gom-m-wiktionary-2025-05-25.slob
+:size: 50MB
+:sha1: 228248d213e0c4c8ed5e17c0917c38e586e092ed
+:url: https://secure.ue.internxt.com/d/sh/file/78878f3a-72b0-4f10-ab58-6ca66a4c6e3a/932f97f64ba8c49c7bccff0513e8e7289807a38a09f228f6452b1933c01fc83d
 
 Korean
 ------

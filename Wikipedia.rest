@@ -196,11 +196,7 @@ Spanish
 :note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/eswiki/
 
-:torrent 2023-12: magnet:?xt=urn:btih:4425kpu37k6ywhrmakz3erfhuo45owlt&dn=eswiki-20231201.slob&xl=5909305599&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
-
-:torrent 2024-02: magnet:?xt=urn:btih:eijsv5xmwcp4el6s4uha3qha3zl2loqt&dn=eswiki-20240201.slob&xl=6090741756&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
-
-:torrent 2024-06: magnet:?xt=urn:btih:rot7nk3camxi2c3epkbgeqizxp43lk46&dn=eswiki-20240601.slob&xl=5656908999&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
+:torrent 2025-08: magnet:?xt=urn:btih:eusvpdxyc4atfv7rhk6kcqsh5neculmt&dn=eswiki20250201-vol&xl=6156443684&fc=2&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 :torrent 2024-12: magnet:?xt=urn:btih:5btlhb7c6mmtkxaw4ksg2csdfynckl4j&dn=eswiki-20241201.slob&xl=5734790066&fc=1&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 

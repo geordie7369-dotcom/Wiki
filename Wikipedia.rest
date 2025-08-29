@@ -30,11 +30,7 @@ The torrent download provides a single slob file only, though.
 :note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
 
-:torrent 2023-12: magnet:?xt=urn:btih:o6stcichq545zguiusqbjgg7v4j3kpja&dn=enwiki-20231201.slob&xl=22727935591&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
-
-:torrent 2024-02: magnet:?xt=urn:btih:kzw7hj464d2eg52awq23y2zqxod6rab5&dn=enwiki-20240201.slob&xl=23202553736&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
-
-:torrent 2024-06: magnet:?xt=urn:btih:xz4ynqbc6kbltg4hzfi6s2eaopeoxvgf&dn=enwiki-20240601.slob&xl=23760551054&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent 2025-08: magnet:?xt=urn:btih:pungb6hveuimycuqp5thwxkc4twrkt2b&dn=enwiki-20250801.slob&xl=25204808450&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
 :torrent 2024-12: magnet:?xt=urn:btih:ifkpqcshq2groqsxbgfnlnsfqnvmilly&dn=enwiki-20241201.slob&xl=24250959207&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 

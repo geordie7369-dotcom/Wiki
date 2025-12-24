@@ -30,6 +30,8 @@ The torrent download provides a single slob file only, though.
 :note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/
 
+:torrent 2025-12: magnet:?xt=urn:btih:teqk5tcdpdaksbcsik4bj3wr5bxm4xy6&dn=enwiki-20251201.slob&xl=25420839620&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+
 :torrent 2025-08: magnet:?xt=urn:btih:pungb6hveuimycuqp5thwxkc4twrkt2b&dn=enwiki-20250801.slob&xl=25204808450&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
 :torrent 2024-12: magnet:?xt=urn:btih:ifkpqcshq2groqsxbgfnlnsfqnvmilly&dn=enwiki-20241201.slob&xl=24250959207&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
@@ -69,6 +71,8 @@ German
 :files: dewiki-<date>
 :note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
+
+:torrent 2025-08: magnet:?xt=urn:btih:i2meqwozks34ocu2gdghonvwmakcujze&dn=dewiki-20251201.slob&xl=9395537584&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
 :torrent 2025-08: magnet:?xt=urn:btih:maavikd3pyeq5kuvlsmhegazypr3lzhb&dn=dewiki-20250801.slob&xl=8662570236&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 

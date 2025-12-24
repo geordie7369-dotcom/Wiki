@@ -217,6 +217,8 @@ French
 :note: splitted files for FAT32 are there too. All files under download url could be newer than mentioned here, as they are updated automatically.
 :note: Thanks to RWTH Aachen University https://www.rwth-aachen.de/ for high speed mirroring
 
+:torrent 2025-12: magnet:?xt=urn:btih:ch7utpoqh62fw7lddobm6elrvpafwkgs&dn=frwiki-20251201.slob&xl=9868105748&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+
 :torrent 2025-08: magnet:?xt=urn:btih:mlcsphuvt5kz5m3hrba45a3hwkwytl53&dn=frwiki-20250701.slob&xl=9793512796&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
 :torrent 2024-12: magnet:?xt=urn:btih:qnzmxwycjpjzvzttwel2ov2sz3gxgfoi&dn=frwiki-20241201.slob&xl=9763409368&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce

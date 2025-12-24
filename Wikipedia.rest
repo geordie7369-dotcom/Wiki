@@ -72,7 +72,7 @@ German
 :note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/dewiki/
 
-:torrent 2025-08: magnet:?xt=urn:btih:i2meqwozks34ocu2gdghonvwmakcujze&dn=dewiki-20251201.slob&xl=9395537584&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
+:torrent 2025-12: magnet:?xt=urn:btih:i2meqwozks34ocu2gdghonvwmakcujze&dn=dewiki-20251201.slob&xl=9395537584&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
 :torrent 2025-08: magnet:?xt=urn:btih:maavikd3pyeq5kuvlsmhegazypr3lzhb&dn=dewiki-20250801.slob&xl=8662570236&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.open-internet.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce
 
@@ -199,6 +199,8 @@ Spanish
 :file: eswiki-<date>
 :note: see updated version at
 :url: http://ftp.halifax.rwth-aachen.de/aarddict/eswiki/
+
+:torrent 2025-12: mmagnet:?xt=urn:btih:6wmhkfxyptdf7t25e5zksvf43eawzret&dn=eswiki-20251201.slob&xl=6020532820&fc=1&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 
 :torrent 2025-08: magnet:?xt=urn:btih:eusvpdxyc4atfv7rhk6kcqsh5neculmt&dn=eswiki20250201-vol&xl=6156443684&fc=2&tr=udp%3A%2F%2Fopen.demonii.com%3A1337&tr=udp%3A%2F%2Ftracker.coppersurfer.tk%3A6969&tr=udp%3A%2F%2Ftracker.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80&tr=udp%3A%2F%2Ftracker.ccc.de%3A80
 

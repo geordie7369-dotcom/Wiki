@@ -387,12 +387,19 @@ Sinhala (Roman)-English Dictionary
 
 ArchWiki
 ========
-:file: archwiki-20230415.slob
-:size: 190634173
-:sha1: 3e681bd4cb2482973aec5462296db6902f370723
-:sha256: c1795e772d124e753181dc22fe5863c03b2c879c0e5dd669ac446130a895ecb1
+:file: archwiki-20260518.slob
+:size: 19634173
+:sha256: 7f7cd786d4bea34707d5c6b1e4ea8b98bed0033ae5f91bd1842485453991715e
 :site: https://wiki.archlinux.org
-:url: https://github.com/aisuneko/dicts_for_aard2/raw/master/archwiki-20230415.slob
+:url: https://github.com/aisuneko/dicts_for_aard2/raw/master/archwiki-20260518.slob
+
+Gentoo Wiki
+========
+:file: gentoowiki-20260518.slob
+:size: 21951663
+:sha256: 39c9a1ea8760edbd50a6820337cade539976eac6b5616ba8f1683db2c354ce12
+:site: https://wiki.gentoo.org
+:url: https://github.com/aisuneko/dicts_for_aard2/raw/master/gentoowiki-20260518.slob
 
 NIST Dictionary of Algorithms and Data Structures (DADS)
 ========================================================
@@ -406,7 +413,6 @@ Chinese Moegirlpedia (萌娘百科)
 ===========================================================
 :file: zhmoegirl-20230507-alpha.slob
 :size: 1382718297
-:sha1: 4192e5712e9727865381c37a4edeb410923eb18c
 :sha256: 75e246cf8e601e389ff72edfe0ced2ded5095347f103316b282883c707af36f8
 :site: https://zh.moegirl.org.cn
 :url: https://github.com/aisuneko/dicts_for_aard2/releases/download/moegirl-alpha/zhmoegirl-20230507-alpha.slob
@@ -416,7 +422,15 @@ linux-sunxi wiki
 ========================
 :file: linux-sunxi-wiki-20230507.slob
 :size: 2502415
-:sha1: 28430ab758028bd17325b305825d3069043716da
 :sha256: 6510c05b1fb9d6d3710bc7497994bde8df506d76f2e58fab6480b45962941cca
 :site: https://linux-sunxi.org
 :url: https://github.com/aisuneko/dicts_for_aard2/raw/master/linux-sunxi-wiki-20230507.slob
+
+Puella Magi Wiki
+========
+:file: wiki-20260518.slob
+:size: 17409241
+:sha256: 9df418ebaefd4cfb83a3842af4aa2bb46999a35bac3a33c2a45a34f473be9566
+:site: https://wiki.puella-magi.net
+:url: https://github.com/aisuneko/dicts_for_aard2/raw/master/puellamagiwiki-20260518.slob
+:notes: An online encyclopedia about the Puella Magi Madoka Magica franchise.
